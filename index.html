@@ -6,9 +6,8 @@ html{scroll-behavior:smooth}html[data-theme="light"]{color-scheme:light;--bg:#f6
 const readPref=k=>{try{return localStorage.getItem(k)}catch{return null}};
 const savePref=(k,v)=>{try{localStorage.setItem(k,v)}catch{}};
 const validLang=v=>v==='ko'||v==='en';
-const browserLang=(navigator.languages||[navigator.language]).find(v=>/^(ko|en)(-|$)/i.test(v||''))||'ko';
 const queryLang=new URLSearchParams(location.search).get('lang');
-let source='',lang=validLang(queryLang)?queryLang:validLang(readPref('portfolio-language-v2'))?readPref('portfolio-language-v2'):/^ko/i.test(browserLang)?'ko':'en';
+let source='',lang=validLang(queryLang)?queryLang:validLang(readPref('portfolio-language-v2'))?readPref('portfolio-language-v2'):'ko';
 const themePref=readPref('portfolio-theme');
 let theme=themePref==='light'||themePref==='dark'?themePref:matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';
 const labels={'About':'소개','Expertise':'전문 역량','Approach':'업무 방식','Selected Work':'주요 사례','Work':'주요 사례','Disclosure':'공개 원칙','Career':'경력','Projects':'프로젝트','Research':'연구','Insights':'인사이트','Contact':'연락처','Product Strategy & Planning':'제품 전략 및 기획','Product Delivery & Quality':'제품 실행 및 품질','Architecture & Technical Governance':'아키텍처 및 기술 거버넌스','Applied Research & Evidence':'응용 연구 및 근거 검증','Decision-oriented delivery':'의사결정 중심 실행','Traceable execution':'추적 가능한 실행','Responsible operations':'책임 있는 운영'};

@@ -1,4 +1,4 @@
-# Saint Yun
+# 윤수연 | Sue-Yeon Yun
 
 **Strategy · Business Development · Operations · Product & Technology**
 
