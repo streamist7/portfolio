@@ -4,13 +4,13 @@
 
 ## About
 
-제품 전략과 실행을 연결합니다. 문제 정의와 제품 설계부터 기술적 선택, 개발 진행 관리, 품질 검증 및 운영 준비에 이르기까지 의사결정의 근거와 실행 가능성을 중시합니다.
+전략을 사업과 조직의 실행으로 연결합니다. 사업개발, 경영관리, 제품 기획 및 기술 의사결정을 아우르며, 복잡한 문제를 실행 가능한 계획으로 구체화하는 데 집중합니다.
 
-I connect product strategy with execution, focusing on sound decisions and practical delivery—from problem definition and product design to technical trade-offs, development oversight, quality assurance, and operational readiness.
+I connect strategy with business and organizational execution, focusing on turning complex problems into actionable plans across business development, operations, product planning and technology decisions.
 
-전략기획, 사업개발, 프로젝트 관리 및 조직 운영 경험을 바탕으로 기술과 사업의 접점을 다룹니다. 연구개발에서 복합 개발사업, 글로벌 엔지니어링, 디지털 자산 및 서비스 운영에 이르기까지 서로 다른 산업의 과제를 실행 가능한 구조로 전환해 왔습니다.
+COO와 전략기획, 신성장사업 및 글로벌 협업 경험을 바탕으로 사업 타당성 검토, 이해관계자 조율, 실행관리와 성과관리 체계를 다뤄 왔습니다. 연구개발과 자산·인프라 사업 경험은 복합적인 사업 환경을 이해하고 리스크를 검토하는 기반입니다.
 
-My background spans strategic planning, business development, project management and organizational operations. Across R&D, complex developments, global engineering, digital assets and service operations, I focus on translating cross-industry challenges into actionable plans.
+My experience in executive operations, strategic planning, new ventures and global collaboration spans business feasibility, stakeholder alignment, delivery and performance management. My earlier R&D and asset and infrastructure experience provides a foundation for navigating complex commercial environments and assessing risk.
 
 ## Expertise
 
@@ -30,7 +30,7 @@ My background spans strategic planning, business development, project management
 - 요구사항을 구현 가능한 작업으로 구체화하고, 진행 상황·품질·출시 준비 상태를 검토합니다.
 - Translate requirements into actionable delivery plans and review progress, quality, and release readiness.
 
-### Architecture & Technical Governance
+### Technology Decisions & Governance | 기술 의사결정 및 거버넌스
 - 기술 구조의 대안과 비용·보안·확장성·유지보수 위험을 평가하고 변경 통제를 설계합니다.
 - Evaluate architectural trade-offs, cost, security, scalability, and maintainability, with appropriate change controls.
 
@@ -38,19 +38,31 @@ My background spans strategic planning, business development, project management
 - 데이터 출처, 연구 방법, 재현 가능성과 주장에 대한 증거의 충분성을 검토합니다.
 - Examine data provenance, research methods, reproducibility, and whether evidence supports stated claims.
 
-## Approach
+## Selected Work | 대표 사례
 
-**Decision-oriented delivery**  
-기술 도입 자체보다 해결할 문제, 실행상의 제약, 검증 기준을 먼저 정의합니다.  
-Start with the problem, delivery constraints, and acceptance criteria—not the technology alone.
+### Business Operations & Performance | 사업 운영 및 성과관리
+- [ko] 역할: 서비스 조직의 운영 총괄 및 경영계획 지원.
+- [en] Role: service operations leadership and business planning.
+- [ko] 기여: 목표와 운영 지표, 부서 간 협업 및 실행 프로세스 설계.
+- [en] Contribution: alignment of objectives, operating metrics, cross-functional collaboration and execution processes.
 
-**Traceable execution**  
-요구사항·설계 판단·코드 변경·테스트 결과를 연결하되, 구현과 실제 운영 검증은 구분합니다.  
-Connect requirements, design decisions, code changes, and test evidence while distinguishing implementation from validated operations.
+### New Ventures & Digital Assets | 신사업 및 디지털 자산
+- [ko] 역할: 비유테크놀러지 신성장사업본부에서 BIBC 프로젝트와 부동산 기반 STO 사업 추진.
+- [en] Role: BIBC project and real estate STO initiatives within BU Technology.
+- [ko] 기여: 사업 구조 검토, 협력기관 조율, 플랫폼 기획 및 해외 업무협약 추진.
+- [en] Contribution: business structuring, stakeholder coordination, platform planning and international partnership initiatives.
 
-**Responsible operations**  
-데이터 보호, 접근 권한, 배포 위험과 복구 가능성을 제품 수명주기의 일부로 다룹니다.  
-Treat data protection, access control, deployment risk, and recoverability as part of the product lifecycle.
+### Commercial Strategy & Global Coordination | 수주 전략 및 글로벌 협업
+- [ko] 역할: WSP 전략기획본부의 사업기획 및 글로벌 지원.
+- [en] Role: business planning and global coordination within WSP.
+- [ko] 기여: 제안 및 수주 전략, 프로젝트 정보 관리, 국내외 조직 간 커뮤니케이션.
+- [en] Contribution: proposal and pursuit strategy, project information management and cross-border coordination.
+
+### Investment Structuring & Stakeholder Coordination | 투자 구조 및 이해관계자 조율
+- [ko] 역할: 파주 메디컬 클러스터 및 부동산 개발사업의 프로젝트 관리.
+- [en] Role: project management for Paju Medical Cluster and real estate development initiatives.
+- [ko] 기여: 사업성 및 개발 구조 검토, 계약·인허가·금융 관련 업무 협의.
+- [en] Contribution: feasibility and development structure reviews, and coordination on contracts, permits and financing.
 
 ## Career | 주요 경력
 
@@ -65,46 +77,34 @@ Treat data protection, access control, deployment risk, and recoverability as pa
 - [ko] 신성장사업본부 차장: 블록체인 기반 신사업, BIBC 사업 관리, RWA/STO 및 해외 제휴 추진.
 - [en] Senior management role in the New Growth Business Division: blockchain initiatives, BIBC project management, RWA/STO and international partnerships.
 
-### Paju Medical Cluster & Starroad Asset Management | 파주메디컬클러스터 및 스타로드자산운용
+### Investment & Complex Project Management | 투자 검토 및 복합 프로젝트 관리
 - [both] 2021–2022
-- [ko] 개발사업 기획 및 프로젝트 관리, 사업 타당성·계약·인허가 검토, 금융기관 및 이해관계자 협의.
-- [en] Development planning and project management, feasibility and contract reviews, permitting and coordination with financial institutions and stakeholders.
+- [ko] 파주메디컬클러스터·스타로드자산운용: 사업 타당성, 투자 구조, 계약 및 인허가 검토와 금융기관·이해관계자 조율.
+- [en] Paju Medical Cluster and Starroad Asset Management: feasibility, investment structures, contract and permit reviews, and coordination with financial institutions and stakeholders.
 
 ### WSP | WSP 전략기획본부
 - [both] 2019–2021
 - [ko] 전략기획 및 사업기획, 수주 전략, 프로젝트 실적 관리, 글로벌 업무 및 그룹 커뮤니케이션 지원.
 - [en] Corporate and business planning, pursuit strategy, project records, global coordination and group communications.
 
-### Haenglim Architects & Hanyang University | 행림종합건축사사무소 및 한양대학교
+### Early Career — Project Delivery & R&D | 초기 경력 — 프로젝트 실행 및 연구개발
 - [both] 2012–2018
-- [ko] 건설사업관리 제안 및 프로젝트 관리, 연구과제 기획과 R&D 운영.
-- [en] Construction management proposals and project management, research planning and R&D coordination.
+- [ko] 행림종합건축사사무소·한양대학교: 사업 제안, 프로젝트 관리, 연구과제 기획 및 R&D 운영.
+- [en] Haenglim Architects and Hanyang University: business proposals, project management, research planning and R&D coordination.
 
-## Selected Work | 대표 사례
+## Approach
 
-### Business Operations & Performance | 사업 운영 및 성과관리
-- [ko] 역할: 서비스 조직의 운영 총괄 및 경영계획 지원.
-- [en] Role: service operations leadership and business planning.
-- [ko] 기여: 목표와 운영 지표, 부서 간 협업 및 실행 프로세스 설계.
-- [en] Contribution: alignment of objectives, operating metrics, cross-functional collaboration and execution processes.
+**Decision-oriented delivery**  
+기술 도입 자체보다 해결할 문제, 실행상의 제약, 검증 기준을 먼저 정의합니다.  
+Start with the problem, delivery constraints, and acceptance criteria—not the technology alone.
 
-### BIBC & Digital Asset Initiatives | BIBC 및 디지털 자산 사업
-- [ko] 역할: 비유테크놀러지 신성장사업본부에서 BIBC 프로젝트와 부동산 기반 STO 사업 추진.
-- [en] Role: BIBC project and real estate STO initiatives within BU Technology.
-- [ko] 기여: 사업 구조 검토, 협력기관 조율, 플랫폼 기획 및 해외 업무협약 추진.
-- [en] Contribution: business structuring, stakeholder coordination, platform planning and international partnership initiatives.
+**Traceable execution**  
+요구사항·설계 판단·코드 변경·테스트 결과를 연결하되, 구현과 실제 운영 검증은 구분합니다.  
+Connect requirements, design decisions, code changes, and test evidence while distinguishing implementation from validated operations.
 
-### Complex Development & Asset Management | 복합 개발 및 자산운용
-- [ko] 역할: 파주 메디컬 클러스터 및 부동산 개발사업의 프로젝트 관리.
-- [en] Role: project management for Paju Medical Cluster and real estate development initiatives.
-- [ko] 기여: 사업성 및 개발 구조 검토, 계약·인허가·금융 관련 업무 협의.
-- [en] Contribution: feasibility and development structure reviews, and coordination on contracts, permits and financing.
-
-### Global Engineering & Pursuit Strategy | 글로벌 엔지니어링 및 수주 전략
-- [ko] 역할: WSP 전략기획본부의 사업기획 및 글로벌 지원.
-- [en] Role: business planning and global coordination within WSP.
-- [ko] 기여: 제안 및 수주 전략, 프로젝트 정보 관리, 국내외 조직 간 커뮤니케이션.
-- [en] Contribution: proposal and pursuit strategy, project information management and cross-border coordination.
+**Responsible operations**  
+데이터 보호, 접근 권한, 배포 위험과 복구 가능성을 제품 수명주기의 일부로 다룹니다.  
+Treat data protection, access control, deployment risk, and recoverability as part of the product lifecycle.
 
 ## Education & Research | 학력 및 연구
 
