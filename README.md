@@ -69,28 +69,30 @@ My experience in executive operations, strategic planning, new ventures and glob
 ### Executive & Service Operations | 경영 및 서비스 운영
 - [ko] 모드파티 — COO: 서비스 및 행사 운영, 고객경험, 협업 체계와 운영 지표 관리 경험.
 - [en] MODPARTY — COO: experience overseeing service and event operations, customer experience, collaboration and operating metrics.
-- [ko] 팬메이트 — COO: 경영계획, OKR/KPI, 제안 및 신규 사업 검토 (2025).
-- [en] Fanmate — COO: business planning, OKRs/KPIs, proposals and new-business assessment (2025).
+- [ko] 팬메이트 — COO (2025.04–2025.06): 중장기 비전·경영계획, OKR/KPI, 사업개발 및 조직 운영.
+- [en] Fanmate — COO (2025.04–2025.06): long-term vision, business planning, OKRs/KPIs, business development and organizational operations.
 
 ### BU Technology | 비유테크놀러지
 - [both] 2022.07–2024.07
 - [ko] 신성장사업본부 차장: 블록체인 기반 신사업, BIBC 사업 관리, RWA/STO 및 해외 제휴 추진.
-- [en] Senior management role in the New Growth Business Division: blockchain initiatives, BIBC project management, RWA/STO and international partnerships.
+- [en] New Growth Business Division / Deputy General Manager (차장): blockchain initiatives, BIBC project management, RWA/STO and international partnerships.
 
 ### Investment & Complex Project Management | 투자 검토 및 복합 프로젝트 관리
-- [both] 2021–2022
-- [ko] 파주메디컬클러스터·스타로드자산운용: 사업 타당성, 투자 구조, 계약 및 인허가 검토와 금융기관·이해관계자 조율.
-- [en] Paju Medical Cluster and Starroad Asset Management: feasibility, investment structures, contract and permit reviews, and coordination with financial institutions and stakeholders.
+- [ko] 파주메디컬클러스터 (2022.03–2022.06) — 기획실 / 차장: 사업관리, 사업 타당성 및 금융 지원, 계약·인허가·법무 검토.
+- [en] Paju Medical Cluster (2022.03–2022.06) — Planning Office / Deputy General Manager (차장): project management, feasibility, financing support, contract, permit and legal reviews.
+- [ko] 스타로드자산운용 (2021.09–2022.03) — 프로젝트매니지먼트팀 / 차장: 개발사업 기획·관리, 투자타당성 검토 및 투자자·금융기관 협의.
+- [en] Starroad Asset Management (2021.09–2022.03) — Project Management Team / Deputy General Manager (차장): development planning and management, investment feasibility and coordination with investors and financial institutions.
 
-### WSP | WSP 전략기획본부
-- [both] 2019–2021
-- [ko] 전략기획 및 사업기획, 수주 전략, 프로젝트 실적 관리, 글로벌 업무 및 그룹 커뮤니케이션 지원.
-- [en] Corporate and business planning, pursuit strategy, project records, global coordination and group communications.
+### WSP | WSP
+- [both] 2019.09–2021.09
+- [ko] 전략기획본부 / 과장: 경영·사업기획, 수주 전략, 프로젝트 실적 관리, 글로벌 업무 및 그룹 커뮤니케이션 지원.
+- [en] Strategic Planning Division / Manager (과장): corporate and business planning, pursuit strategy, project records, global coordination and group communications.
 
 ### Early Career — Project Delivery & R&D | 초기 경력 — 프로젝트 실행 및 연구개발
-- [both] 2012–2018
-- [ko] 행림종합건축사사무소·한양대학교: 사업 제안, 프로젝트 관리, 연구과제 기획 및 R&D 운영.
-- [en] Haenglim Architects and Hanyang University: business proposals, project management, research planning and R&D coordination.
+- [ko] 행림종합건축사사무소 (2016.12–2018.03) — CM기술본부 / 대리: 사업 제안, 프로젝트 관리 및 수주전략 협업.
+- [en] Haenglim Architects (2016.12–2018.03) — CM Technical Division / Assistant Manager (대리): business proposals, project management and pursuit coordination.
+- [ko] 한양대학교 (2012.12–2016.12) — CM/CIC 연구실 / 실장: 연구과제 기획, R&D 및 컨설팅.
+- [en] Hanyang University (2012.12–2016.12) — CM/CIC Lab / Lab Manager (실장): research planning, R&D and consulting.
 
 ## Approach
 
