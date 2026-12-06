@@ -1,6 +1,6 @@
 # Saint Yun
 
-**Product Strategy · Product Delivery · Technical Governance · Applied Research**
+**Strategy · Business Development · Operations · Product & Technology**
 
 ## About
 
@@ -8,7 +8,19 @@
 
 I connect product strategy with execution, focusing on sound decisions and practical delivery—from problem definition and product design to technical trade-offs, development oversight, quality assurance, and operational readiness.
 
+전략기획, 사업개발, 프로젝트 관리 및 조직 운영 경험을 바탕으로 기술과 사업의 접점을 다룹니다. 연구개발에서 복합 개발사업, 글로벌 엔지니어링, 디지털 자산 및 서비스 운영에 이르기까지 서로 다른 산업의 과제를 실행 가능한 구조로 전환해 왔습니다.
+
+My background spans strategic planning, business development, project management and organizational operations. Across R&D, complex developments, global engineering, digital assets and service operations, I focus on translating cross-industry challenges into actionable plans.
+
 ## Expertise
+
+### Strategy & Business Development | 전략기획 및 사업개발
+- 사업 타당성, 신규 사업 모델, 파트너십 및 실행 계획을 검토하고 구조화합니다.
+- Assess business feasibility, structure new initiatives and partnerships, and develop execution plans.
+
+### Operations & Management | 운영 및 경영관리
+- 조직 목표와 업무 프로세스, 프로젝트 우선순위 및 성과 관리 체계를 연결합니다.
+- Align organizational objectives, workflows, project priorities and performance management.
 
 ### Product Strategy & Planning
 - 사용자 문제, 가치 제안, MVP 범위 및 제품 로드맵을 정의합니다.
@@ -40,11 +52,85 @@ Connect requirements, design decisions, code changes, and test evidence while di
 데이터 보호, 접근 권한, 배포 위험과 복구 가능성을 제품 수명주기의 일부로 다룹니다.  
 Treat data protection, access control, deployment risk, and recoverability as part of the product lifecycle.
 
-## Selected Work
+## Career | 주요 경력
 
-제품과 연구의 사례는 공개 가능 범위를 검토한 후 **문제 정의 → 담당 역할 → 주요 의사결정 → 구현·검증 범위 → 결과와 한계** 순서로 소개할 예정입니다. 진행 중인 개발을 이미 검증된 성과로 표현하지 않습니다.
+### Executive & Service Operations | 경영 및 서비스 운영
+- [ko] 모드파티 — COO: 서비스 및 행사 운영, 고객경험, 협업 체계와 운영 지표 관리 경험.
+- [en] MODPARTY — COO: experience overseeing service and event operations, customer experience, collaboration and operating metrics.
+- [ko] 팬메이트 — COO: 경영계획, OKR/KPI, 제안 및 신규 사업 검토 (2025).
+- [en] Fanmate — COO: business planning, OKRs/KPIs, proposals and new-business assessment (2025).
 
-Case studies will be published after a disclosure review, covering **the problem, my role, key decisions, implementation and validation scope, outcomes, and limitations**. Work in progress will not be presented as a verified result.
+### BU Technology | 비유테크놀러지
+- [both] 2022.07–2024.07
+- [ko] 신성장사업본부 차장: 블록체인 기반 신사업, BIBC 사업 관리, RWA/STO 및 해외 제휴 추진.
+- [en] Senior management role in the New Growth Business Division: blockchain initiatives, BIBC project management, RWA/STO and international partnerships.
+
+### Paju Medical Cluster & Starroad Asset Management | 파주메디컬클러스터 및 스타로드자산운용
+- [both] 2021–2022
+- [ko] 개발사업 기획 및 프로젝트 관리, 사업 타당성·계약·인허가 검토, 금융기관 및 이해관계자 협의.
+- [en] Development planning and project management, feasibility and contract reviews, permitting and coordination with financial institutions and stakeholders.
+
+### WSP | WSP 전략기획본부
+- [both] 2019–2021
+- [ko] 전략기획 및 사업기획, 수주 전략, 프로젝트 실적 관리, 글로벌 업무 및 그룹 커뮤니케이션 지원.
+- [en] Corporate and business planning, pursuit strategy, project records, global coordination and group communications.
+
+### Haenglim Architects & Hanyang University | 행림종합건축사사무소 및 한양대학교
+- [both] 2012–2018
+- [ko] 건설사업관리 제안 및 프로젝트 관리, 연구과제 기획과 R&D 운영.
+- [en] Construction management proposals and project management, research planning and R&D coordination.
+
+## Selected Work | 대표 사례
+
+### Business Operations & Performance | 사업 운영 및 성과관리
+- [ko] 역할: 서비스 조직의 운영 총괄 및 경영계획 지원.
+- [en] Role: service operations leadership and business planning.
+- [ko] 기여: 목표와 운영 지표, 부서 간 협업 및 실행 프로세스 설계.
+- [en] Contribution: alignment of objectives, operating metrics, cross-functional collaboration and execution processes.
+
+### BIBC & Digital Asset Initiatives | BIBC 및 디지털 자산 사업
+- [ko] 역할: 비유테크놀러지 신성장사업본부에서 BIBC 프로젝트와 부동산 기반 STO 사업 추진.
+- [en] Role: BIBC project and real estate STO initiatives within BU Technology.
+- [ko] 기여: 사업 구조 검토, 협력기관 조율, 플랫폼 기획 및 해외 업무협약 추진.
+- [en] Contribution: business structuring, stakeholder coordination, platform planning and international partnership initiatives.
+
+### Complex Development & Asset Management | 복합 개발 및 자산운용
+- [ko] 역할: 파주 메디컬 클러스터 및 부동산 개발사업의 프로젝트 관리.
+- [en] Role: project management for Paju Medical Cluster and real estate development initiatives.
+- [ko] 기여: 사업성 및 개발 구조 검토, 계약·인허가·금융 관련 업무 협의.
+- [en] Contribution: feasibility and development structure reviews, and coordination on contracts, permits and financing.
+
+### Global Engineering & Pursuit Strategy | 글로벌 엔지니어링 및 수주 전략
+- [ko] 역할: WSP 전략기획본부의 사업기획 및 글로벌 지원.
+- [en] Role: business planning and global coordination within WSP.
+- [ko] 기여: 제안 및 수주 전략, 프로젝트 정보 관리, 국내외 조직 간 커뮤니케이션.
+- [en] Contribution: proposal and pursuit strategy, project information management and cross-border coordination.
+
+## Education & Research | 학력 및 연구
+
+### Hanyang University | 한양대학교
+- [ko] 첨단건축도시환경공학과 석박사 통합과정 박사 수료 (학위 미취득).
+- [en] Doctoral coursework completed, integrated master's and doctoral program in Frontier Architectural and Urban Environmental Engineering (degree not conferred).
+- [ko] 건설사업관리, BIM, 건축 3D 프린팅 및 건설 인력양성 관련 연구·기획 경험.
+- [en] Research and planning experience in construction management, BIM, architectural 3D printing and construction workforce development.
+
+### Semyung University | 세명대학교
+- [ko] 건축공학 및 광고홍보학 복수전공.
+- [en] Double major in Architectural Engineering and Advertising & Public Relations.
+
+## Professional Activities | 전문 대외활동
+
+### Korea Legacy Committee | 코리아레거시
+- [ko] 비영리 조직의 데이터 관리, CRM 및 운영·재무 지원 활동.
+- [en] Nonprofit data management, CRM, operations and finance support.
+
+### Professional Mentoring | 전문멘토 활동
+- [ko] 사회연대경제 창업팀의 육성 및 성장 지원을 위한 전문멘토 위촉.
+- [en] Appointed as a professional mentor to support the development and growth of social economy startup teams.
+
+### Writing & Translation | 집필 및 번역
+- [ko] 부동산·블록체인 관련 칼럼 및 건축 전문 콘텐츠 번역 경험.
+- [en] Experience writing real estate and blockchain commentary and translating architectural content.
 
 ## Disclosure
 
