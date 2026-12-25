@@ -75,7 +75,7 @@ function buildResumeHtml(lang, edition, sub) {
         ${r.company.ko === "WSP" ? `<p style="font-size:8pt">${esc(isKo ? "ENR 2026 국제 설계기업·건축·교통 3개 부문 각각 1위" : "ENR 2026: No. 1 in each of International Design Firms, Building and Transportation")}</p>` : ""}
         <ul>
           ${pick(r.highlights, lang)
-            .slice(0, r.company.ko === '한양대학교' ? 3 : 2)
+            .slice(0, 1)
             .map((h) => `<li>${esc(h)}</li>`)
             .join('')}
         </ul>
@@ -96,19 +96,19 @@ function buildResumeHtml(lang, edition, sub) {
   return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8">
   <title>${esc(pick(data.meta.name, lang))} — Resume (${lang.toUpperCase()})</title>
   <style>
-    @page { size: A4 portrait; margin: 13mm 14mm 13mm 14mm; }
+    @page { size: A4 portrait; margin: 10mm 13mm; }
     ${BASE_CSS}
-    body { font-size: 9.2pt; line-height: 1.46; }
-    .header { border-bottom: 2px solid #142850; padding-bottom: 8px; margin-bottom: 10px; }
+    body { font-size: 9.2pt; line-height: 1.32; }
+    .header { border-bottom: 2px solid #142850; padding-bottom: 5px; margin-bottom: 5px; }
     .header-top { display: flex; justify-content: space-between; align-items: baseline; }
     .header h1 { font-size: 19pt; letter-spacing: -0.02em; }
     .badge { font-size: 7.5pt; font-weight: 700; color: #1d43a8; letter-spacing: 0.08em; }
     .tagline { font-size: 9.5pt; font-weight: 600; color: #1d43a8; margin: 3px 0 4px; }
     .contact { font-size: 8.2pt; color: #475569; }
-    h2 { font-size: 10.5pt; letter-spacing: 0.06em; text-transform: uppercase; border-bottom: 1px solid #cbd5e1; padding-bottom: 3px; margin: 11px 0 7px; color: #142850; }
+    h2 { font-size: 10.5pt; letter-spacing: 0.06em; text-transform: uppercase; border-bottom: 1px solid #cbd5e1; padding-bottom: 3px; margin: 7px 0 4px; color: #142850; }
     .summary { font-size: 9pt; color: #1e293b; margin-bottom: 4px; }
     .trajectory { font-size: 8.2pt; color: #1d43a8; font-weight: 600; background: #f1f5f9; padding: 5px 8px; border-left: 3px solid #1d43a8; margin-top: 6px; }
-    .role { margin-bottom: 7px; }
+    .role { margin-bottom: 4px; }
     .role-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
     .role-title { color: #1d43a8; font-weight: 600; font-size: 8.8pt; }
     .period { font-size: 8pt; color: #526071; white-space: nowrap; }
@@ -131,8 +131,8 @@ function buildResumeHtml(lang, edition, sub) {
     <section>
       <h2>${isKo ? 'Executive Summary | 핵심 요약' : 'Executive Summary'}</h2>
       <p class="summary"><strong>${esc(pick(data.about.statement, lang))}</strong> ${esc(pick(data.about.detail, lang))}</p>
-      <p class="summary">${esc(pick(data.about.extended, lang))}</p>
-      <div class="trajectory">${isKo ? '커리어 확장 경로: ' : 'Trajectory: '}${esc(pick(data.meta.trajectory, lang).join(' → '))}</div>
+      
+      
     </section>
 
     <section>
@@ -144,7 +144,7 @@ function buildResumeHtml(lang, edition, sub) {
       <h2>${isKo ? 'Core Competencies | 핵심 역량' : 'Core Competencies'}</h2>
       <div class="skills-grid">
         ${data.expertise.skills
-          .map((s) => `<div><strong>${esc(pick(s.title, lang))}:</strong> ${esc(pick(s.summary, lang))}</div>`)
+          .map((s) => `<div><strong>${esc(pick(s.title, lang))}</strong></div>`)
           .join('')}
       </div>
     </section>
@@ -216,25 +216,25 @@ function buildCvHtml(lang, edition, sub) {
     @page { size: A4 portrait; margin: 13mm 14mm 13mm 14mm; }
     ${BASE_CSS}
     body { font-size: 9.1pt; line-height: 1.5; }
-    .cover-band { background: #142850; color: #ffffff; padding: 20px 22px; border-radius: 4px; margin-bottom: 18px; }
+    .cover-band { background: #142850; color: #ffffff; padding: 14px 18px; border-radius: 0; margin-bottom: 10px; }
     .cover-band h1 { color: #ffffff; font-size: 22pt; margin-bottom: 4px; }
     .cover-band .sub { color: #b9ceff; font-size: 10pt; font-weight: 600; margin-bottom: 8px; }
     .cover-band .meta { color: #dbe7ff; font-size: 8.5pt; }
     .cover-band .badge { display: inline-block; font-size: 7.5pt; letter-spacing: 0.08em; border: 1px solid #6b8fe6; padding: 2px 7px; border-radius: 2px; margin-bottom: 8px; color: #dbe7ff; }
-    h2 { font-size: 12pt; border-bottom: 2px solid #142850; padding-bottom: 4px; margin: 18px 0 10px; letter-spacing: 0.03em; }
+    h2 { font-size: 12pt; border-bottom: 2px solid #142850; padding-bottom: 4px; margin: 12px 0 7px; letter-spacing: 0.03em; }
     .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 12px; }
     .chip { font-size: 8.4pt; background: #f1f5f9; border: 1px solid #cbd5e1; padding: 3px 8px; border-radius: 3px; color: #142850; font-weight: 600; }
-    .stage-block { margin-bottom: 14px; }
+    .stage-block { margin-bottom: 9px; }
     .stage-header { display: flex; align-items: baseline; gap: 10px; background: #f1f5f9; border-left: 4px solid #1d43a8; padding: 6px 10px; margin-bottom: 6px; }
     .stage-header h3 { font-size: 10.5pt; flex: 1; }
     .stage-tag { font-size: 8pt; color: #1d43a8; font-weight: 700; }
     .stage-period { font-size: 8.5pt; color: #475569; }
     .stage-link { font-size: 8.8pt; color: #475569; margin: 0 0 8px 14px; font-style: italic; }
-    .cv-role { border: 1px solid #e2e8f0; border-radius: 3px; padding: 10px 12px; margin-bottom: 9px; background: #ffffff; }
+    .cv-role { border: 0; border-bottom: 1px solid #e2e8f0; padding: 5px 0; margin-bottom: 5px; background: #ffffff; }
     .cv-role-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 5px; font-size: 9.8pt; }
     .period { font-size: 8.5pt; color: #526071; }
-    .scope-box { font-size: 8.9pt; background: #f8fafc; padding: 5px 8px; border-left: 2px solid #1d43a8; margin-bottom: 6px; color: #1e293b; }
-    .cv-case { border: 1px solid #cbd5e1; border-radius: 3px; padding: 10px 12px; margin-bottom: 9px; background: #fafbfc; font-size: 8.9pt; }
+    .scope-box { font-size: 8.9pt; background: #f8fafc; padding: 3px 6px; border-left: 2px solid #1d43a8; margin-bottom: 6px; color: #1e293b; }
+    .cv-case { border: 0; border-bottom: 1px solid #cbd5e1; padding: 6px 0; margin-bottom: 6px; background: #ffffff; font-size: 8.9pt; }
     .cv-case-head { margin-bottom: 5px; font-size: 9.6pt; }
     .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
     .card { border: 1px solid #cbd5e1; border-radius: 3px; padding: 10px 12px; font-size: 8.9pt; }
@@ -262,12 +262,12 @@ function buildCvHtml(lang, edition, sub) {
       ${careerStagesHtml}
     </section>
 
-    <section class="page-break">
+    <section>
       <h2>03. ${isKo ? '대표 사업 및 제품 사례 요약' : 'Selected Business & Product Cases'}</h2>
       ${casesSummaryHtml}
     </section>
 
-    <section class="page-break">
+    <section>
       <h2>04. ${isKo ? '전문 역량 및 업무 방식' : 'Core Expertise & Operating Approach'}</h2>
       <div class="grid-2">
         ${data.expertise.skills
@@ -470,9 +470,9 @@ function buildPortfolioHtml(lang, edition, sub) {
           <p>${isKo ? '스타로드자산운용 도심형 개발(이태원 123·127) PM 및 파주메디컬클러스터 SPC/PFV 사업수지·Cash Flow·인허가·금융 협의 지원을 수행했습니다. (최종 투자권·독자 PF 실행과 구분)' : 'Managed urban development PM at Starroad Asset Management (Itaewon 123/127) and supported SPC/PFV feasibility, cash flow, permitting, and lender coordination at Paju Medical Cluster.'}</p>
         </div>
         <div class="pill-card">
-          <div class="mono blue" style="font-size:8pt;font-weight:700;">03 · STRATEGY, GRANTS &amp; PRODUCT</div>
-          <h3 style="margin-top:6px;">${isKo ? '전략기획 · 정부지원사업 · 플랫폼' : 'Strategy, Grants & Platform Delivery'}</h3>
-          <p>${isKo ? 'WSP 수주전략·실적 아카이브와 엠피코퍼레이션 KAPSULE 플랫폼 기획 및 2026 정부지원사업 3건(초기창업패키지·수출바우처·글로벌 액셀러레이팅) 선정 지원을 연결했습니다.' : 'Combined WSP pursuit strategy and record archiving with KAPSULE platform planning and selection across three 2026 government support programs at MP Corporation.'}</p>
+          <div class="mono blue" style="font-size:8pt;font-weight:700;">03 · STRATEGY &amp; PRODUCT</div>
+          <h3 style="margin-top:6px;">${isKo ? '전략기획 · 플랫폼' : 'Strategy & Platform Delivery'}</h3>
+          <p>${isKo ? 'WSP에서 수주전략과 실적 아카이브를 담당하고, 엠피코퍼레이션에서 사업 방향 전환과 KAPSULE 플랫폼 기획·MVP 구현을 추진했습니다.' : 'Handled pursuit strategy and record archiving at WSP, and advanced the business pivot, KAPSULE platform planning and MVP implementation at MP Corporation.'}</p>
         </div>
       </div>
       ${slideFooter(10)}
