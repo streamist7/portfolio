@@ -46,8 +46,8 @@ function contactLine(lang, edition, sub) {
       : `${sub.locationEn} · ${sub.email} · ${sub.phone} · linkedin.com/in/streamist · streamist7.github.io/portfolio`;
   }
   return lang === 'ko'
-    ? 'Republic of Korea · linkedin.com/in/streamist · github.com/streamist7/portfolio · streamist7.github.io/portfolio'
-    : 'Republic of Korea · linkedin.com/in/streamist · github.com/streamist7/portfolio · streamist7.github.io/portfolio';
+    ? 'Republic of Korea · streamist@naver.com · linkedin.com/in/streamist · streamist7.github.io/portfolio'
+    : 'Republic of Korea · streamist@naver.com · linkedin.com/in/streamist · streamist7.github.io/portfolio';
 }
 
 function editionBadge(lang, edition) {
@@ -74,7 +74,7 @@ function buildResumeHtml(lang, edition, sub) {
         </div>
         <ul>
           ${pick(r.highlights, lang)
-            .slice(0, 2)
+            .slice(0, r.company.ko === '한양대학교' ? 3 : 2)
             .map((h) => `<li>${esc(h)}</li>`)
             .join('')}
         </ul>
@@ -93,7 +93,7 @@ function buildResumeHtml(lang, edition, sub) {
     .join('');
 
   return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8">
-  <title>${esc(pick(data.meta.name, lang))} — Professional Resume (${lang.toUpperCase()})</title>
+  <title>${esc(pick(data.meta.name, lang))} — Resume (${lang.toUpperCase()})</title>
   <style>
     @page { size: A4 portrait; margin: 13mm 14mm 13mm 14mm; }
     ${BASE_CSS}
@@ -121,7 +121,7 @@ function buildResumeHtml(lang, edition, sub) {
     <header class="header">
       <div class="header-top">
         <h1>${esc(pick(data.meta.name, lang))} ${isKo ? '<span style="font-size:12pt;font-weight:500;color:#475569">Sue-Yeon Yun</span>' : ''}</h1>
-        <span class="badge mono">${esc(editionBadge(lang, edition))}</span>
+        
       </div>
       <div class="tagline">${esc(pick(data.meta.tagline, lang))}</div>
       <div class="contact">${esc(contactLine(lang, edition, sub))}</div>
@@ -158,7 +158,7 @@ function buildResumeHtml(lang, edition, sub) {
     </section>
 
     <footer class="footer-note">
-      <span>${esc(pick(data.meta.name, lang))} — Professional Resume</span>
+      <span>${esc(pick(data.meta.name, lang))} — Resume</span>
       <span>${esc(data.meta.siteUrl)}</span>
     </footer>
   </body></html>`;
@@ -204,13 +204,13 @@ function buildCvHtml(lang, edition, sub) {
         <div class="cv-case-head"><span class="mono blue">${c.code} / ${c.category}</span> — <strong>${esc(pick(c.title, lang))}</strong></div>
         <p><strong>${isKo ? '배경 및 과제:' : 'Context & Problem:'}</strong> ${esc(pick(c.sections.context, lang))} ${esc(pick(c.sections.problem, lang))}</p>
         <p><strong>${isKo ? '전략적 판단 및 실행:' : 'Judgment & Execution:'}</strong> ${esc(pick(c.sections.judgment, lang))} ${esc(pick(c.sections.execution, lang))}</p>
-        <p><strong>${isKo ? '결과 및 범위 한계:' : 'Outcome & Limitations:'}</strong> ${esc(pick(c.sections.outcome, lang))} <span class="muted">(${esc(pick(c.sections.limitations, lang))})</span></p>
+        <p><strong>${isKo ? '성과:' : 'Outcome:'}</strong> ${esc(pick(c.sections.outcome, lang))} </p>
       </div>`
     )
     .join('');
 
   return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8">
-  <title>${esc(pick(data.meta.name, lang))} — Professional CV (${lang.toUpperCase()})</title>
+  <title>${esc(pick(data.meta.name, lang))} — CV (${lang.toUpperCase()})</title>
   <style>
     @page { size: A4 portrait; margin: 13mm 14mm 13mm 14mm; }
     ${BASE_CSS}
@@ -242,7 +242,7 @@ function buildCvHtml(lang, edition, sub) {
     .disclosure { margin-top: 14px; padding: 10px 12px; background: #f1f5f9; border-left: 3px solid #142850; font-size: 8.5pt; }
   </style></head><body>
     <div class="cover-band">
-      <div class="badge mono">${esc(editionBadge(lang, edition))}</div>
+      
       <h1>${esc(pick(data.meta.name, lang))} ${isKo ? '· Sue-Yeon Yun' : '· 윤수연'}</h1>
       <div class="sub">${esc(pick(data.meta.tagline, lang))}</div>
       <div class="meta">${esc(contactLine(lang, edition, sub))}</div>
@@ -286,7 +286,7 @@ function buildCvHtml(lang, edition, sub) {
         .join('')}
       <p style="margin-top:8px;"><strong>${isKo ? '보유 자격:' : 'Certifications:'}</strong> ${esc(pick(data.researchFoundation.certifications, lang).join(' · '))}</p>
 
-      <h2 style="margin-top:16px;">06. ${isKo ? '전문 대외활동 및 공개 원칙' : 'Professional Activities & Disclosure'}</h2>
+      <h2 style="margin-top:16px;">06. ${isKo ? '전문 대외활동' : 'Professional Activities'}</h2>
       <div class="grid-2">
         ${data.researchFoundation.activities
           .map(
@@ -299,9 +299,7 @@ function buildCvHtml(lang, edition, sub) {
           )
           .join('')}
       </div>
-      <div class="disclosure">
-        <strong>${isKo ? '공개 원칙 (Disclosure):' : 'Disclosure:'}</strong> ${esc(pick(data.disclosure, lang))}
-      </div>
+      
     </section>
   </body></html>`;
 }
@@ -334,7 +332,7 @@ function buildPortfolioHtml(lang, edition, sub) {
             <div class="box"><h4>${isKo ? '의사결정 및 실행 (Decision & Execution)' : 'Decision & Execution'}</h4><p>${esc(pick(c.sections.execution, lang))}</p></div>
             <div class="box"><h4>${isKo ? '결과 (Outcome)' : 'Outcome'}</h4><p>${esc(pick(c.sections.outcome, lang))}</p></div>
             <div class="box"><h4>${isKo ? '근거 (Evidence)' : 'Evidence'}</h4><p>${esc(pick(c.sections.evidence, lang))}</p></div>
-            <div class="box limit-box"><h4>${isKo ? '범위 및 한계 (Limitations)' : 'Limitations & Scope Boundary'}</h4><p>${esc(pick(c.sections.limitations, lang))}</p></div>
+            
           </div>
         </div>
         ${slideFooter(idx + 4)}
@@ -343,7 +341,7 @@ function buildPortfolioHtml(lang, edition, sub) {
     .join('');
 
   return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8">
-  <title>${esc(pick(data.meta.name, lang))} — Professional Portfolio (${lang.toUpperCase()})</title>
+  <title>${esc(pick(data.meta.name, lang))} — Business & Strategy Portfolio (${lang.toUpperCase()})</title>
   <style>
     @page { size: A4 landscape; margin: 0; }
     ${BASE_CSS}
@@ -395,7 +393,7 @@ function buildPortfolioHtml(lang, edition, sub) {
     <!-- Slide 1: Cover -->
     <section class="slide cover">
       <div>
-        <div class="mono" style="font-size:8.5pt;letter-spacing:0.14em;color:#9bb8ff;">${esc(editionBadge(lang, edition))}</div>
+        
         <div class="cover-bar" style="margin-top:18px;"></div>
         <h1>${esc(pick(data.about.statement, lang))}</h1>
         <p>${esc(pick(data.about.detail, lang))}</p>
@@ -511,10 +509,10 @@ function buildPortfolioHtml(lang, edition, sub) {
     <!-- Slide 12: Closing & Disclosure -->
     <section class="slide cover">
       <div>
-        <div class="mono" style="font-size:8.5pt;letter-spacing:0.14em;color:#9bb8ff;">12 · CLOSING &amp; DISCLOSURE</div>
+        <div class="mono" style="font-size:8.5pt;letter-spacing:0.14em;color:#9bb8ff;">12 · CONTACT</div>
         <div class="cover-bar" style="margin-top:16px;"></div>
         <h1 style="font-size:25pt;">${esc(pick(data.contact.headline, lang))}</h1>
-        <p style="margin-top:12px;">${esc(pick(data.disclosure, lang))}</p>
+        <p style="margin-top:12px;">${esc(pick(data.contact.note, lang))}</p>
       </div>
       <div style="border-top:1px solid #2c467a;padding-top:14px;">
         <div style="font-size:14pt;font-weight:700;color:#ffffff;">${esc(pick(data.meta.name, lang))} · ${isKo ? 'Sue-Yeon Yun' : '윤수연'}</div>
@@ -529,15 +527,11 @@ function buildPortfolioHtml(lang, edition, sub) {
    4. PRODUCT & TECHNOLOGY PORTFOLIO (~6–7 Slides, A4 Landscape)
    ========================================================================= */
 function buildTechPortfolioHtml(lang, edition, sub) {
-  const isKo = lang === 'ko';
-  const pf = data.productTechnology.projects[0];
-  const kapsule = data.productTechnology.projects[1];
-
-  const slideFooter = (num) =>
-    `<div class="slide-footer"><span>${esc(pick(data.meta.name, lang))} · Product &amp; Technology Portfolio</span><span class="mono">${String(num).padStart(2, '0')} / 07</span></div>`;
-
-  return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8">
-  <title>${esc(pick(data.meta.name, lang))} — Product & Technology Portfolio (${lang.toUpperCase()})</title>
+ const isKo = lang === 'ko';
+ const cases = ['case-sto','case-kapsule'].map(id => data.cases.find(c => c.id === id));
+ const footer = n => `<div class="slide-footer"><span>${esc(pick(data.meta.name,lang))} · Product &amp; Platform Portfolio</span><span>${n} / 5</span></div>`;
+ const panel = (label,key,c) => `<div class="box"><h4>${label}</h4><p>${esc(pick(c.sections[key],lang))}</p></div>`;
+ return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><title>Product &amp; Platform Portfolio</title>
   <style>
     @page { size: A4 landscape; margin: 0; }
     ${BASE_CSS}
@@ -575,138 +569,16 @@ function buildTechPortfolioHtml(lang, edition, sub) {
       display: flex; justify-content: space-between; font-size: 7.8pt; color: #64748b;
     }
     .slide.cover .slide-footer { border-color: #2c467a; color: #9bb8ff; }
-  </style></head><body>
-
-    <!-- Slide 1: Cover -->
-    <section class="slide cover">
-      <div>
-        <div class="mono" style="font-size:8.5pt;letter-spacing:0.14em;color:#9bb8ff;">${esc(editionBadge(lang, edition))}</div>
-        <div class="cover-bar" style="margin-top:18px;"></div>
-        <h1>Product &amp; Technology Portfolio</h1>
-        <p>${esc(pick(data.productTechnology.intro, lang))}</p>
-      </div>
-      <div>
-        <div style="font-size:14pt;font-weight:700;color:#ffffff;">${esc(pick(data.meta.name, lang))} · ${isKo ? 'Sue-Yeon Yun' : '윤수연'}</div>
-        <div style="font-size:9pt;color:#b9ceff;margin-top:4px;">${esc(contactLine(lang, edition, sub))}</div>
-      </div>
-      ${slideFooter(1)}
-    </section>
-
-    <!-- Slide 2: System Architecture Diagram -->
-    <section class="slide">
-      <div class="slide-kicker mono">02 · CASE 01 ARCHITECTURE · STREAMIST7/PORTFOLIO</div>
-      <h2>${isKo ? 'Portfolio 시스템 아키텍처 및 자동 검증 파이프라인' : 'Portfolio — System Architecture & Automated QA Pipeline'}</h2>
-      <div class="svg-frame" style="flex:1;display:flex;align-items:center;">${archSvg}</div>
-      ${slideFooter(2)}
-    </section>
-
-    <!-- Slide 3: Product Objective, Problem, Scope & Architecture -->
-    <section class="slide">
-      <div class="slide-kicker mono">03 · PRODUCT DEFINITION &amp; TECHNICAL RATIONALE</div>
-      <h2>${esc(pick(pf.title, lang))} — ${isKo ? '제품 정의 및 구조 설계' : 'Product Definition & Architecture'}</h2>
-      <div class="grid-2" style="flex:1;">
-        ${pf.specs
-          .slice(0, 4)
-          .map((sp) => `<div class="box"><h4>${esc(pick(sp.label, lang))}</h4><p>${esc(pick(sp.value, lang))}</p></div>`)
-          .join('')}
-      </div>
-      ${slideFooter(3)}
-    </section>
-
-    <!-- Slide 4: Tech Stack, Key Decisions, AI Workflow & QA -->
-    <section class="slide">
-      <div class="slide-kicker mono">04 · ENGINEERING GOVERNANCE &amp; AI WORKFLOW</div>
-      <h2>${isKo ? '기술 스택 선택, 핵심 의사결정 및 AI 협업 통제' : 'Technology Trade-Offs, Key Decisions & AI-Assisted Workflow'}</h2>
-      <div class="grid-2" style="flex:1;">
-        ${pf.specs
-          .slice(4, 8)
-          .map((sp, i) => `<div class="box ${i === 2 ? 'accent-box' : ''}"><h4>${esc(pick(sp.label, lang))}</h4><p>${esc(pick(sp.value, lang))}</p></div>`)
-          .join('')}
-      </div>
-      ${slideFooter(4)}
-    </section>
-
-    <!-- Slide 5: Static & Browser Verification Matrix -->
-    <section class="slide">
-      <div class="slide-kicker mono">05 · TESTING, SECURITY &amp; RELEASE DISCIPLINE</div>
-      <h2>${isKo ? '정적 검증 · 개인정보 차단 · Playwright 브라우저 회귀 검증 체계' : 'Static Checks, PII Leak Guard & Playwright Browser Regression'}</h2>
-      <div class="grid-3" style="flex:1;">
-        <div class="box">
-          <h4>01 · ${isKo ? '정적 검증 (validate.yml)' : 'Static Validation'}</h4>
-          <ul>
-            <li>${isKo ? 'JavaScript 구문 검사 (node --check)' : 'JavaScript syntax check (node --check)'}</li>
-            <li>${isKo ? 'data/portfolio.json ↔ index.html / README.md 동기화 확인' : 'SSOT JSON ↔ HTML & README sync check'}</li>
-            <li>${isKo ? '중복 HTML ID 및 로컬 자산·PDF 링크 무결성 검증' : 'Duplicate ID & local asset/PDF path checks'}</li>
-            <li>${isKo ? '한영(KR/EN) 콘텐츠 누락 여부 전수 검사' : 'Bilingual KR/EN parity validation'}</li>
-          </ul>
-        </div>
-        <div class="box accent-box">
-          <h4>02 · ${isKo ? '보안 및 공개 범위 통제' : 'Security & Disclosure Guard'}</h4>
-          <ul>
-            <li>${isKo ? 'CI 단계 전화번호·개인 이메일·생년월일·주소 패턴 자동 차단' : 'Automated CI blocking for phone, email, DOB, and address patterns'}</li>
-            <li>${isKo ? '비공개 프로젝트 및 회사 기밀 키워드 자동 차단' : 'Automated guard against excluded/confidential identifiers'}</li>
-            <li>${isKo ? '공개용 PDF(저장소 포함)와 제출용 PDF(로컬 분리) 엄격 구분' : 'Strict separation of Public PDFs vs local Submission PDFs'}</li>
-          </ul>
-        </div>
-        <div class="box">
-          <h4>03 · ${isKo ? '브라우저 회귀 (browser.yml)' : 'Playwright E2E Regression'}</h4>
-          <ul>
-            <li>${isKo ? '초기 렌더링 및 외부 README 실시간 호출 차단 상태 동작' : 'Local rendering with remote raw-GitHub fetch blocked'}</li>
-            <li>${isKo ? '한영 전환·유지, Light/Dark 테마 전환·유지' : 'KR/EN & Light/Dark persistence checks'}</li>
-            <li>${isKo ? '키보드 화살표 탭 전환, 경력 상세, 공개 문서 링크, 모바일 390px 오버플로우, no-JS 폴백' : 'Keyboard tab nav, career details, PDF links, 390px mobile fit, no-JS fallback'}</li>
-          </ul>
-        </div>
-      </div>
-      ${slideFooter(5)}
-    </section>
-
-    <!-- Slide 6: Case 02 KAPSULE & Confidential Scope -->
-    <section class="slide">
-      <div class="slide-kicker mono">06 · CASE 02 · INTERNAL PRODUCT STRATEGY</div>
-      <h2>${esc(pick(kapsule.title, lang))}</h2>
-      <p style="font-size:10pt;color:#142850;font-weight:600;margin-bottom:14px;">${esc(pick(kapsule.summary, lang))}</p>
-      <div class="grid-2" style="flex:1;">
-        <div class="box">
-          <h4>${isKo ? '사업 Pivot 연계 기획 및 역할' : 'Pivot-Aligned Planning & Role'}</h4>
-          <p>${esc(pick(data.cases[5].sections.context, lang))}</p>
-          <p style="margin-top:8px;">${esc(pick(data.cases[5].sections.role, lang))}</p>
-          <p style="margin-top:8px;"><strong>${isKo ? '전략적 판단:' : 'Strategic Judgment:'}</strong> ${esc(pick(data.cases[5].sections.judgment, lang))}</p>
-        </div>
-        <div class="box accent-box">
-          <h4>${isKo ? '실행 성과 및 비공개 원칙' : 'Execution & Disclosure Boundary'}</h4>
-          <p>${esc(pick(data.cases[5].sections.execution, lang))}</p>
-          <p style="margin-top:8px;"><strong>${isKo ? '성과:' : 'Outcome:'}</strong> ${esc(pick(data.cases[5].sections.outcome, lang))}</p>
-          <p style="margin-top:8px;color:#475569;"><strong>${isKo ? '공개 제한:' : 'Disclosure Limit:'}</strong> ${esc(pick(data.cases[5].sections.limitations, lang))}</p>
-        </div>
-      </div>
-      ${slideFooter(6)}
-    </section>
-
-    <!-- Slide 7: Public Evidence Links & Governance -->
-    <section class="slide cover">
-      <div>
-        <div class="mono" style="font-size:8.5pt;letter-spacing:0.14em;color:#9bb8ff;">07 · VERIFIABLE PUBLIC EVIDENCE</div>
-        <div class="cover-bar" style="margin-top:16px;"></div>
-        <h1 style="font-size:24pt;">${isKo ? '공개 코드, 변경 이력 및 자동 검증 근거' : 'Public Code, Change History & Automated Validation Evidence'}</h1>
-        <ul style="margin-top:16px;font-size:10.5pt;">
-          <li style="color:#e2ecff;margin-bottom:8px;"><strong>Live Website:</strong> ${esc(data.meta.siteUrl)}</li>
-          <li style="color:#e2ecff;margin-bottom:8px;"><strong>Public Repository:</strong> ${esc(data.meta.repoUrl)}</li>
-          <li style="color:#e2ecff;margin-bottom:8px;"><strong>Pull Request #1 (V2 Refactor):</strong> ${esc(data.meta.prUrl)}</li>
-          <li style="color:#e2ecff;margin-bottom:8px;"><strong>GitHub Actions CI Runs:</strong> ${esc(data.meta.actionsUrl)}</li>
-        </ul>
-      </div>
-      <div style="border-top:1px solid #2c467a;padding-top:14px;">
-        <p style="font-size:9pt;color:#cbd5e1;margin-bottom:6px;">${esc(pick(data.disclosure, lang))}</p>
-        <div style="font-size:9.5pt;color:#9bb8ff;">${esc(contactLine(lang, edition, sub))}</div>
-      </div>
-      ${slideFooter(7)}
-    </section>
-  </body></html>`;
+  </style>
+</head><body>
+<section class="slide cover"><div><div class="cover-bar"></div><h1>Product &amp; Platform Portfolio</h1><p>${esc(pick(data.productTechnology.intro,lang))}</p></div><div>${esc(pick(data.meta.name,lang))}<p>${esc(contactLine(lang,edition,sub))}</p></div>${footer(1)}</section>
+${cases.map((c,i)=>`<section class="slide"><div class="slide-kicker">0${i+1} · BUSINESS MODEL</div><h2>${esc(pick(c.title,lang))}</h2><div class="grid-2">${panel(isKo?'사업 배경':'Context','context',c)}${panel(isKo?'사업 과제':'Business Challenge','problem',c)}${panel(isKo?'담당 역할':'Role','role',c)}${panel(isKo?'전략적 판단':'Strategic Judgment','judgment',c)}</div>${footer(i*2+2)}</section><section class="slide"><div class="slide-kicker">0${i+1} · PLATFORM DELIVERY</div><h2>${esc(pick(c.title,lang))}</h2><div class="grid-2">${panel(isKo?'실행':'Execution','execution',c)}${panel(isKo?'성과':'Outcome','outcome',c)}</div><p style="margin-top:20px">${esc(contactLine(lang,edition,sub))}</p>${footer(i*2+3)}</section>`).join('')}
+</body></html>`;
 }
 
 function renderPdf(htmlPath, pdfPath) {
   execFileSync(
-    '/usr/bin/google-chrome',
+    process.env.CHROME_BIN || '/usr/bin/google-chrome',
     [
       '--headless=new',
       '--disable-gpu',
