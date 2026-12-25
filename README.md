@@ -74,11 +74,31 @@ My experience in executive operations, strategic planning, new ventures and glob
 - [ko] 검증 범위: 개편 브랜치의 자동 검증 통과 기록. 실제 공개 사이트 배포 여부와는 구분.
 - [en] Evidence: passing automated checks on the refactor branch, distinct from production deployment.
 
+### BIBC | 부산 국제 블록체인 센터
+- [ko] 역할: 복합개발 사업 추진 총괄.
+- [en] Role: mixed-use development project lead.
+- [ko] 판단: 업무시설 외 집객시설을 통해 상업적 타당성을 높이는 방향을 검토.
+- [en] Judgment: assessed non-office anchor uses to strengthen commercial viability.
+- [ko] 실행: 투자자 및 관계기관 협의, 인허가 조율, 앵커테넌트 유치 추진. LOI 및 MOU 확보는 확정 투자나 입점을 의미하지 않음.
+- [en] Execution: investor and stakeholder engagement, permitting coordination and anchor tenant outreach. LOIs and MOUs do not establish committed investment or occupancy.
+
+### Development Finance STO | 개발금융 STO
+- [ko] 역할: 개발단계 부동산 STO 플랫폼 기획 및 프로토타입 개발 관리.
+- [en] Role: development-stage real estate STO platform planning and prototype delivery management.
+- [ko] 판단: 기존 준공 부동산 중심 모델과 달리 개발금융 대안을 검토.
+- [en] Judgment: explored an alternative development-financing model rather than focusing on completed properties.
+- [ko] 결과: 프로토타입 개발 및 법률 검토 지원. 상용 서비스 출시와 구분.
+- [en] Outcome: prototype development and legal review support, distinct from a commercial launch.
+
 ## Career | 주요 경력
 
+### MP Corporation | 엠피코퍼레이션
+- [ko] CEO Staff (기능상 역할), 2026.06–현재: 경영진 의사결정 지원, 전략 과제 및 KAPSULE 플랫폼 개발.
+- [en] CEO Staff (functional role), Jun 2026–Present: executive decision support, strategic initiatives and KAPSULE platform development.
+
 ### Executive & Service Operations | 경영 및 서비스 운영
-- [ko] 모드파티 — COO: 서비스 및 행사 운영, 고객경험, 협업 체계와 운영 지표 관리 경험.
-- [en] MODPARTY — COO: experience overseeing service and event operations, customer experience, collaboration and operating metrics.
+- [ko] 모드파티 — COO (2025.11–2026.02): 서비스 및 행사 운영, 고객경험, 협업 체계와 운영 지표 관리 경험.
+- [en] MODPARTY — COO (2025.11–2026.02): experience overseeing service and event operations, customer experience, collaboration and operating metrics.
 - [ko] 팬메이트 — COO (2025.04–2025.06): 중장기 비전·경영계획, OKR/KPI, 사업개발 및 조직 운영.
 - [en] Fanmate — COO (2025.04–2025.06): long-term vision, business planning, OKRs/KPIs, business development and organizational operations.
 
@@ -103,6 +123,16 @@ My experience in executive operations, strategic planning, new ventures and glob
 - [en] Haenglim Architects (2016.12–2018.03) — CM Technical Division / Assistant Manager (대리): business proposals, project management and pursuit coordination.
 - [ko] 한양대학교 (2012.12–2016.12) — CM/CIC 연구실 / 실장: 연구과제 기획, R&D 및 컨설팅.
 - [en] Hanyang University (2012.12–2016.12) — CM/CIC Lab / Lab Manager (실장): research planning, R&D and consulting.
+
+## Product & Technology | 제품 및 기술
+
+### KAPSULE | KAPSULE
+- [ko] 전략 과제 및 플랫폼 개발 지원.
+- [en] Strategic initiative and platform development support.
+
+### Public Portfolio | 공개 포트폴리오
+- [ko] 정적 웹사이트, 콘텐츠 동기화 및 자동 브라우저 검증. 공개 저장소에서 변경 이력 확인 가능.
+- [en] Static website, content synchronization and automated browser validation. Change history is available in the public repository.
 
 ## Approach
 
