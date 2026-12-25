@@ -1,6 +1,8 @@
 name: Browser regression
 on:
   pull_request:
+  push:
+    branches: [main, refactor/portfolio-v2]
   workflow_dispatch:
 permissions:
   contents: read
@@ -15,5 +17,5 @@ jobs:
           node-version: '22'
       - run: npm install --no-save --package-lock=false @playwright/test@1.51.1
       - run: npx playwright install chromium
-      - run: mkdir -p .preview/portfolio && cp index.html README.md .preview/portfolio/ && cp -r assets .preview/portfolio/
+      - run: mkdir -p .preview/portfolio && cp index.html README.md .preview/portfolio/ && cp -r assets docs .preview/portfolio/
       - run: npx playwright test
