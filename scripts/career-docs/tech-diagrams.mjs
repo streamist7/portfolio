@@ -884,61 +884,75 @@ export function svgTwineSequence(lang) {
    -------------------------------------------------------------------------- */
 export function svgCompetencyMatrix(lang) {
   const rows = [
-    [t(lang, '제품 전략 (Product Strategy)', 'Product Strategy'), '●', '●', '●', '●', t(lang, '산업 문제 정의 → 제품 구조화', 'Domain problem to product model')],
-    [t(lang, '요구사항 정의 (Requirements)', 'Requirements Engineering'), '●', '●', '●', '●', t(lang, '업무 규칙·제한 정책·경계 명문화', 'Explicit rules, limits &amp; boundaries')],
-    [t(lang, '시스템 아키텍처 (Architecture)', 'System Architecture'), '●', '●', '●', '●', t(lang, 'Modular Monolith · Client · Workers · Mobile', 'Monolith · Client-only · Workers · Mobile')],
-    [t(lang, '데이터 모델링 (Data Modeling)', 'Data Modeling'), '●', '◐', '●', '●', t(lang, '비1:1 부동산 모델 · 시즌 상태 · 1:1 멤버십', 'Non-1:1 Asset · Season State · 1:1 Space')],
-    [t(lang, '비즈니스 로직 (Business Logic)', 'Business Logic'), '●', '●', '●', '◐', t(lang, '청구/대사 엔진 · OCR 정책 · 경기 시뮬레이션', 'Billing engine · OCR rules · Match sim')],
-    [t(lang, '프론트·백엔드 구현 (Full-Stack)', 'Frontend &amp; Backend'), '●', '●', '●', '●', t(lang, 'Next.js/FastAPI · TS · JS/Workers · RN/Expo', 'Next.js/FastAPI · TS · Workers · RN/Expo')],
-    [t(lang, 'API 통합 (API Integration)', 'API Integration'), '●', '◐', '●', '●', t(lang, 'BFF ↔ FastAPI · Supabase · Expo Push', 'BFF ↔ FastAPI · Supabase · Expo Push')],
-    [t(lang, '인증·인가 (AuthN &amp; AuthZ)', 'AuthN &amp; AuthZ'), '●', '○', '●', '●', t(lang, 'JWT/JWKS · Cloudflare Access · OTP + RLS', 'JWT/JWKS · CF Access · OTP + RLS')],
-    [t(lang, '테스트·QA (Testing &amp; QA)', 'Testing &amp; QA'), '●', '●', '●', '●', t(lang, '38/38 · 30/30&amp;49/49 · 56경기 · 151/151(브랜치)', '38/38 · Unit/E2E · 56-match · 151/151(branch)')],
-    [t(lang, 'CI/CD 자동화 (CI/CD)', 'CI/CD'), '◐', '●', '◐', '●', t(lang, 'GitHub Actions 교차 브라우저·오프라인 CI', 'GitHub Actions cross-browser &amp; offline CI')],
-    [t(lang, '클라우드 배포 (Cloud Deployment)', 'Cloud Deployment'), '◐', '●', '●', '◐', t(lang, 'Cloudflare Pages QA · Protected Alpha Worker', 'Cloudflare Pages QA · Protected Alpha')],
-    [t(lang, '보안·운영 거버넌스 (Governance)', 'Security &amp; Governance'), '●', '●', '●', '●', t(lang, 'RLS 격리 · Zero-Upload · MLS 경계 · 범위 구분', 'RLS · Zero-Upload · MLS · Honest scope')]
+    [
+      t(lang, '01 · 제품 설계 및 요구사항', '01 · Product &amp; Requirements'),
+      '●', '●', '●', '●',
+      t(lang, '산업 문제 정의 · 규칙/제한 명문화 · 기업 STO·KAPSULE 연계', 'Domain framing · explicit rules/limits · corporate STO &amp; KAPSULE')
+    ],
+    [
+      t(lang, '02 · 시스템 아키텍처', '02 · System Architecture'),
+      '●', '●', '●', '●',
+      t(lang, 'Modular Monolith · Browser-local · Workers/D1 · RN/Expo', 'Modular Monolith · Browser-local · Workers/D1 · RN/Expo')
+    ],
+    [
+      t(lang, '03 · 데이터 모델 &amp; 업무 로직', '03 · Data Model &amp; Logic'),
+      '●', '●', '●', '●',
+      t(lang, '비1:1 부동산/원장 · PDF/OCR 레이어 · 경기엔진 · 1:1 멤버십', 'Non-1:1 Asset/Ledger · PDF/OCR Layers · Match Engine · 1:1 Space')
+    ],
+    [
+      t(lang, '04 · 보안 및 접근제어', '04 · Security &amp; Access'),
+      '●', '●', '●', '●',
+      t(lang, 'BFF+JWT/JWKS+RLS · Zero-Upload · CF Access · OTP+RLS+MLS', 'BFF+JWT/JWKS+RLS · Zero-Upload · CF Access · OTP+RLS+MLS')
+    ],
+    [
+      t(lang, '05 · 테스트 및 품질 검증', '05 · Testing &amp; Verification'),
+      '●', '●', '●', '●',
+      t(lang, '원격 QA 38/38 · 3대 브라우저/Poppler · 56경기 · 실기기/CI', 'Remote QA 38/38 · 3-Browser/Poppler · 56-Match · Device/CI')
+    ],
+    [
+      t(lang, '06 · 배포 및 운영 거버넌스', '06 · Deployment &amp; Ops'),
+      '◐', '●', '●', '◐',
+      t(lang, 'Cloudflare Pages QA 배포 · Protected Alpha · GitHub Actions', 'Cloudflare Pages Live QA · Protected Alpha · GitHub Actions')
+    ]
   ];
 
   const rowSvg = rows
     .map((r, i) => {
-      const y = 68 + i * 33;
-      const bg = i % 2 === 0 ? '#1b2333' : '#161d2b';
+      const y = 74 + i * 60;
+      const bg = i % 2 === 0 ? '#1b2333' : '#151c29';
       const dot = (val, cx) => {
-        if (val === '●') return `<circle cx="${cx}" cy="${y + 16}" r="6.5" fill="#4c76f6"/><circle cx="${cx}" cy="${y + 16}" r="2.5" fill="#ffffff"/>`;
-        if (val === '◐') return `<circle cx="${cx}" cy="${y + 16}" r="6.5" fill="none" stroke="#8fb0ff" stroke-width="1.8"/><path d="M${cx} ${y + 9.5} A6.5 6.5 0 0 1 ${cx} ${y + 22.5} Z" fill="#8fb0ff"/>`;
-        return `<circle cx="${cx}" cy="${y + 16}" r="5.5" fill="none" stroke="#475569" stroke-width="1.4"/>`;
+        if (val === '●') return `<circle cx="${cx}" cy="${y + 29}" r="9" fill="#4c76f6"/><circle cx="${cx}" cy="${y + 29}" r="3.5" fill="#ffffff"/>`;
+        return `<circle cx="${cx}" cy="${y + 29}" r="9" fill="none" stroke="#8fb0ff" stroke-width="2"/><path d="M${cx} ${y + 20} A9 9 0 0 1 ${cx} ${y + 38} Z" fill="#8fb0ff"/>`;
       };
       return `
-        <rect x="16" y="${y}" width="1128" height="32" fill="${bg}"/>
-        <text x="28" y="${y + 20}" font-size="11.6" font-weight="600" fill="#f1f5f9">${r[0]}</text>
-        ${dot(r[1], 365)}
-        ${dot(r[2], 485)}
-        ${dot(r[3], 605)}
-        ${dot(r[4], 725)}
-        <text x="795" y="${y + 20}" font-size="11.2" fill="#cbd5e1">${r[5]}</text>
+        <rect x="16" y="${y}" width="1128" height="58" rx="3" fill="${bg}"/>
+        <text x="30" y="${y + 34}" font-size="14.2" font-weight="700" fill="#ffffff">${r[0]}</text>
+        ${dot(r[1], 325)}
+        ${dot(r[2], 415)}
+        ${dot(r[3], 505)}
+        ${dot(r[4], 595)}
+        <text x="656" y="${y + 34}" font-size="13" fill="#dbe7ff">${r[5]}</text>
       `;
     })
     .join('');
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 492" width="1160" height="492" font-family="${FONT}">
-    <rect x="0" y="0" width="1160" height="492" rx="5" fill="#111827" stroke="#2c3e5e" stroke-width="1.2"/>
-    <rect x="0" y="0" width="1160" height="58" rx="4" fill="#0f213d"/>
-    <text x="28" y="34" font-family="${MONO}" font-size="11.7" font-weight="700" fill="#8fb0ff">12 ENGINEERING COMPETENCIES</text>
-    <text x="365" y="34" text-anchor="middle" font-family="${MONO}" font-size="11.2" font-weight="700" fill="#ffffff">ASSET ONE</text>
-    <text x="485" y="34" text-anchor="middle" font-family="${MONO}" font-size="11.2" font-weight="700" fill="#ffffff">DARUDESK</text>
-    <text x="605" y="34" text-anchor="middle" font-family="${MONO}" font-size="11.2" font-weight="700" fill="#ffffff">PITCH11</text>
-    <text x="725" y="34" text-anchor="middle" font-family="${MONO}" font-size="11.2" font-weight="700" fill="#ffffff">TWINE</text>
-    <text x="795" y="34" font-family="${MONO}" font-size="11.2" font-weight="700" fill="#8fb0ff">VERIFIED IMPLEMENTATION EVIDENCE</text>
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 478" width="1160" height="478" font-family="${FONT}">
+    <rect x="0" y="0" width="1160" height="478" rx="5" fill="#111827" stroke="#2c3e5e" stroke-width="1.3"/>
+    <rect x="0" y="0" width="1160" height="62" rx="4" fill="#0f213d"/>
+    <text x="30" y="37" font-family="${MONO}" font-size="12.8" font-weight="700" fill="#8fb0ff">CORE TECHNICAL CAPABILITIES</text>
+    <text x="325" y="37" text-anchor="middle" font-family="${MONO}" font-size="12" font-weight="700" fill="#ffffff">ASSET ONE</text>
+    <text x="415" y="37" text-anchor="middle" font-family="${MONO}" font-size="12" font-weight="700" fill="#ffffff">DARUDESK</text>
+    <text x="505" y="37" text-anchor="middle" font-family="${MONO}" font-size="12" font-weight="700" fill="#ffffff">PITCH11</text>
+    <text x="595" y="37" text-anchor="middle" font-family="${MONO}" font-size="12" font-weight="700" fill="#ffffff">TWINE</text>
+    <text x="656" y="37" font-family="${MONO}" font-size="12" font-weight="700" fill="#8fb0ff">IMPLEMENTATION &amp; VERIFICATION EVIDENCE</text>
 
     ${rowSvg}
 
-    <!-- Legend Footer -->
-    <g transform="translate(28, 474)">
-      <circle cx="6" cy="-4" r="5" fill="#4c76f6"/><circle cx="6" cy="-4" r="2" fill="#ffffff"/>
-      <text x="18" y="0" font-size="10.7" fill="#cbd5e1">${t(lang, '핵심 설계·구현 근거 확인', 'Primary Verified Depth')}</text>
-      <circle cx="196" cy="-4" r="5" fill="none" stroke="#8fb0ff" stroke-width="1.5"/>
-      <text x="208" y="0" font-size="10.7" fill="#cbd5e1">${t(lang, '부분 적용 / QA·Alpha 범위', 'Supporting / QA-Alpha Scope')}</text>
-      <circle cx="386" cy="-4" r="4.5" fill="none" stroke="#475569" stroke-width="1.3"/>
-      <text x="398" y="0" font-size="10.7" fill="#94a3b8">${t(lang, '의도적 미적용 (예: DaruDesk 무가입 설계)', 'Intentionally Omitted (e.g., No-Signup Design)')}</text>
+    <g transform="translate(30, 456)">
+      <circle cx="7" cy="-5" r="6" fill="#4c76f6"/><circle cx="7" cy="-5" r="2.2" fill="#ffffff"/>
+      <text x="22" y="0" font-size="12" fill="#cbd5e1">${t(lang, '핵심 설계·구현 근거 확인', 'Primary Verified Depth')}</text>
+      <circle cx="240" cy="-5" r="6" fill="none" stroke="#8fb0ff" stroke-width="1.8"/>
+      <text x="255" y="0" font-size="12" fill="#cbd5e1">${t(lang, 'QA / Alpha / 개발 환경 검증 단계', 'QA / Alpha / Dev-Stage Scope')}</text>
     </g>
   </svg>`;
 }

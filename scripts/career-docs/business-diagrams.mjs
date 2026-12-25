@@ -240,45 +240,55 @@ export function svgCooOperatingModel(lang) {
     </defs>
     <rect width="1140" height="215" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3"/>
     <rect width="1140" height="34" rx="4" fill="#142850"/>
-    <text x="18" y="22" font-family="${FONT_MONO}" font-size="11.5" font-weight="700" letter-spacing="1" fill="#ffffff">COO OPERATING SYSTEM · FROM EXECUTIVE MANDATE TO REPEATABLE CADENCE</text>
+    <text x="18" y="22" font-family="${FONT_MONO}" font-size="11.5" font-weight="700" letter-spacing="1" fill="#ffffff">COO OPERATING MODEL · GOVERNANCE, PRIORITIZATION, ALIGNMENT &amp; EXECUTION</text>
 
-    <g transform="translate(20, 52)">
-      <rect width="250" height="142" rx="4" fill="#f6f4ee" stroke="#142850" stroke-width="1.3"/>
-      <text x="16" y="26" font-family="${FONT_MONO}" font-size="10.5" font-weight="700" fill="#2451d8">01 · DIRECTION</text>
-      <text x="16" y="52" font-size="14.5" font-weight="800" fill="#142850">${t(lang, '경영계획 · 우선순위', 'Business Plan &amp; Focus')}</text>
-      <text x="16" y="78" font-size="11.8" fill="#334155">${t(lang, '중장기 비전·연간 경영계획', 'Mid-term strategy &amp; annual')}</text>
-      <text x="16" y="98" font-size="11.8" fill="#334155">${t(lang, 'Go / Hold / Drop 신사업 기준', 'Go/Hold/Drop venture gates')}</text>
-      <text x="16" y="124" font-family="${FONT_MONO}" font-size="10" fill="#526071">CEO-Direct Alignment</text>
+    <g transform="translate(18, 52)">
+      <rect width="204" height="142" rx="4" fill="#f6f4ee" stroke="#142850" stroke-width="1.3"/>
+      <text x="14" y="24" font-family="${FONT_MONO}" font-size="10" font-weight="700" fill="#2451d8">01 · GOVERNANCE</text>
+      <text x="14" y="50" font-size="14" font-weight="800" fill="#142850">${t(lang, '경영 거버넌스', 'Management Governance')}</text>
+      <text x="14" y="76" font-size="11.5" fill="#334155">${t(lang, '대표이사 직속 의사결정', 'CEO-direct decision')}</text>
+      <text x="14" y="96" font-size="11.5" fill="#334155">${t(lang, '승인 라인·책임 명문화', 'authority &amp; escalation')}</text>
+      <text x="14" y="124" font-family="${FONT_MONO}" font-size="10" fill="#526071">Decision Architecture</text>
     </g>
-    <line x1="270" y1="123" x2="298" y2="123" stroke="#2451d8" stroke-width="2.2" marker-end="url(#arrCoo)"/>
+    <line x1="222" y1="123" x2="240" y2="123" stroke="#2451d8" stroke-width="2" marker-end="url(#arrCoo)"/>
 
-    <g transform="translate(304, 52)">
-      <rect width="250" height="142" rx="4" fill="#2451d8"/>
-      <text x="16" y="26" font-family="${FONT_MONO}" font-size="10.5" font-weight="700" fill="#dbe7ff">02 · ALIGNMENT</text>
-      <text x="16" y="52" font-size="14.5" font-weight="800" fill="#ffffff">${t(lang, '전사 OKR · KPI 체계', 'OKR &amp; KPI Architecture')}</text>
-      <text x="16" y="78" font-size="11.8" fill="#e2ecff">${t(lang, '매출·비용·ROI·고객경험 지표', 'Revenue, cost, ROI &amp; CX KPIs')}</text>
-      <text x="16" y="98" font-size="11.8" fill="#e2ecff">${t(lang, '부서별 책임·승인 라인 명문화', 'Clear ownership &amp; approvals')}</text>
-      <text x="16" y="124" font-family="${FONT_MONO}" font-size="10" fill="#ffffff">Shared Scorecards</text>
+    <g transform="translate(244, 52)">
+      <rect width="204" height="142" rx="4" fill="#2451d8"/>
+      <text x="14" y="24" font-family="${FONT_MONO}" font-size="10" font-weight="700" fill="#dbe7ff">02 · PRIORITIZATION</text>
+      <text x="14" y="50" font-size="14" font-weight="800" fill="#ffffff">${t(lang, '사업 우선순위 설정', 'Business Prioritization')}</text>
+      <text x="14" y="76" font-size="11.5" fill="#e2ecff">${t(lang, '연간 계획·리소스 배분', 'Annual plans &amp; capital')}</text>
+      <text x="14" y="96" font-size="11.5" fill="#e2ecff">${t(lang, 'Go / Hold / Drop 기준', 'Go/Hold/Drop gates')}</text>
+      <text x="14" y="124" font-family="${FONT_MONO}" font-size="10" fill="#ffffff">Portfolio Focus</text>
     </g>
-    <line x1="554" y1="123" x2="582" y2="123" stroke="#2451d8" stroke-width="2.2" marker-end="url(#arrCoo)"/>
+    <line x1="448" y1="123" x2="466" y2="123" stroke="#2451d8" stroke-width="2" marker-end="url(#arrCoo)"/>
 
-    <g transform="translate(588, 52)">
-      <rect width="250" height="142" rx="4" fill="#f6f4ee" stroke="#142850" stroke-width="1.3"/>
-      <text x="16" y="26" font-family="${FONT_MONO}" font-size="10.5" font-weight="700" fill="#2451d8">03 · EXECUTION</text>
-      <text x="16" y="52" font-size="14.5" font-weight="800" fill="#142850">${t(lang, '운영 매뉴얼 · 협업 툴', 'Workflows &amp; Tooling')}</text>
-      <text x="16" y="78" font-size="11.8" fill="#334155">${t(lang, 'Notion·Slack 협업 흐름 정착', 'Notion &amp; Slack cadence')}</text>
-      <text x="16" y="98" font-size="11.8" fill="#334155">${t(lang, '멀티 브랜드 현장 운영 표준화', 'Multi-brand service manuals')}</text>
-      <text x="16" y="124" font-family="${FONT_MONO}" font-size="10" fill="#526071">MODPARTY · Fanmate</text>
+    <g transform="translate(470, 52)">
+      <rect width="204" height="142" rx="4" fill="#f6f4ee" stroke="#142850" stroke-width="1.3"/>
+      <text x="14" y="24" font-family="${FONT_MONO}" font-size="10" font-weight="700" fill="#2451d8">03 · ALIGNMENT</text>
+      <text x="14" y="50" font-size="14" font-weight="800" fill="#142850">${t(lang, '조직 정렬', 'Org Alignment')}</text>
+      <text x="14" y="76" font-size="11.5" fill="#334155">${t(lang, '멀티 브랜드·부서 R&amp;R', 'Cross-brand &amp; dept R&amp;R')}</text>
+      <text x="14" y="96" font-size="11.5" fill="#334155">${t(lang, '사업 제안·실행 기준', 'Unified operating rules')}</text>
+      <text x="14" y="124" font-family="${FONT_MONO}" font-size="10" fill="#526071">MODPARTY · Fanmate</text>
     </g>
-    <line x1="838" y1="123" x2="866" y2="123" stroke="#2451d8" stroke-width="2.2" marker-end="url(#arrCoo)"/>
+    <line x1="674" y1="123" x2="692" y2="123" stroke="#2451d8" stroke-width="2" marker-end="url(#arrCoo)"/>
 
-    <g transform="translate(872, 52)">
-      <rect width="248" height="142" rx="4" fill="#0f213d"/>
-      <text x="16" y="26" font-family="${FONT_MONO}" font-size="10.5" font-weight="700" fill="#8fb0ff">04 · ACCOUNTABILITY</text>
-      <text x="16" y="52" font-size="14.5" font-weight="800" fill="#ffffff">${t(lang, '월간 리뷰 · 리소스 재배분', 'Monthly Review Loop')}</text>
-      <text x="16" y="78" font-size="11.8" fill="#dbe7ff">${t(lang, '현장 병목 진단 및 개선 반영', 'Field bottleneck diagnosis')}</text>
-      <text x="16" y="98" font-size="11.8" fill="#dbe7ff">${t(lang, '신규 프로그램·파트너십 확장', 'New programs &amp; partnerships')}</text>
-      <text x="16" y="124" font-family="${FONT_MONO}" font-size="10" fill="#8fb0ff">Continuous Governance</text>
+    <g transform="translate(696, 52)">
+      <rect width="204" height="142" rx="4" fill="#f6f4ee" stroke="#142850" stroke-width="1.3"/>
+      <text x="14" y="24" font-family="${FONT_MONO}" font-size="10" font-weight="700" fill="#2451d8">04 · PERFORMANCE</text>
+      <text x="14" y="50" font-size="14" font-weight="800" fill="#142850">${t(lang, '성과 관리 체계', 'Performance Mgmt')}</text>
+      <text x="14" y="76" font-size="11.5" fill="#334155">${t(lang, '매출·비용·ROI·CX 지표', 'Revenue, cost, ROI &amp; CX')}</text>
+      <text x="14" y="96" font-size="11.5" fill="#334155">${t(lang, '월간 리뷰·병목 진단', 'Monthly review cadence')}</text>
+      <text x="14" y="124" font-family="${FONT_MONO}" font-size="10" fill="#526071">Scorecards &amp; Reviews</text>
+    </g>
+    <line x1="900" y1="123" x2="918" y2="123" stroke="#2451d8" stroke-width="2" marker-end="url(#arrCoo)"/>
+
+    <g transform="translate(922, 52)">
+      <rect width="200" height="142" rx="4" fill="#0f213d"/>
+      <text x="14" y="24" font-family="${FONT_MONO}" font-size="10" font-weight="700" fill="#8fb0ff">05 · INFRASTRUCTURE</text>
+      <text x="14" y="50" font-size="14" font-weight="800" fill="#ffffff">${t(lang, '운영 인프라', 'Operating Infra')}</text>
+      <text x="14" y="76" font-size="11.5" fill="#dbe7ff">${t(lang, '운영 매뉴얼·협업 흐름', 'Manuals &amp; workflows')}</text>
+      <text x="14" y="96" font-size="11.5" fill="#dbe7ff">${t(lang, '반복 가능한 실행 기반', 'Repeatable cadence')}</text>
+      <text x="14" y="124" font-family="${FONT_MONO}" font-size="10" fill="#8fb0ff">Sustained Execution</text>
     </g>
   </svg>`;
 }
