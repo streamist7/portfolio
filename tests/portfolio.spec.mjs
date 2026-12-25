@@ -15,6 +15,10 @@ test('portfolio renders locally and supports language, theme and cases',async({p
  await page.locator('.case-tab').nth(1).click();
  await expect(page.locator('#work-2')).toBeVisible();
  await expect(page.locator('#work-1')).toBeHidden();
+ await expect(page.locator('.case-tab')).toHaveCount(5);
+ await page.locator('.case-tab').nth(4).click();
+ await expect(page.locator('#work-5')).toBeVisible();
+ await expect(page.locator('#work-5 .case-contribution')).toHaveCount(3);
  expect(errors).toEqual([]);
 });
 test('mobile layout fits viewport',async({page})=>{
