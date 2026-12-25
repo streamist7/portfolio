@@ -72,7 +72,7 @@ test('portfolio renders locally, persists language/theme, and validates all sect
 
   // Case tabs: 7 cases, click & keyboard ArrowRight/End/Home navigation
   const tabs = page.locator('.case-tab');
-  await expect(tabs).toHaveCount(7);
+  await expect(tabs).toHaveCount(6);
   await tabs.nth(1).click();
   await expect(page.locator('#case-sto')).toBeVisible();
   await expect(page.locator('#case-bibc')).toBeHidden();
@@ -85,15 +85,16 @@ test('portfolio renders locally, persists language/theme, and validates all sect
   await expect(tabs.nth(2)).toHaveAttribute('aria-selected', 'true');
 
   await page.keyboard.press('End');
-  await expect(page.locator('#case-portfolio-v2')).toBeVisible();
-  const detailSummary = page.locator('#case-portfolio-v2 .case-detail summary');
+  await expect(page.locator('#case-kapsule')).toBeVisible();
+  const detailSummary = page.locator('#case-kapsule .case-detail summary');
   await detailSummary.click();
-  await expect(page.locator('#case-portfolio-v2 .case-contribution')).toHaveCount(3);
+  await expect(page.locator('#case-kapsule .case-contribution')).toHaveCount(3);
 
   // Product & Technology evidence links
   const evidenceLinks = page.locator('#product-technology .evidence-link');
-  await expect(evidenceLinks).toHaveCount(1);
-  await expect(evidenceLinks.first()).toHaveAttribute('href', 'https://github.com/streamist7/portfolio');
+  await expect(evidenceLinks).toHaveCount(0);
+  await expect(page.locator('#tech-sto')).toBeVisible();
+  await expect(page.locator('#contact a[href="mailto:streamist@naver.com"]')).toBeVisible();
 
   // Public career documents: verify all 8 PDF links resolve HTTP 200
   const docLinks = page.locator('#documents a.doc-btn');

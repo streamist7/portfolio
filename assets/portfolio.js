@@ -583,21 +583,11 @@ function renderProductTech(data) {
   sec.append(
     makeChapterHead(
       '04',
-      t('제품 및 기술 포트폴리오', 'Product & Technology'),
-      t('사업 전략과 제품 기획을 기술 설계, 구현 및 품질 검증으로 연결합니다.', 'Connecting business strategy and product planning with technical design, implementation and quality assurance.')
+      t('제품 및 플랫폼 사업화', 'Product & Platform Development'),
+      pick(data.productTechnology.intro)
     )
   );
 
-  // Architecture diagram
-  const fig = el('figure', undefined, 'arch-figure');
-  const img = el('img');
-  img.src = lang === 'ko' ? './assets/architecture-ko.svg' : data.productTechnology.diagram.src;
-  img.alt = pick(data.productTechnology.diagram.alt);
-  img.width = 1120;
-  img.height = 460;
-  img.loading = 'lazy';
-  fig.append(img, el('figcaption', pick(data.productTechnology.diagram.caption)));
-  sec.append(fig);
 
   const projWrap = el('div', undefined, 'tech-projects');
   for (const proj of data.productTechnology.projects) {
@@ -754,7 +744,7 @@ function renderContact(data) {
   const contactCard = el('div', undefined, 'contact-card');
   contactCard.append(
     el('h3', t('공식 채널', 'Professional Channels')),
-    el('p', t('채용, 자문 및 사업 협업 문의는 LinkedIn을 통해 연락해 주시기 바랍니다.', 'For career opportunities, advisory and business partnerships, please connect via LinkedIn.'))
+    el('p', pick(data.contact.note))
   );
   const actions = el('div', undefined, 'contact-links');
   const li = el('a', 'LinkedIn ↗', 'cta-primary');
@@ -762,17 +752,9 @@ function renderContact(data) {
   li.target = '_blank';
   li.rel = 'noopener noreferrer';
 
-  const gh = el('a', t('GitHub 저장소 ↗', 'GitHub Repository ↗'), 'cta-secondary');
-  gh.href = data.meta.repoUrl;
-  gh.target = '_blank';
-  gh.rel = 'noopener noreferrer';
-
-  const ci = el('a', t('자동 검증 기록 ↗', 'CI Verification ↗'), 'cta-secondary');
-  ci.href = data.meta.actionsUrl;
-  ci.target = '_blank';
-  ci.rel = 'noopener noreferrer';
-
-  actions.append(li, gh);
+  const email = el('a', data.contact.email, 'cta-secondary');
+  email.href = `mailto:${data.contact.email}`;
+  actions.append(li, email);
   contactCard.append(actions);
 
   box.append(contactCard);

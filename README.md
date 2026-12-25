@@ -45,7 +45,7 @@ Built on an early foundation in architecture, construction management, and R&D, 
   - [ko] 도심형 개발사업(이태원 123·127 등) 기획·인허가·계약·설계/시공 PM 직접 담당 및 투자팀 Valuation·금융 협의 지원
   - [en] Direct PM for urban development projects (Itaewon 123 & 127) covering planning, permits, contracts, and design/construction, plus investment/valuation support
 
-### WSP (Global Engineering Consultancy — Korea) | WSP (글로벌 엔지니어링 기업 한국법인) (Sep 2019–Sep 2021)
+### WSP (Global Engineering Consultancy) | WSP (글로벌 엔지니어링 기업) (Sep 2019–Sep 2021)
 - **WSP (WSP)** — 전략기획본부 / 과장 (팀장) / Strategic Planning Division / Manager (Team Lead) (2019.09–2021.09)
   - [ko] 한국 지사 경영·사업기획, 수주 전략, 프로젝트 실적 DB 구축·관리, 글로벌 클라이언트·본사 협업 및 대표이사 수명업무
   - [en] Korea branch business planning, pursuit strategy, project record archiving, cross-border client/HQ coordination, and CEO executive support
@@ -83,7 +83,7 @@ Built on an early foundation in architecture, construction management, and R&D, 
 - [ko] **범위 및 한계:** 본 사례의 결과물은 사업 모델 기획, 프로토타입 개발 및 법률 검토 단계까지이며, 상용 서비스 정식 출시 또는 실제 토큰 발행 실적과는 명확히 구분됩니다.
 - [en] **Limitations:** Outcomes are scoped to business model design, prototype development, and legal review—explicitly distinct from commercial service launch or live security-token issuance.
 
-### 03. WSP — Corporate Strategy & Global Coordination | WSP — 기업 전략 및 글로벌 협업
+### 03. WSP — Strategic Planning & Global Coordination | WSP — 전략기획 및 글로벌 협업
 - [ko] **역할:** 전략기획본부 팀장/과장으로서 경영·사업기획, 수주 전략, 프로젝트 실적 데이터 아카이브 구축·관리, 그룹 커뮤니케이션 및 대표이사 수명업무를 담당했습니다.
 - [en] **Role:** As Manager / Team Lead in Strategic Planning, handled branch business planning, pursuit strategy, project record archiving, global communications, and CEO support.
 - [ko] **판단:** 개별 입찰 대응을 넘어 프로젝트 실적과 제안 자산을 체계적으로 아카이빙함으로써 반복 수주 경쟁력과 글로벌 보고 일관성을 동시에 높이는 방향을 택했습니다.
@@ -123,16 +123,6 @@ Built on an early foundation in architecture, construction management, and R&D, 
 - [ko] **범위 및 한계:** 회사 내부 진행 중인 비공개 제품이므로 소스코드, 내부 화면, 고객·매출 지표 및 미공개 사업 계획은 공개하지 않습니다.
 - [en] **Limitations:** As an active internal company initiative, private source code, unreleased screens, customer/revenue figures, and confidential plans are excluded from public disclosure.
 
-### 07. Portfolio Engineering — Static Architecture & QA Pipeline | Portfolio Engineering — 포트폴리오 설계 및 구현
-- [ko] **역할:** 정보구조(IA), 콘텐츠 거버넌스, 기술 의사결정, AI 보조 개발 워크플로우 통제 및 정적·브라우저 검증 기준 수립을 직접 수행했습니다.
-- [en] **Role:** Owned information architecture, content governance, technical decisions, AI-assisted development direction, and static/browser acceptance criteria.
-- [ko] **판단:** 불필요한 프레임워크(React/Next.js)나 유료 인프라를 도입하지 않고, Zero-dependency 정적 웹 구조(HTML/CSS/JS + Node.js 동기화 스크립트 + GitHub Pages)로 장기 유지보수성과 검증 투명성을 극대화했습니다.
-- [en] **Judgment:** Rejected unnecessary frameworks or paid backends in favor of a zero-runtime-dependency static architecture (HTML/CSS/JS + Node.js sync + GitHub Pages) to maximize maintainability and auditability.
-- [ko] **결과:** 외부 fetch 의존성 제거, 고유 ID 기반 렌더링, 접근성 탭·키보드 내비게이션, 한영 이력서 및 포트폴리오 8종 연동 및 자동화된 정적·브라우저 검증 파이프라인을 완성했습니다.
-- [en] **Outcome:** Eliminated runtime remote fetches, replaced positional arrays with stable IDs, added accessible keyboard tabs and 8 public career documents, and automated static and browser QA.
-- [ko] **범위 및 한계:** AI 보조 개발 도구를 활용해 코드 작성과 테스트 자동화를 가속했으며, 본 프로젝트는 전업 소프트웨어 엔지니어링이 아닌 전략·제품 리더의 실행 및 기술 거버넌스 역량을 보여주는 사례입니다.
-- [en] **Limitations:** Built with AI-assisted engineering workflows; positioned to demonstrate product and technical governance capability rather than full-time software engineering.
-
 ## Core Expertise | 전문 역량
 
 ### Strategy & Business Development | 전략기획 및 사업개발
@@ -159,19 +149,19 @@ Built on an early foundation in architecture, construction management, and R&D, 
 - 데이터 출처, 연구 방법, 재현 가능성과 주장에 대한 증거의 충분성을 검토해 과장 없는 의사결정 근거를 마련합니다.
 - Examine data provenance, research methodology, reproducibility, and evidentiary sufficiency to support disciplined, uninflated decisions.
 
-## Product & Technology | 제품 및 기술
+## Product & Platform Development | 제품 및 플랫폼 사업화
 
-사업 전략과 제품 기획을 기술 설계, 구현 및 품질 검증으로 연결합니다.
+신규 사업모델과 플랫폼 기획을 연결한 사업화 경험.
 
-Connecting business strategy and product planning with technical design, implementation and quality assurance.
+Business development through new business models and platform planning.
 
-### Professional Portfolio (streamist7/portfolio)
-- 단일 원본 JSON, 정적 HTML 폴백, 자동 동기화 스크립트, PII 차단 정적 검증 및 Playwright 브라우저 회귀 테스트를 갖춘 무의존성 정적 포트폴리오 시스템.
-- A zero-runtime-dependency static portfolio system featuring a single-source JSON model, no-JS HTML fallback, automated content sync, PII static guards, and Playwright browser regression tests.
+### Real Estate STO Platform
+- 비유테크놀러지에서 BIBC 개발사업과 별도로 추진한 부동산 기반 실물자산 토큰화(RWA/STO) 신사업 이니셔티브입니다.
+- A dedicated real estate tokenization (RWA/STO) venture within BU Technology, managed independently from the BIBC physical development.
 
 ### KAPSULE Platform (MP Corporation)
-- 사업 Pivot 전략과 연계한 플랫폼 기획, MVP 범위 설정, UI/UX 기획 참여 및 개발·이해관계자 조율(회사 비공개 프로젝트).
-- Business-pivot-aligned platform planning, MVP scoping, UI/UX planning participation, and delivery stakeholder coordination (confidential internal project).
+- 사업 전략과 제품 실행 우선순위를 단일 로드맵으로 정렬하고, 사업화 기반이 되는 2026 정부지원사업 3건 선정에 기여했습니다.
+- Aligned business strategy and product execution onto a shared roadmap and contributed to selection across three 2026 government support programs.
 
 ## Research & Professional Foundation | 학력 · 연구 · 대외활동
 
@@ -186,10 +176,10 @@ Connecting business strategy and product planning with technical design, impleme
 
 채용 및 사업 협업에 필요한 추가 자료는 LinkedIn을 통해 요청해 주시기 바랍니다.
 
-- **Professional Resume**: [KR PDF](./docs/public/SueYeonYun_Resume_KR_Public.pdf) · [EN PDF](./docs/public/SueYeonYun_Resume_EN_Public.pdf)
-- **Professional CV**: [KR PDF](./docs/public/SueYeonYun_CV_KR_Public.pdf) · [EN PDF](./docs/public/SueYeonYun_CV_EN_Public.pdf)
-- **Professional Portfolio**: [KR PDF](./docs/public/SueYeonYun_Portfolio_KR_Public.pdf) · [EN PDF](./docs/public/SueYeonYun_Portfolio_EN_Public.pdf)
-- **Product & Technology Portfolio**: [KR PDF](./docs/public/SueYeonYun_ProductTech_Portfolio_KR_Public.pdf) · [EN PDF](./docs/public/SueYeonYun_ProductTech_Portfolio_EN_Public.pdf)
+- **Resume**: [KR PDF](./docs/public/SueYeonYun_Resume_KR_Public.pdf) · [EN PDF](./docs/public/SueYeonYun_Resume_EN_Public.pdf)
+- **CV**: [KR PDF](./docs/public/SueYeonYun_CV_KR_Public.pdf) · [EN PDF](./docs/public/SueYeonYun_CV_EN_Public.pdf)
+- **Business & Strategy Portfolio**: [KR PDF](./docs/public/SueYeonYun_Portfolio_KR_Public.pdf) · [EN PDF](./docs/public/SueYeonYun_Portfolio_EN_Public.pdf)
+- **Product & Platform Portfolio**: [KR PDF](./docs/public/SueYeonYun_ProductTech_Portfolio_KR_Public.pdf) · [EN PDF](./docs/public/SueYeonYun_ProductTech_Portfolio_EN_Public.pdf)
 
 ## Disclosure | 공개 원칙
 

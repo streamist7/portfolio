@@ -14,7 +14,6 @@ const esc = (s) =>
 
 const FORBIDDEN_PATTERNS = [
   { name: 'Phone number', re: /010[\s-]?\d{3,4}[\s-]?\d{4}|2557[\s-]?2975/i },
-  { name: 'Personal email', re: /streamist@naver\.com/i },
   { name: 'Date of birth', re: /1985[.\-/]06[.\-/]06/ },
   { name: 'Home address', re: /성남시\s*수정구/ },
   { name: 'Excluded project (Flareseed)', re: /flareseed/i }
@@ -170,7 +169,7 @@ function buildReadme(data) {
     lines.push('');
   }
 
-  lines.push('## Product & Technology | 제품 및 기술');
+  lines.push('## Product & Platform Development | 제품 및 플랫폼 사업화');
   lines.push('');
   lines.push(data.productTechnology.intro.ko);
   lines.push('');
@@ -259,10 +258,10 @@ function buildFallbackMain(data) {
     `<section id="career"><h2>주요 경력</h2>${careerHtml}</section>`,
     `<section id="selected-work"><h2>주요 프로젝트</h2>${casesHtml}</section>`,
     `<section id="expertise"><h2>전문 역량</h2>${skillsHtml}</section>`,
-    `<section id="product-technology"><h2>제품 및 기술</h2><p>${esc(data.productTechnology.intro.ko)}</p>${techHtml}</section>`,
+    `<section id="product-technology"><h2>제품 및 플랫폼 사업화</h2><p>${esc(data.productTechnology.intro.ko)}</p>${techHtml}</section>`,
     `<section id="education-research"><h2>학력 · 연구 · 대외활동</h2><ul>${eduHtml}</ul></section>`,
     `<section id="documents"><h2>이력서 및 포트폴리오</h2><p>${esc(data.documents.notice.ko)}</p><ul>${docsHtml}</ul></section>`,
-    `<section id="contact"><h2>연락처</h2><p>${esc(data.contact.note.ko)}</p><p><a href="${esc(data.meta.linkedinUrl)}">LinkedIn</a> · <a href="${esc(data.meta.repoUrl)}">GitHub</a> · <a href="./README.md">README</a></p></section>`,
+    `<section id="contact"><h2>연락처</h2><p>${esc(data.contact.note.ko)}</p><p><a href="${esc(data.meta.linkedinUrl)}">LinkedIn</a> · <a href="mailto:${esc(data.contact.email)}">${esc(data.contact.email)}</a></p></section>`,
     '</main>'
   ].join('');
 }

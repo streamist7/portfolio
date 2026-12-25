@@ -352,16 +352,16 @@
     {
       "id": "career-wsp",
       "stage": {
-        "ko": "02 · 기업 전략",
-        "en": "02 · Corporate Strategy"
+        "ko": "02 · 전략기획",
+        "en": "02 · Strategic Planning"
       },
       "period": {
         "ko": "2019.09–2021.09",
         "en": "Sep 2019–Sep 2021"
       },
       "title": {
-        "ko": "WSP (글로벌 엔지니어링 기업 한국법인)",
-        "en": "WSP (Global Engineering Consultancy — Korea)"
+        "ko": "WSP (글로벌 엔지니어링 기업)",
+        "en": "WSP (Global Engineering Consultancy)"
       },
       "context": {
         "ko": "전략기획본부 / 과장 (팀장) · 경영·사업기획, 수주전략, 실적 데이터 아카이브 및 글로벌 협업",
@@ -502,12 +502,18 @@
           },
           "highlights": {
             "ko": [
-              "BK21/BK21Plus, 삼성미래기술육성, 개방형 BIM 설계표준, 건축물 3D 프린팅 장비·설계 기획 등 다수 연구과제 기획·수행",
-              "고양시 서비스산업 특성화 전략 연구 컨설팅 참여 및 한국BIM학회 심포지엄(2013–2015) 운영"
+              "건축물 3D 프린팅 장비 및 설계기술 연구기획",
+              "개방형 BIM 기반 설계표준 연구",
+              "삼성미래기술육성사업 및 BK21/BK21Plus 연구과제 기획·수행",
+              "고양시 서비스산업 특성화 전략 연구 및 컨설팅 참여",
+              "한국BIM학회 심포지엄(2013–2015) 운영 및 연구실 운영"
             ],
             "en": [
-              "Planned and executed R&D programs including BK21/BK21Plus, Samsung Science & Technology Foundation, Open BIM standards, and architectural 3D printing",
-              "Participated in Goyang City service-industry strategy consulting and organized Korean BIM Society symposia (2013–2015)"
+              "Research planning for architectural 3D printing equipment and design technology",
+              "Research on Open BIM design standards",
+              "Planning and execution of Samsung Science & Technology Foundation and BK21/BK21Plus research programs",
+              "Participated in Goyang City service-industry specialization strategy research and consulting",
+              "Organized Korean BIM Society symposia (2013–2015) and managed lab operations"
             ]
           }
         }
@@ -671,12 +677,12 @@
       "code": "03",
       "category": "CORPORATE STRATEGY",
       "shortTitle": {
-        "ko": "WSP 기업전략",
-        "en": "WSP Strategy"
+        "ko": "WSP 전략기획",
+        "en": "WSP Strategic Planning"
       },
       "title": {
-        "ko": "WSP — 기업 전략 및 글로벌 협업",
-        "en": "WSP — Corporate Strategy & Global Coordination"
+        "ko": "WSP — 전략기획 및 글로벌 협업",
+        "en": "WSP — Strategic Planning & Global Coordination"
       },
       "scopeLabel": {
         "ko": "전략기획 · 글로벌 협업",
@@ -964,81 +970,6 @@
           "en": "As an active internal company initiative, private source code, unreleased screens, customer/revenue figures, and confidential plans are excluded from public disclosure."
         }
       }
-    },
-    {
-      "id": "case-portfolio-v2",
-      "legacyId": "work-7",
-      "code": "07",
-      "category": "PRODUCT · ENGINEERING",
-      "shortTitle": {
-        "ko": "Portfolio V2 구축",
-        "en": "Portfolio V2 Build"
-      },
-      "title": {
-        "ko": "Portfolio Engineering — 포트폴리오 설계 및 구현",
-        "en": "Portfolio Engineering — Static Architecture & QA Pipeline"
-      },
-      "scopeLabel": {
-        "ko": "정보구조 · 정적 구현 · QA",
-        "en": "IA, static build & QA"
-      },
-      "scopeIcon": "check",
-      "scopeBranches": [
-        {
-          "icon": "layers",
-          "ko": "단일 원본 JSON 동기화",
-          "en": "Single-source JSON sync"
-        },
-        {
-          "icon": "file",
-          "ko": "HTML·CSS·JS 관심사 분리",
-          "en": "Clean HTML/CSS/JS split"
-        },
-        {
-          "icon": "shield",
-          "ko": "정적 검증·PII 차단 가드",
-          "en": "Static & PII leak checks"
-        },
-        {
-          "icon": "check",
-          "ko": "Playwright 브라우저 회귀",
-          "en": "Playwright regression QA"
-        }
-      ],
-      "sections": {
-        "context": {
-          "ko": "경영·전략·사업개발·부동산 포지셔닝을 효과적으로 전달하고, 기술 이해와 실행·검증 역량을 공개 코드로 입증하기 위해 구축한 개인 포트폴리오 V2 프로젝트입니다.",
-          "en": "A public personal portfolio V2 project built to communicate executive/strategy positioning while demonstrating hands-on technical delivery and verification discipline."
-        },
-        "problem": {
-          "ko": "기존 V1 구조는 단일 HTML 파일에 CSS/JS가 혼재되어 있었고, 런타임에 GitHub Raw README를 실시간 fetch하여 네트워크 의존성, 위치 기반 배열 취약성, 유지보수 및 회귀 검증 제약이 존재했습니다.",
-          "en": "The legacy V1 site combined all CSS/JS in one monolithic HTML file and fetched raw README at runtime, causing network fragility, positional array coupling, and weak testability."
-        },
-        "role": {
-          "ko": "정보구조(IA), 콘텐츠 거버넌스, 기술 의사결정, AI 보조 개발 워크플로우 통제 및 정적·브라우저 검증 기준 수립을 직접 수행했습니다.",
-          "en": "Owned information architecture, content governance, technical decisions, AI-assisted development direction, and static/browser acceptance criteria."
-        },
-        "judgment": {
-          "ko": "불필요한 프레임워크(React/Next.js)나 유료 인프라를 도입하지 않고, Zero-dependency 정적 웹 구조(HTML/CSS/JS + Node.js 동기화 스크립트 + GitHub Pages)로 장기 유지보수성과 검증 투명성을 극대화했습니다.",
-          "en": "Rejected unnecessary frameworks or paid backends in favor of a zero-runtime-dependency static architecture (HTML/CSS/JS + Node.js sync + GitHub Pages) to maximize maintainability and auditability."
-        },
-        "execution": {
-          "ko": "data/portfolio.json 단일 원본을 구축하고 scripts/sync-content.mjs로 index.html(no-JS 폴백 포함)과 README.md를 동기화하며, GitHub Actions 정적 검증(PII 차단 포함)과 Playwright E2E 회귀 테스트를 구성했습니다.",
-          "en": "Introduced data/portfolio.json as a single source of truth, synced index.html (with no-JS fallback) and README.md via scripts/sync-content.mjs, and wired GitHub Actions static/PII checks plus Playwright regression tests."
-        },
-        "outcome": {
-          "ko": "외부 fetch 의존성 제거, 고유 ID 기반 렌더링, 접근성 탭·키보드 내비게이션, 한영 이력서 및 포트폴리오 8종 연동 및 자동화된 정적·브라우저 검증 파이프라인을 완성했습니다.",
-          "en": "Eliminated runtime remote fetches, replaced positional arrays with stable IDs, added accessible keyboard tabs and 8 public career documents, and automated static and browser QA."
-        },
-        "evidence": {
-          "ko": "공개 GitHub 저장소(streamist7/portfolio), PR #1 변경 이력, scripts/sync-content.mjs, tests/portfolio.spec.mjs 및 GitHub Actions 실행 로그.",
-          "en": "Public GitHub repository (streamist7/portfolio), PR #1 history, scripts/sync-content.mjs, tests/portfolio.spec.mjs, and GitHub Actions workflow runs."
-        },
-        "limitations": {
-          "ko": "AI 보조 개발 도구를 활용해 코드 작성과 테스트 자동화를 가속했으며, 본 프로젝트는 전업 소프트웨어 엔지니어링이 아닌 전략·제품 리더의 실행 및 기술 거버넌스 역량을 보여주는 사례입니다.",
-          "en": "Built with AI-assisted engineering workflows; positioned to demonstrate product and technical governance capability rather than full-time software engineering."
-        }
-      }
     }
   ],
   "expertise": {
@@ -1217,8 +1148,8 @@
   },
   "productTechnology": {
     "intro": {
-      "ko": "사업 전략과 제품 기획을 기술 설계, 구현 및 품질 검증으로 연결합니다.",
-      "en": "Connecting business strategy and product planning with technical design, implementation and quality assurance."
+      "ko": "신규 사업모델과 플랫폼 기획을 연결한 사업화 경험.",
+      "en": "Business development through new business models and platform planning."
     },
     "diagram": {
       "src": "./assets/architecture-v2.svg",
@@ -1233,124 +1164,66 @@
     },
     "projects": [
       {
-        "id": "tech-portfolio-v2",
+        "id": "tech-sto",
         "badge": {
-          "ko": "PUBLIC · VERIFIED REPOSITORY",
-          "en": "PUBLIC · VERIFIED REPOSITORY"
+          "ko": "비유테크놀러지",
+          "en": "BU Technology"
         },
         "title": {
-          "ko": "Professional Portfolio (streamist7/portfolio)",
-          "en": "Professional Portfolio (streamist7/portfolio)"
+          "ko": "부동산 STO 플랫폼",
+          "en": "Real Estate STO Platform"
         },
         "summary": {
-          "ko": "단일 원본 JSON, 정적 HTML 폴백, 자동 동기화 스크립트, PII 차단 정적 검증 및 Playwright 브라우저 회귀 테스트를 갖춘 무의존성 정적 포트폴리오 시스템.",
-          "en": "A zero-runtime-dependency static portfolio system featuring a single-source JSON model, no-JS HTML fallback, automated content sync, PII static guards, and Playwright browser regression tests."
+          "ko": "비유테크놀러지에서 BIBC 개발사업과 별도로 추진한 부동산 기반 실물자산 토큰화(RWA/STO) 신사업 이니셔티브입니다.",
+          "en": "A dedicated real estate tokenization (RWA/STO) venture within BU Technology, managed independently from the BIBC physical development."
         },
         "specs": [
           {
             "label": {
-              "ko": "제품 목표 (Objective)",
-              "en": "Product Objective"
+              "ko": "사업 기회",
+              "en": "Business Opportunity"
             },
             "value": {
-              "ko": "C-Level·전략·사업개발·부동산·제품 리더십 포지셔닝을 효과적으로 전달하고, 한영 웹사이트와 8종 이력서 및 포트폴리오가 동일한 사실 기준을 공유하도록 구축.",
-              "en": "Communicate executive, strategy, BD, real estate, and product positioning while keeping the bilingual website and 8 career documents aligned to one verified fact base."
+              "ko": "기존 부동산 조각투자 모델은 대부분 준공·임대 수익형 자산에 집중되어 있어, 개발단계 프로젝트의 자금 조달 병목을 해소하는 구조적 대안이 부족했습니다.",
+              "en": "Existing fractional real estate models focused primarily on stabilized, completed buildings, leaving development-stage financing bottlenecks unaddressed."
             }
           },
           {
             "label": {
-              "ko": "해결한 문제 (User Problem)",
-              "en": "User Problem"
+              "ko": "플랫폼 기획",
+              "en": "Platform Planning"
             },
             "value": {
-              "ko": "기존 단일 HTML 구조는 런타임 GitHub Raw README 호출에 의존해 네트워크 실패·파싱 취약성·배열 순서 의존·문서/웹 불일치 위험이 있었음.",
-              "en": "The monolithic V1 HTML relied on runtime raw-README fetches, creating network fragility, positional array coupling, and drift between website and career documents."
+              "ko": "토큰 발행·청약·유통 흐름과 플랫폼 요구사항을 정의해 프로토타입 개발을 관리하고, 국내 법률·규제 검토 및 두바이 등 해외 금융·STO 파트너 협의를 진행했습니다.",
+              "en": "Defined issuance, subscription, and secondary flow requirements for prototype build, supported domestic legal/regulatory analysis, and advanced international STO discussions (including Dubai)."
             }
           },
           {
             "label": {
-              "ko": "제품 범위 (Product Scope)",
-              "en": "Product Scope"
+              "ko": "성과",
+              "en": "Outcome"
             },
             "value": {
-              "ko": "한영 전환, Light/Dark 테마, 6단계 경력 타임라인(10개 기관), 8항목 구조 대표 사례 7건, Product & Technology 섹션, 공개용 이력서 및 포트폴리오 8종 연동.",
-              "en": "Bilingual KR/EN toggle, Light/Dark theme, 6-stage career timeline (10 organizations), 7 structured 8-part case studies, Product & Technology showcase, and 8 public PDF documents."
-            }
-          },
-          {
-            "label": {
-              "ko": "아키텍처 (Architecture)",
-              "en": "Architecture"
-            },
-            "value": {
-              "ko": "data/portfolio.json(단일 원본) → scripts/sync-content.mjs → index.html(정적 폴백 + 임베디드 JSON) & README.md → GitHub Actions CI → GitHub Pages 정적 호스팅.",
-              "en": "data/portfolio.json (SSOT) → scripts/sync-content.mjs → index.html (static fallback + embedded JSON) & README.md → GitHub Actions CI → GitHub Pages static hosting."
-            }
-          },
-          {
-            "label": {
-              "ko": "기술 스택 및 선택 이유",
-              "en": "Technology Stack & Rationale"
-            },
-            "value": {
-              "ko": "HTML5/CSS3/Vanilla JS(런타임 의존성·번들 비용 제거), Node.js 22(외부 패키지 없는 동기화·검증), Playwright(실제 브라우저 회귀·모바일 오버플로우·no-JS 검증), GitHub Pages(무료·고가용성 정적 배포).",
-              "en": "HTML5/CSS3/Vanilla JS (zero runtime dependencies or framework churn), Node.js 22 (dependency-free sync & static checks), Playwright (real browser, mobile overflow, and no-JS testing), GitHub Pages (zero-cost static delivery)."
-            }
-          },
-          {
-            "label": {
-              "ko": "핵심 기술 의사결정",
-              "en": "Key Technical Decisions"
-            },
-            "value": {
-              "ko": "① React/Next.js 전면 재구축 대신 정적 구조 유지 ② 위치 인덱스 기반 배열을 안정적 고유 ID(case-*, career-*)로 교체 ③ hidden=\"until-found\"·beforematch·ARIA tablist로 검색 및 키보드 접근성 확보 ④ CI 단계 PII·비공개 키워드 자동 차단.",
-              "en": "(1) Preserved static architecture instead of over-engineering with React/Next.js; (2) replaced positional indices with stable semantic IDs; (3) adopted ARIA tablist + hidden='until-found'/beforematch for searchability and keyboard navigation; (4) added automated PII/confidentiality CI guards."
-            }
-          },
-          {
-            "label": {
-              "ko": "구현 범위 및 AI 협업 구분",
-              "en": "Implementation & AI Workflow"
-            },
-            "value": {
-              "ko": "직접 수행: 커리어 사실 감사, 정보구조·포지셔닝 설계, 공개 범위 통제, 기술 대안 채택, QA 수용 기준 정의. AI 보조 수행: CSS/JS 리팩토링, 동기화 스크립트, Playwright 테스트 코드 및 PDF 조판 자동화.",
-              "en": "Direct ownership: career fact audit, IA & positioning design, disclosure boundaries, architectural choices, and QA acceptance criteria. AI-assisted: CSS/JS refactoring, sync scripting, Playwright tests, and PDF typesetting."
-            }
-          },
-          {
-            "label": {
-              "ko": "검증 및 배포 상태",
-              "en": "Testing, Security & Deployment"
-            },
-            "value": {
-              "ko": "정적 검증(JS 구문, 콘텐츠 동기화, 중복 ID, 링크·자산 무결성, 한영 일치, PII 차단) 및 Playwright 브라우저 회귀 검증을 자동화. 개발 브랜치(refactor/portfolio-v2) CI 통과와 실제 Production(main → GitHub Pages) 배포 확인을 명확히 구분하여 관리.",
-              "en": "Automated static validation (JS syntax, sync, duplicate IDs, asset/link integrity, bilingual parity, PII guard) and Playwright E2E regression. Branch CI passes on refactor/portfolio-v2 are tracked separately from live Production deployment on GitHub Pages."
+              "ko": "개발금융 STO 사업 모델 구조안, 플랫폼 프로토타입 및 국내외 협력기관 검토 기반을 도출했습니다.",
+              "en": "Delivered a structured development-finance STO business model, a working platform prototype, and domestic/overseas partner review baselines."
             }
           }
         ],
-        "links": [
-          {
-            "label": {
-              "ko": "GitHub",
-              "en": "GitHub"
-            },
-            "url": "https://github.com/streamist7/portfolio"
-          }
-        ]
+        "links": []
       },
       {
         "id": "tech-kapsule",
         "badge": {
-          "ko": "INTERNAL · PRODUCT PLANNING",
-          "en": "INTERNAL · PRODUCT PLANNING"
+          "ko": "엠피코퍼레이션",
+          "en": "MP Corporation"
         },
         "title": {
           "ko": "KAPSULE Platform (MP Corporation)",
           "en": "KAPSULE Platform (MP Corporation)"
         },
         "summary": {
-          "ko": "사업 Pivot 전략과 연계한 플랫폼 기획, MVP 범위 설정, UI/UX 기획 참여 및 개발·이해관계자 조율(회사 비공개 프로젝트).",
-          "en": "Business-pivot-aligned platform planning, MVP scoping, UI/UX planning participation, and delivery stakeholder coordination (confidential internal project)."
+          "ko": "사업 전략과 제품 실행 우선순위를 단일 로드맵으로 정렬하고, 사업화 기반이 되는 2026 정부지원사업 3건 선정에 기여했습니다.",
+          "en": "Aligned business strategy and product execution onto a shared roadmap and contributed to selection across three 2026 government support programs."
         },
         "specs": [
           {
@@ -1361,16 +1234,6 @@
             "value": {
               "ko": "CEO Staff(기능상 역할)로서 경영진 전략 수립·우선순위 설정과 KAPSULE 플랫폼 기획·개발 추진을 연결.",
               "en": "As CEO Staff, connected executive strategy and prioritization with KAPSULE platform planning and delivery coordination."
-            }
-          },
-          {
-            "label": {
-              "ko": "공개 범위 제한",
-              "en": "Disclosure Boundary"
-            },
-            "value": {
-              "ko": "회사 내부 진행 프로젝트로 소스코드, 미공개 UI 화면 및 내부 사업 지표는 공개 대상에서 제외.",
-              "en": "Internal company initiative; private source code, unreleased UI screens, and internal metrics are excluded from public disclosure."
             }
           }
         ],
@@ -1500,8 +1363,8 @@
           "en": "01 · RESUME"
         },
         "title": {
-          "ko": "핵심 이력서",
-          "en": "Professional Resume"
+          "ko": "Resume",
+          "en": "Resume"
         },
         "desc": {
           "ko": "초기 채용 심사 및 해외 지원용 ATS 친화적 핵심 경력 요약서.",
@@ -1517,8 +1380,8 @@
           "en": "02 · CURRICULUM VITAE"
         },
         "title": {
-          "ko": "상세 이력서",
-          "en": "Professional CV"
+          "ko": "CV",
+          "en": "CV"
         },
         "desc": {
           "ko": "10개 기관 상세 경력, 의사결정 범위, 학력·연구, 전문 역량 및 대외활동 종합본.",
@@ -1534,8 +1397,8 @@
           "en": "03 · BUSINESS PORTFOLIO"
         },
         "title": {
-          "ko": "사업 포트폴리오",
-          "en": "Professional Portfolio"
+          "ko": "Business & Strategy Portfolio",
+          "en": "Business & Strategy Portfolio"
         },
         "desc": {
           "ko": "C-Level·부동산 개발·전략기획 사례를 통합한 주요 프로젝트 및 전략적 판단 포트폴리오.",
@@ -1551,8 +1414,8 @@
           "en": "04 · PRODUCT & TECH"
         },
         "title": {
-          "ko": "제품 및 기술 포트폴리오",
-          "en": "Product & Technology Portfolio"
+          "ko": "Product & Platform Portfolio",
+          "en": "Product & Platform Portfolio"
         },
         "desc": {
           "ko": "포트폴리오 아키텍처·기술 의사결정·AI 협업 워크플로우·자동 검증 결과 및 KAPSULE 기획 범위.",
@@ -1569,9 +1432,10 @@
       "en": "Open to executive, strategy, business development, real estate, and product leadership conversations."
     },
     "note": {
-      "ko": "채용, 자문 및 사업 협업 문의는 LinkedIn을 통해 연락해 주시기 바랍니다.",
-      "en": "For career opportunities, advisory and business partnerships, please connect via LinkedIn."
-    }
+      "ko": "채용, 자문 및 사업 협업 문의는 LinkedIn 또는 이메일로 연락해 주시기 바랍니다.",
+      "en": "For career opportunities, advisory and business partnerships, please connect via LinkedIn or email."
+    },
+    "email": "streamist@naver.com"
   },
   "disclosure": {
     "ko": "이 포트폴리오는 공개가 승인된 사실과 검증 가능한 근거만 포함합니다. 비공개 저장소의 코드, 인증정보, 고객 데이터, 회사 기밀, 미공개 연구 자료 및 개인 식별 정보는 공개하지 않습니다.",
