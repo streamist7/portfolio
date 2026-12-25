@@ -88,8 +88,8 @@
         "en": "MP Corporation"
       },
       "context": {
-        "ko": "CEO Staff (기능상 역할) · 전략 과제 및 KAPSULE 플랫폼 추진",
-        "en": "CEO Staff (functional role) · Strategic Initiatives & KAPSULE Platform"
+        "ko": "CEO Staff · 전략 과제 및 KAPSULE 플랫폼 추진",
+        "en": "CEO Staff · Strategic Initiatives & KAPSULE Platform"
       },
       "linkage": {
         "ko": "전략 의사결정과 제품 기획·실행 연계",
@@ -102,8 +102,8 @@
             "en": "MP Corporation"
           },
           "role": {
-            "ko": "CEO Staff (기능상 역할)",
-            "en": "CEO Staff (functional role)"
+            "ko": "CEO Staff",
+            "en": "CEO Staff"
           },
           "period": {
             "ko": "2026.06–현재",
@@ -975,7 +975,7 @@
         "en": "Portfolio V2 Build"
       },
       "title": {
-        "ko": "Portfolio Engineering — 공개 포트폴리오 V2 설계 및 구현",
+        "ko": "Portfolio Engineering — 포트폴리오 설계 및 구현",
         "en": "Portfolio Engineering — Static Architecture & QA Pipeline"
       },
       "scopeLabel": {
@@ -1027,7 +1027,7 @@
           "en": "Introduced data/portfolio.json as a single source of truth, synced index.html (with no-JS fallback) and README.md via scripts/sync-content.mjs, and wired GitHub Actions static/PII checks plus Playwright regression tests."
         },
         "outcome": {
-          "ko": "외부 fetch 의존성 제거, 고유 ID 기반 렌더링, 접근성 탭·키보드 내비게이션, 한영 커리어 문서 8종 연동 및 자동화된 정적·브라우저 검증 파이프라인을 완성했습니다.",
+          "ko": "외부 fetch 의존성 제거, 고유 ID 기반 렌더링, 접근성 탭·키보드 내비게이션, 한영 이력서 및 포트폴리오 8종 연동 및 자동화된 정적·브라우저 검증 파이프라인을 완성했습니다.",
           "en": "Eliminated runtime remote fetches, replaced positional arrays with stable IDs, added accessible keyboard tabs and 8 public career documents, and automated static and browser QA."
         },
         "evidence": {
@@ -1217,8 +1217,8 @@
   },
   "productTechnology": {
     "intro": {
-      "ko": "기술을 이해하고 제품을 기획하는 수준을 넘어, 실제 아키텍처 판단·구현 통제·자동화 검증까지 연결하는 역량을 공개 근거 중심으로 제시합니다. 전업 개발자가 아닌 경영·전략·제품 리더의 기술 실행 역량으로 포지셔닝합니다.",
-      "en": "Demonstrating the ability to bridge product planning with architectural judgment, implementation oversight, and automated verification—backed by public code and CI evidence, positioned as an executive/product differentiator rather than full-time software engineering."
+      "ko": "사업 전략과 제품 기획을 기술 설계, 구현 및 품질 검증으로 연결합니다.",
+      "en": "Connecting business strategy and product planning with technical design, implementation and quality assurance."
     },
     "diagram": {
       "src": "./assets/architecture-v2.svg",
@@ -1239,8 +1239,8 @@
           "en": "PUBLIC · VERIFIED REPOSITORY"
         },
         "title": {
-          "ko": "Professional Portfolio V2 (streamist7/portfolio)",
-          "en": "Professional Portfolio V2 (streamist7/portfolio)"
+          "ko": "Professional Portfolio (streamist7/portfolio)",
+          "en": "Professional Portfolio (streamist7/portfolio)"
         },
         "summary": {
           "ko": "단일 원본 JSON, 정적 HTML 폴백, 자동 동기화 스크립트, PII 차단 정적 검증 및 Playwright 브라우저 회귀 테스트를 갖춘 무의존성 정적 포트폴리오 시스템.",
@@ -1250,7 +1250,7 @@
           {
             "label": { "ko": "제품 목표 (Objective)", "en": "Product Objective" },
             "value": {
-              "ko": "C-Level·전략·사업개발·부동산·제품 리더십 포지셔닝을 효과적으로 전달하고, 한영 웹사이트와 8종 커리어 문서가 동일한 사실 기준을 공유하도록 구축.",
+              "ko": "C-Level·전략·사업개발·부동산·제품 리더십 포지셔닝을 효과적으로 전달하고, 한영 웹사이트와 8종 이력서 및 포트폴리오가 동일한 사실 기준을 공유하도록 구축.",
               "en": "Communicate executive, strategy, BD, real estate, and product positioning while keeping the bilingual website and 8 career documents aligned to one verified fact base."
             }
           },
@@ -1264,7 +1264,7 @@
           {
             "label": { "ko": "제품 범위 (Product Scope)", "en": "Product Scope" },
             "value": {
-              "ko": "한영 전환, Light/Dark 테마, 6단계 경력 타임라인(10개 기관), 8항목 구조 대표 사례 7건, Product & Technology 섹션, 공개용 커리어 문서 8종 연동.",
+              "ko": "한영 전환, Light/Dark 테마, 6단계 경력 타임라인(10개 기관), 8항목 구조 대표 사례 7건, Product & Technology 섹션, 공개용 이력서 및 포트폴리오 8종 연동.",
               "en": "Bilingual KR/EN toggle, Light/Dark theme, 6-stage career timeline (10 organizations), 7 structured 8-part case studies, Product & Technology showcase, and 8 public PDF documents."
             }
           },
@@ -1342,7 +1342,7 @@
             "label": { "ko": "담당 범위", "en": "Role & Scope" },
             "value": {
               "ko": "CEO Staff(기능상 역할)로서 경영진 전략 수립·우선순위 설정과 KAPSULE 플랫폼 기획·개발 추진을 연결.",
-              "en": "As CEO Staff (functional role), connected executive strategy and prioritization with KAPSULE platform planning and delivery coordination."
+              "en": "As CEO Staff, connected executive strategy and prioritization with KAPSULE platform planning and delivery coordination."
             }
           },
           {
@@ -1468,8 +1468,8 @@
   },
   "documents": {
     "notice": {
-      "ko": "아래 문서는 공개 배포용(Public Edition) PDF로, 개인 연락처(전화번호·개인 이메일·주소) 및 비공개 회사 기밀을 제외한 버전입니다. 채용 심사 또는 비즈니스 미팅용 전체 제출본(Submission Edition)은 LinkedIn을 통해 요청해 주시면 전달드립니다.",
-      "en": "All downloadable files below are Public Editions with private contact details (phone, personal email, home address) and confidential client/company material removed. Full Submission Editions are available upon hiring or business inquiry via LinkedIn."
+      "ko": "채용 및 사업 협업에 필요한 추가 자료는 LinkedIn을 통해 요청해 주시기 바랍니다.",
+      "en": "Additional materials are available upon request via LinkedIn."
     },
     "items": [
       {
@@ -1508,7 +1508,7 @@
           "en": "Professional Portfolio (~12 Pages)"
         },
         "desc": {
-          "ko": "C-Level·부동산 개발·전략기획 사례를 통합한 대표 사업 사례 및 전략적 판단 포트폴리오.",
+          "ko": "C-Level·부동산 개발·전략기획 사례를 통합한 주요 프로젝트 및 전략적 판단 포트폴리오.",
           "en": "Integrated executive, real estate development, and corporate strategy case studies with decision frameworks."
         },
         "koPdf": "./docs/public/SueYeonYun_Portfolio_KR_Public.pdf",
@@ -1522,8 +1522,8 @@
           "en": "Product & Technology Portfolio (~6–8 Pages)"
         },
         "desc": {
-          "ko": "Portfolio V2 아키텍처·기술 의사결정·AI 협업 워크플로우·자동 검증 결과 및 KAPSULE 기획 범위.",
-          "en": "Portfolio V2 architecture, technical trade-offs, AI-assisted workflow, QA evidence, and KAPSULE planning scope."
+          "ko": "포트폴리오 아키텍처·기술 의사결정·AI 협업 워크플로우·자동 검증 결과 및 KAPSULE 기획 범위.",
+          "en": "Portfolio architecture, technical trade-offs, AI-assisted workflow, QA evidence, and KAPSULE planning scope."
         },
         "koPdf": "./docs/public/SueYeonYun_ProductTech_Portfolio_KR_Public.pdf",
         "enPdf": "./docs/public/SueYeonYun_ProductTech_Portfolio_EN_Public.pdf"
@@ -1536,8 +1536,8 @@
       "en": "Open to executive, strategy, business development, real estate, and product leadership conversations."
     },
     "note": {
-      "ko": "공개 웹사이트에는 개인 전화번호와 주소를 게시하지 않습니다. 채용 검토, 자문 및 협업 문의는 LinkedIn 메시지 또는 GitHub를 통해 연락해 주시기 바랍니다.",
-      "en": "Personal phone numbers and addresses are intentionally omitted from this public site. For executive roles, advisory, or partnerships, please connect via LinkedIn or GitHub."
+      "ko": "채용, 자문 및 사업 협업 문의는 LinkedIn을 통해 연락해 주시기 바랍니다.",
+      "en": "For career opportunities, advisory and business partnerships, please connect via LinkedIn."
     }
   },
   "disclosure": {

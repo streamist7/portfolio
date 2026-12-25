@@ -20,7 +20,7 @@ Built on an early foundation in architecture, construction management, and R&D, 
 ## Career Journey | 주요 경력
 
 ### MP Corporation | 엠피코퍼레이션 (Jun 2026–Present)
-- **엠피코퍼레이션 (MP Corporation)** — CEO Staff (기능상 역할) / CEO Staff (functional role) (2026.06–현재)
+- **엠피코퍼레이션 (MP Corporation)** — CEO Staff / CEO Staff (2026.06–현재)
   - [ko] 대표이사 직속 전략 과제 구조화, 사업 우선순위 정렬, 파트너십 검토 및 플랫폼 개발 추진 조율
   - [en] CEO-direct strategic initiative structuring, business priority alignment, partnership evaluation, and platform delivery coordination
 
@@ -61,7 +61,7 @@ Built on an early foundation in architecture, construction management, and R&D, 
   - [ko] 국책·민간 R&D 과제 기획·수행, 연구실 운영 및 컨설팅 참여
   - [en] National and industry R&D planning/execution, lab operations, and consulting
 
-## Selected Business Cases | 대표 사업 사례
+## Selected Projects | 주요 프로젝트
 
 ### 01. BIBC — Busan International Blockchain Center | BIBC — 부산 국제 블록체인 센터
 - [ko] **역할:** 복합개발 사업 추진 총괄(팀장/차장)로서 사업 구조 검토, 상업적 타당성 분석, 부산시 대관·인허가 협의, 투자자·협력기관 조율 및 앵커테넌트 유치 활동을 주도했습니다.
@@ -123,12 +123,12 @@ Built on an early foundation in architecture, construction management, and R&D, 
 - [ko] **범위 및 한계:** 회사 내부 진행 중인 비공개 제품이므로 소스코드, 내부 화면, 고객·매출 지표 및 미공개 사업 계획은 공개하지 않습니다.
 - [en] **Limitations:** As an active internal company initiative, private source code, unreleased screens, customer/revenue figures, and confidential plans are excluded from public disclosure.
 
-### 07. Portfolio Engineering — Static Architecture & QA Pipeline | Portfolio Engineering — 공개 포트폴리오 V2 설계 및 구현
+### 07. Portfolio Engineering — Static Architecture & QA Pipeline | Portfolio Engineering — 포트폴리오 설계 및 구현
 - [ko] **역할:** 정보구조(IA), 콘텐츠 거버넌스, 기술 의사결정, AI 보조 개발 워크플로우 통제 및 정적·브라우저 검증 기준 수립을 직접 수행했습니다.
 - [en] **Role:** Owned information architecture, content governance, technical decisions, AI-assisted development direction, and static/browser acceptance criteria.
 - [ko] **판단:** 불필요한 프레임워크(React/Next.js)나 유료 인프라를 도입하지 않고, Zero-dependency 정적 웹 구조(HTML/CSS/JS + Node.js 동기화 스크립트 + GitHub Pages)로 장기 유지보수성과 검증 투명성을 극대화했습니다.
 - [en] **Judgment:** Rejected unnecessary frameworks or paid backends in favor of a zero-runtime-dependency static architecture (HTML/CSS/JS + Node.js sync + GitHub Pages) to maximize maintainability and auditability.
-- [ko] **결과:** 외부 fetch 의존성 제거, 고유 ID 기반 렌더링, 접근성 탭·키보드 내비게이션, 한영 커리어 문서 8종 연동 및 자동화된 정적·브라우저 검증 파이프라인을 완성했습니다.
+- [ko] **결과:** 외부 fetch 의존성 제거, 고유 ID 기반 렌더링, 접근성 탭·키보드 내비게이션, 한영 이력서 및 포트폴리오 8종 연동 및 자동화된 정적·브라우저 검증 파이프라인을 완성했습니다.
 - [en] **Outcome:** Eliminated runtime remote fetches, replaced positional arrays with stable IDs, added accessible keyboard tabs and 8 public career documents, and automated static and browser QA.
 - [ko] **범위 및 한계:** AI 보조 개발 도구를 활용해 코드 작성과 테스트 자동화를 가속했으며, 본 프로젝트는 전업 소프트웨어 엔지니어링이 아닌 전략·제품 리더의 실행 및 기술 거버넌스 역량을 보여주는 사례입니다.
 - [en] **Limitations:** Built with AI-assisted engineering workflows; positioned to demonstrate product and technical governance capability rather than full-time software engineering.
@@ -161,11 +161,11 @@ Built on an early foundation in architecture, construction management, and R&D, 
 
 ## Product & Technology | 제품 및 기술
 
-기술을 이해하고 제품을 기획하는 수준을 넘어, 실제 아키텍처 판단·구현 통제·자동화 검증까지 연결하는 역량을 공개 근거 중심으로 제시합니다. 전업 개발자가 아닌 경영·전략·제품 리더의 기술 실행 역량으로 포지셔닝합니다.
+사업 전략과 제품 기획을 기술 설계, 구현 및 품질 검증으로 연결합니다.
 
-Demonstrating the ability to bridge product planning with architectural judgment, implementation oversight, and automated verification—backed by public code and CI evidence, positioned as an executive/product differentiator rather than full-time software engineering.
+Connecting business strategy and product planning with technical design, implementation and quality assurance.
 
-### Professional Portfolio V2 (streamist7/portfolio)
+### Professional Portfolio (streamist7/portfolio)
 - 단일 원본 JSON, 정적 HTML 폴백, 자동 동기화 스크립트, PII 차단 정적 검증 및 Playwright 브라우저 회귀 테스트를 갖춘 무의존성 정적 포트폴리오 시스템.
 - A zero-runtime-dependency static portfolio system featuring a single-source JSON model, no-JS HTML fallback, automated content sync, PII static guards, and Playwright browser regression tests.
 
@@ -182,9 +182,9 @@ Demonstrating the ability to bridge product planning with architectural judgment
 - **사회연대경제 창업팀 전문멘토 (Professional Startup Mentor)** — 전문멘토 위촉 (2026): 사회연대경제 창업팀의 사업모델 고도화, 실행 계획 및 성장 전략 자문.
 - **전문 집필 및 번역 (Writing & Technical Translation)** — 투데이피플 칼럼니스트 · C3 Magazine 번역: 부동산·블록체인 산업 칼럼 기고 및 해외 건축가·전문가 원고 번역 수행.
 
-## Public Career Documents | 공개용 커리어 문서
+## Resume & Portfolio | 이력서 및 포트폴리오
 
-아래 문서는 공개 배포용(Public Edition) PDF로, 개인 연락처(전화번호·개인 이메일·주소) 및 비공개 회사 기밀을 제외한 버전입니다. 채용 심사 또는 비즈니스 미팅용 전체 제출본(Submission Edition)은 LinkedIn을 통해 요청해 주시면 전달드립니다.
+채용 및 사업 협업에 필요한 추가 자료는 LinkedIn을 통해 요청해 주시기 바랍니다.
 
 - **Professional Resume (~2 Pages)**: [KR PDF](./docs/public/SueYeonYun_Resume_KR_Public.pdf) · [EN PDF](./docs/public/SueYeonYun_Resume_EN_Public.pdf)
 - **Professional CV (~6–8 Pages)**: [KR PDF](./docs/public/SueYeonYun_CV_KR_Public.pdf) · [EN PDF](./docs/public/SueYeonYun_CV_EN_Public.pdf)

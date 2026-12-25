@@ -146,7 +146,7 @@ function buildReadme(data) {
     lines.push('');
   }
 
-  lines.push('## Selected Business Cases | 대표 사업 사례');
+  lines.push('## Selected Projects | 주요 프로젝트');
   lines.push('');
   for (const c of data.cases) {
     lines.push(`### ${c.code}. ${c.title.en} | ${c.title.ko}`);
@@ -193,7 +193,7 @@ function buildReadme(data) {
   }
   lines.push('');
 
-  lines.push('## Public Career Documents | 공개용 커리어 문서');
+  lines.push('## Resume & Portfolio | 이력서 및 포트폴리오');
   lines.push('');
   lines.push(data.documents.notice.ko);
   lines.push('');
@@ -228,7 +228,7 @@ function buildFallbackMain(data) {
   const casesHtml = data.cases
     .map(
       (c) =>
-        `<article id="${esc(c.id)}"><h3>${esc(c.title.ko)}</h3><p>${esc(c.sections.context.ko)}</p><p><strong>역할:</strong> ${esc(c.sections.role.ko)}</p><p><strong>판단:</strong> ${esc(c.sections.judgment.ko)}</p><p><strong>결과:</strong> ${esc(c.sections.outcome.ko)}</p><p><strong>범위 및 한계:</strong> ${esc(c.sections.limitations.ko)}</p></article>`
+        `<article id="${esc(c.id)}"><h3>${esc(c.title.ko)}</h3><p>${esc(c.sections.context.ko)}</p><p><strong>역할:</strong> ${esc(c.sections.role.ko)}</p><p><strong>판단:</strong> ${esc(c.sections.judgment.ko)}</p><p><strong>결과:</strong> ${esc(c.sections.outcome.ko)}</p></article>`
     )
     .join('');
 
@@ -257,12 +257,12 @@ function buildFallbackMain(data) {
     `<p><strong>${esc(data.about.statement.ko)}</strong> ${esc(data.about.detail.ko)}</p>`,
     `<p>${esc(data.about.extended.ko)}</p></section>`,
     `<section id="career"><h2>주요 경력</h2>${careerHtml}</section>`,
-    `<section id="selected-work"><h2>대표 사업 사례</h2>${casesHtml}</section>`,
+    `<section id="selected-work"><h2>주요 프로젝트</h2>${casesHtml}</section>`,
     `<section id="expertise"><h2>전문 역량</h2>${skillsHtml}</section>`,
     `<section id="product-technology"><h2>제품 및 기술</h2><p>${esc(data.productTechnology.intro.ko)}</p>${techHtml}</section>`,
     `<section id="education-research"><h2>학력 · 연구 · 대외활동</h2><ul>${eduHtml}</ul></section>`,
-    `<section id="documents"><h2>커리어 문서</h2><p>${esc(data.documents.notice.ko)}</p><ul>${docsHtml}</ul></section>`,
-    `<section id="contact"><h2>연락처 및 공개 원칙</h2><p>${esc(data.contact.note.ko)}</p><p>${esc(data.disclosure.ko)}</p><p><a href="${esc(data.meta.linkedinUrl)}">LinkedIn</a> · <a href="${esc(data.meta.repoUrl)}">GitHub</a> · <a href="./README.md">README</a></p></section>`,
+    `<section id="documents"><h2>이력서 및 포트폴리오</h2><p>${esc(data.documents.notice.ko)}</p><ul>${docsHtml}</ul></section>`,
+    `<section id="contact"><h2>연락처</h2><p>${esc(data.contact.note.ko)}</p><p><a href="${esc(data.meta.linkedinUrl)}">LinkedIn</a> · <a href="${esc(data.meta.repoUrl)}">GitHub</a> · <a href="./README.md">README</a></p></section>`,
     '</main>'
   ].join('');
 }

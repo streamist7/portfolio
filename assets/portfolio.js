@@ -159,8 +159,8 @@ function syncChrome() {
   const footerLabel = document.getElementById('footer-label');
   if (footerLabel) {
     footerLabel.textContent = t(
-      '윤수연 · Executive & Strategy Portfolio V2',
-      'Sue-Yeon Yun · Executive & Strategy Portfolio V2'
+      '윤수연 · Executive & Strategy Portfolio',
+      'Sue-Yeon Yun · Executive & Strategy Portfolio'
     );
   }
 
@@ -774,13 +774,6 @@ function renderContact(data) {
 
   actions.append(li, gh);
   contactCard.append(actions);
-
-  const discCard = el('div', undefined, 'contact-card');
-  discCard.id = 'disclosure';
-  discCard.append(
-    el('h3', t('정보 공개 원칙 (Disclosure)', 'Public Disclosure Policy')),
-    el('p', pick(data.disclosure))
-  );
 
   box.append(contactCard);
   sec.append(box);
