@@ -104,7 +104,7 @@ function buildResumeHtml(lang, edition, sub) {
   return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8">
   <title>${esc(pick(data.meta.name, lang))} — Resume (${lang.toUpperCase()})</title>
   <style>
-    @page { size: A4 portrait; margin: 10mm 13mm; }
+    @page { size: A4 portrait; margin: 9mm 12mm; }
     ${BASE_CSS}
     body { font-size: 9.2pt; line-height: 1.32; }
     .header { border-bottom: 2px solid #142850; padding-bottom: 5px; margin-bottom: 5px; }
@@ -128,18 +128,18 @@ function buildResumeHtml(lang, edition, sub) {
     .footer-note { margin-top: 10px; padding-top: 6px; border-top: 1px solid #e2e8f0; font-size: 7.5pt; color: #64748b; display: flex; justify-content: space-between; }
     ${EDITORIAL_TOKENS}
     body { font-size:9.5pt; line-height:1.4; }
-    .header h1 { font-size:24pt; }
+    .header h1 { font-size:22pt; }
     .header { margin-bottom:var(--s2); padding-bottom:var(--s1); }
     h2 { font-size:11pt; margin:var(--s2) 0 var(--s1); letter-spacing:.025em; }
     .summary,.role li,.edu-row,.skills-grid { font-size:9.5pt; }
-    .role { margin-bottom:5pt; }
+    .role { margin-bottom:4pt; }
     .role-top { font-size:10pt; }
     .role-title { font-size:10pt; }
     .period,.contact { font-size:8.5pt; }
     .role ul { margin:2pt 0 0; }
     .role li { margin:0; }
     .footer-note { font-size:8.5pt; margin-top:var(--s2); }
-    .skills-grid { gap:2pt 12pt; }
+    .skills-grid { gap:1pt 12pt; }
   </style></head><body>
     <header class="header">
       <div class="header-top">
@@ -152,7 +152,7 @@ function buildResumeHtml(lang, edition, sub) {
 
     <section>
       <h2>${isKo ? '핵심 요약' : 'Executive Summary'}</h2>
-      <p class="summary"><strong>${esc(pick(data.about.statement, lang))}</strong> ${esc(pick(data.about.detail, lang))}</p>
+      <p class="summary"><strong>${esc(pick(data.about.statement, lang))}</strong></p>
       
       
     </section>

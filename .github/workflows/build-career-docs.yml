@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['scripts/build-docs.mjs']
+    paths: ['scripts/build-docs.mjs', 'scripts/check-career-layout.py', '.github/workflows/build-career-docs.yml']
 permissions:
   contents: read
 jobs:
@@ -23,7 +23,9 @@ jobs:
             pdfinfo "$f" | grep Pages
             pdftotext "$f" "${f%.pdf}.txt"
           done
+      - run: set -o pipefail; python3 scripts/check-career-layout.py review/pdf | tee review/layout-report.txt
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: career-documents-review
           path: review/
