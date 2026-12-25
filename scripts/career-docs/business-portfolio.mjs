@@ -243,7 +243,7 @@ export function buildBusinessPortfolioHtml(data, assets, lang, edition, sub) {
 <!-- PAGE 04 — CASE 01: BIBC MIXED-USE DEVELOPMENT (IVORY) -->
 <section class="slide s-ivory">
   <div class="topbar">
-    <span><span class="topbar-rule"></span>04 · CASE 01 — REAL ESTATE DEVELOPMENT &amp; CLUSTER STRUCTURING</span>
+    <span><span class="topbar-rule"></span>CASE 01 · BIBC · BU Technology</span>
     <span>BIBC · BUSAN</span>
   </div>
   <h2 class="slide-title">${esc(pick(getCase('case-bibc').title, lang))}</h2>
@@ -274,7 +274,7 @@ export function buildBusinessPortfolioHtml(data, assets, lang, edition, sub) {
 <!-- PAGE 05 — CASE 02: DIGITAL FINANCE & REAL ESTATE STO (CHARCOAL) -->
 <section class="slide s-dark">
   <div class="topbar">
-    <span><span class="topbar-rule"></span>05 · CASE 02 — DIGITAL FINANCE &amp; STO BUSINESS MODEL</span>
+    <span><span class="topbar-rule"></span>CASE 02 · Real Estate STO · BU Technology</span>
     <span>BU TECHNOLOGY</span>
   </div>
   <h2 class="slide-title">${t(lang, '개발단계 부동산 금융 STO 및 디지털 금융 사업모델 기획', 'Development-Stage Real Estate STO &amp; Digital Finance Models')}</h2>
@@ -305,7 +305,7 @@ export function buildBusinessPortfolioHtml(data, assets, lang, edition, sub) {
 <!-- PAGE 06 — CASE 03: WSP CORPORATE STRATEGY & GLOBAL COORDINATION (IVORY) -->
 <section class="slide s-ivory">
   <div class="topbar">
-    <span><span class="topbar-rule"></span>06 · CASE 03 — CORPORATE STRATEGY &amp; PURSUIT SUPPORT</span>
+    <span><span class="topbar-rule"></span>CASE 03 · WSP Korea</span>
     <span>WSP KOREA</span>
   </div>
   <h2 class="slide-title">${t(lang, 'WSP — 전략적 실적 정보 체계화 및 대형 프로젝트 수주 지원', 'WSP — Strategic Project Intelligence &amp; Pursuit Support')}</h2>
@@ -336,7 +336,7 @@ export function buildBusinessPortfolioHtml(data, assets, lang, edition, sub) {
 <!-- PAGE 07 — CASE 04: PAJU MEDICAL CLUSTER & URBAN DEVELOPMENT PM (DEEP NAVY) -->
 <section class="slide s-navy">
   <div class="topbar">
-    <span><span class="topbar-rule"></span>07 · CASE 04 — PROJECT STRUCTURING &amp; RISK REVIEW</span>
+    <span><span class="topbar-rule"></span>CASE 04 · Paju Medical Cluster · Starroad</span>
     <span>PAJU MEDICAL · STARROAD</span>
   </div>
   <h2 class="slide-title">${t(lang, '파주 메디컬 클러스터 — SPC/PFV 사업구조 및 리스크 검토', 'Paju Medical Cluster — SPC/PFV Structuring &amp; Risk Review')}</h2>
@@ -367,7 +367,7 @@ export function buildBusinessPortfolioHtml(data, assets, lang, edition, sub) {
 <!-- PAGE 08 — CASE 05: EXECUTIVE MANAGEMENT & COO OPERATING MODEL (IVORY) -->
 <section class="slide s-ivory">
   <div class="topbar">
-    <span><span class="topbar-rule"></span>08 · CASE 05 — EXECUTIVE MANAGEMENT &amp; COO OPERATING MODEL</span>
+    <span><span class="topbar-rule"></span>CASE 05 · MODPARTY · FANMATE</span>
     <span>MODPARTY · FANMATE</span>
   </div>
   <h2 class="slide-title">${t(lang, 'COO 경영 운영 — 거버넌스, 우선순위 설정 및 조직 정렬 체계', 'COO Operating Model — Governance, Prioritization &amp; Alignment')}</h2>
@@ -398,7 +398,7 @@ export function buildBusinessPortfolioHtml(data, assets, lang, edition, sub) {
 <!-- PAGE 09 — CASE 06: BUSINESS PIVOT & KAPSULE PRODUCT STRATEGY (CHARCOAL) -->
 <section class="slide s-dark">
   <div class="topbar">
-    <span><span class="topbar-rule"></span>09 · CASE 06 — BUSINESS PIVOT &amp; PRODUCT EXECUTION</span>
+    <span><span class="topbar-rule"></span>CASE 06 · KAPSULE · MP Corporation</span>
     <span>MP CORPORATION · KAPSULE</span>
   </div>
   <h2 class="slide-title">${t(lang, 'KAPSULE — 사업 피벗을 MVP 제품 전략과 실행으로 연결', 'KAPSULE — Translating Corporate Pivot into MVP Execution')}</h2>
@@ -456,7 +456,7 @@ export function buildBusinessPortfolioHtml(data, assets, lang, edition, sub) {
   </div>
 
   <div class="foundation-strip">
-    <div><strong>${t(lang, '학력·자격 요약:', 'Academic &amp; Credentials:')}</strong> ${t(lang, '한양대 대학원 박사 수료(학위 미취득) · 휴넷 MBA 전략 심화 · 세명대 건축공학/광고홍보학', 'Hanyang Univ. Ph.D. ABD (no degree) · Hunet MBA Strategy · Semyung Univ. B.S./B.A.')} · ${esc(pick(data.researchFoundation.certifications, lang).join(' · '))}</div>
+    <div><strong>${t(lang, '학력·자격 요약:', 'Academic &amp; Credentials:')}</strong> ${t(lang, '한양대 대학원 박사 수료(학위 미취득) · 휴넷 MBA 전략 심화 · 세명대 건축공학/광고홍보학', 'Hanyang Univ. Ph.D. Candidate (ABD) · Hunet MBA Strategy · Semyung Univ. B.S./B.A.')} · ${esc(pick(data.researchFoundation.certifications, lang).join(' · '))}</div>
     <div><strong>${t(lang, '전문 대외활동:', 'External Roles:')}</strong> ${t(lang, 'NGO 재원·CRM 운영 · 초기 스타트업 멘토링 · 건축·부동산 전략 기고 (상세 내역 CV 참조)', 'Nonprofit finance/CRM operations · Startup mentoring · Industry strategy writing (see CV for details)')}</div>
   </div>
   ${footer(10)}

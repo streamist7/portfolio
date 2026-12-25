@@ -125,7 +125,7 @@ export function buildResumeHtml(data, lang, edition, sub) {
         { inst: '세명대학교', deg: '건축공학 · 광고홍보학 복수전공 학사', period: '2004.03–2012.02' }
       ]
     : [
-        { inst: 'Hanyang Univ. Graduate School', deg: 'Ph.D. Coursework Completed (ABD, no degree), Architectural & Urban Eng.', period: '2013.03–2016.02' },
+        { inst: 'Hanyang Univ. Graduate School', deg: 'Ph.D. Candidate (ABD), Architectural & Urban Eng.', period: '2013.03–2016.02' },
         { inst: 'Hunet Business School', deg: 'MBA Strategy Concentration (Certificate)', period: '2017–2018' },
         { inst: 'Semyung University', deg: 'B.S. Architectural Engineering & B.A. Advertising & PR (Double Major)', period: '2004.03–2012.02' }
       ];

@@ -243,7 +243,7 @@ export function buildProductTechPortfolioHtml(data, lang, edition, sub) {
 <!-- PAGE 03 — CORPORATE: REAL ESTATE STO (DEEP NAVY) -->
 <section class="slide s-navy">
   <div class="topbar">
-    <span><span class="topbar-rule"></span>PART II · CORPORATE PLATFORM — REAL ESTATE DEVELOPMENT FINANCE STO</span>
+    <span style="font-size:14pt;font-weight:800;letter-spacing:0;"><span class="topbar-rule" style="background:currentColor;"></span>C01 · Real Estate STO</span>
     <span>BU TECHNOLOGY</span>
   </div>
   <h2 class="slide-title">${t(lang, '개발단계 부동산 금융 STO — 사업모델 및 참여기관 거래구조', 'Development-Stage Real Estate STO — Business Model &amp; Structure')}</h2>
@@ -274,7 +274,7 @@ export function buildProductTechPortfolioHtml(data, lang, edition, sub) {
 <!-- PAGE 04 — CORPORATE: ELECTRONIC PROMISSORY NOTE STO & KAPSULE (IVORY) -->
 <section class="slide s-ivory">
   <div class="topbar">
-    <span><span class="topbar-rule"></span>PART II · CORPORATE PLATFORMS — DIGITAL FINANCE &amp; KAPSULE</span>
+    <span style="font-size:14pt;font-weight:800;letter-spacing:0;"><span class="topbar-rule" style="background:currentColor;"></span>C02 · Electronic Note STO / C03 · KAPSULE</span>
     <span>BU TECHNOLOGY · MP CORP</span>
   </div>
   <h2 class="slide-title">${t(lang, '전자어음 STO 사업모델 기획 및 KAPSULE 피벗·MVP 추진', 'Electronic Promissory Note STO &amp; KAPSULE Pivot-to-MVP')}</h2>
@@ -308,15 +308,15 @@ export function buildProductTechPortfolioHtml(data, lang, edition, sub) {
 <!-- PAGE 05 — ASSET ONE: PRODUCT PURPOSE & REAL ESTATE OPERATIONS (DEEP NAVY) -->
 <section class="slide s-navy">
   <div class="topbar">
-    <span><span class="topbar-rule"></span>PART III · INDEPENDENT 01 — ASSET ONE · REAL ESTATE ASSET &amp; OPERATIONS MANAGEMENT</span>
-    <span>PRODUCT PURPOSE</span>
+    <span style="font-size:14pt;font-weight:800;letter-spacing:0;"><span class="topbar-rule" style="background:#7198ff;"></span>P01 · Asset One</span>
+    <span>01 / 03</span>
   </div>
 
   <div class="g-asym-l flex-1">
     <div style="display:flex;flex-direction:column;gap:12pt;">
       <div>
         <div class="part-tag">ASSET ONE · REAL ESTATE ASSET &amp; OPERATIONS</div>
-        <h2 class="slide-title" style="font-size:26pt;">${t(lang, '복잡한 부동산 자산 운영과 임대·청구 정합성을 해결하는 Vertical ERP', 'Solving Fragmented Property Operations, Leases &amp; Cash Ledgers')}</h2>
+        <h2 class="slide-title" style="font-size:26pt;">${t(lang, 'Asset One — 복잡한 부동산 자산 운영과 임대·청구 정합성을 해결하는 Vertical ERP', 'Asset One — Solving Fragmented Property Operations, Leases &amp; Cash Ledgers')}</h2>
         <p class="body-text">${t(lang, '부동산 실무에서는 한 건물 안에 다수의 법적 호실과 분할·병합 임대계약이 공존합니다. Asset One은 자산관리 담당자가 공간·계약·청구·입금·수익을 하나의 정합된 업무 흐름으로 관리하도록 설계한 제품입니다.', 'Property managers struggle with spreadsheets and generic ERPs that force 1:1 building-to-lease links. Asset One unifies physical spaces, legal ownership units, leases, billing, and cash reconciliation in one operational workflow.')}</p>
       </div>
 
@@ -342,10 +342,10 @@ export function buildProductTechPortfolioHtml(data, lang, edition, sub) {
 <!-- PAGE 06 — ASSET ONE: ENLARGED CONCEPTUAL DATA MODEL (IVORY) -->
 <section class="slide s-ivory">
   <div class="topbar">
-    <span><span class="topbar-rule"></span>PART III · ASSET ONE — CONCEPTUAL DATA MODEL &amp; ACCOUNTING INTEGRITY</span>
-    <span>DATA ARCHITECTURE</span>
+    <span style="font-size:14pt;font-weight:800;letter-spacing:0;"><span class="topbar-rule" style="background:#7198ff;"></span>P01 · Asset One</span>
+    <span>02 / 03</span>
   </div>
-  <h2 class="slide-title">${t(lang, '자산·공간·계약·청구·입금을 일관되게 연결하는 개념 데이터 모델', 'Conceptual Data Model: Space, Leases, Billing &amp; Cash')}</h2>
+  <h2 class="slide-title">${t(lang, 'Asset One — 자산·공간·계약·청구·입금을 일관되게 연결하는 개념 데이터 모델', 'Asset One — Conceptual Data Model: Space, Leases, Billing &amp; Cash')}</h2>
 
   <div class="svg-wrap" style="margin:6pt 0 12pt;">
     ${svgAssetOneDataModel(lang)}
@@ -371,10 +371,10 @@ export function buildProductTechPortfolioHtml(data, lang, edition, sub) {
 <!-- PAGE 07 — ASSET ONE: SECURITY BOUNDARIES & REMOTE QA 38/38 (CHARCOAL) -->
 <section class="slide s-dark">
   <div class="topbar">
-    <span><span class="topbar-rule"></span>PART III · ASSET ONE — SECURITY BOUNDARIES &amp; REMOTE QA</span>
-    <span>VERIFICATION</span>
+    <span style="font-size:14pt;font-weight:800;letter-spacing:0;"><span class="topbar-rule" style="background:#7198ff;"></span>P01 · Asset One</span>
+    <span>03 / 03</span>
   </div>
-  <h2 class="slide-title">${t(lang, '이중 보안 경계, OCR 검토 게이트 및 원격 원장 QA 검증', 'Dual Security Boundaries, OCR Review Gate &amp; Remote QA')}</h2>
+  <h2 class="slide-title">${t(lang, 'Asset One — 이중 보안 경계, OCR 검토 게이트 및 원격 원장 QA 검증', 'Asset One — Dual Security Boundaries, OCR Review Gate &amp; Remote QA')}</h2>
   <p class="slide-sub">${t(lang, 'Next.js BFF → FastAPI JWT/JWKS → PostgreSQL RLS 계층으로 접근을 통제하고, 담당자 검토를 거쳐 계약을 원격 원장에 반영합니다.', 'Enforces access control across BFF, FastAPI JWT/JWKS, and Postgres RLS while gating contract writes behind human OCR review.')}</p>
 
   <div class="g-asym-r flex-1">
@@ -403,15 +403,15 @@ export function buildProductTechPortfolioHtml(data, lang, edition, sub) {
 <!-- PAGE 08 — DARUDESK: PRODUCT VALUE & LIVE PRODUCT SCREENSHOT (IVORY) -->
 <section class="slide s-ivory">
   <div class="topbar">
-    <span><span class="topbar-rule"></span>PART III · INDEPENDENT 02 — DARUDESK · PRIVACY-CONSCIOUS FILE PROCESSING</span>
-    <span>PRODUCT VALUE &amp; LIVE UI</span>
+    <span style="font-size:14pt;font-weight:800;letter-spacing:0;"><span class="topbar-rule" style="background:#26b6a6;"></span>P02 · DaruDesk</span>
+    <span>01 / 03</span>
   </div>
 
   <div class="g-asym-l flex-1">
     <div style="display:flex;flex-direction:column;gap:12pt;">
       <div>
         <div class="part-tag">DARUDESK · BROWSER-BASED FILE PROCESSING</div>
-        <h2 class="slide-title" style="font-size:26pt;">${t(lang, '파일을 서버에 올리지 않고 즉시 처리하는 브라우저 문서 도구', 'Privacy-Conscious File Processing Directly in the Browser')}</h2>
+        <h2 class="slide-title" style="font-size:26pt;">${t(lang, 'DaruDesk — 파일을 서버에 올리지 않고 즉시 처리하는 브라우저 문서 도구', 'DaruDesk — Privacy-Conscious File Processing Directly in the Browser')}</h2>
         <p class="body-text">${t(lang, '업무용 PDF·이미지를 외부 서버에 업로드해야 하는 보안 부담과 회원가입 번거로움을 없앴습니다. 브라우저 내부에서 이미지 8종·PDF 12종(총 20종)과 한/영 OCR을 즉시 실행합니다.', 'Eliminates remote upload exposure and account friction for everyday documents. Runs 20 image/PDF tools and KR/EN OCR directly inside local browser memory.')}</p>
       </div>
 
@@ -446,10 +446,10 @@ export function buildProductTechPortfolioHtml(data, lang, edition, sub) {
 <!-- PAGE 09 — DARUDESK: EXPLODED PDF LAYER & OCR DESIGN (CHARCOAL) -->
 <section class="slide s-dark">
   <div class="topbar">
-    <span><span class="topbar-rule"></span>PART III · DARUDESK — OCR TEXT LAYER &amp; SAFETY DESIGN</span>
-    <span>PDF &amp; OCR INTERNALS</span>
+    <span style="font-size:14pt;font-weight:800;letter-spacing:0;"><span class="topbar-rule" style="background:#26b6a6;"></span>P02 · DaruDesk</span>
+    <span>02 / 03</span>
   </div>
-  <h2 class="slide-title">${t(lang, '원본 품질을 유지하는 비가시 OCR 텍스트 레이어와 안전 처리 정책', 'Invisible OCR Text Layer &amp; Conservative Processing Guardrails')}</h2>
+  <h2 class="slide-title">${t(lang, 'DaruDesk — 원본 품질을 유지하는 비가시 OCR 텍스트 레이어와 안전 처리 정책', 'DaruDesk — Invisible OCR Text Layer &amp; Conservative Processing Guardrails')}</h2>
   <p class="slide-sub">${t(lang, 'PDF.js와 Tesseract 한/영 OCR을 결합해 원본 시각 품질을 그대로 보존한 검색 가능 PDF를 생성하고, 예측 가능한 상한으로 브라우저 안정성을 확보했습니다.', 'Combines PDF.js and Tesseract KR/EN OCR to output searchable PDFs without altering visual fidelity while keeping browser memory predictable.')}</p>
 
   <div class="g-asym-r flex-1">
@@ -474,10 +474,10 @@ export function buildProductTechPortfolioHtml(data, lang, edition, sub) {
 <!-- PAGE 10 — DARUDESK: 20-TOOL SUITE & KEY QA METRICS (IVORY) -->
 <section class="slide s-ivory">
   <div class="topbar">
-    <span><span class="topbar-rule"></span>PART III · DARUDESK — 20-TOOL SUITE &amp; CROSS-BROWSER VALIDATION</span>
-    <span>KEY METRICS</span>
+    <span style="font-size:14pt;font-weight:800;letter-spacing:0;"><span class="topbar-rule" style="background:#26b6a6;"></span>P02 · DaruDesk</span>
+    <span>03 / 03</span>
   </div>
-  <h2 class="slide-title">${t(lang, '20종 파일 처리 도구 구성 및 교차 브라우저 검증 핵심 지표', '20-Tool Functional Suite &amp; Cross-Browser QA Highlights')}</h2>
+  <h2 class="slide-title">${t(lang, 'DaruDesk — 20종 파일 처리 도구 구성 및 교차 브라우저 검증 핵심 지표', 'DaruDesk — 20-Tool Functional Suite &amp; Cross-Browser QA Highlights')}</h2>
 
   <div class="g-2" style="margin:6pt 0 12pt;">
     <div class="card-ivory accent-top">
@@ -507,8 +507,8 @@ export function buildProductTechPortfolioHtml(data, lang, edition, sub) {
 <!-- PAGE 11 — PITCH11: PRODUCT EXPERIENCE & SPATIAL SIMULATION (DEEP NAVY) -->
 <section class="slide s-navy">
   <div class="topbar">
-    <span><span class="topbar-rule"></span>PART III · INDEPENDENT 03 — PITCH11 · TACTICAL FOOTBALL SIMULATION PLATFORM</span>
-    <span>PRODUCT EXPERIENCE</span>
+    <span style="font-size:14pt;font-weight:800;letter-spacing:0;"><span class="topbar-rule" style="background:#70b980;"></span>P03 · PITCH11</span>
+    <span>01 / 03</span>
   </div>
   <h2 class="slide-title">${t(lang, 'PITCH11 — 전술 선택과 경기장 공간 점유가 결과를 만드는 축구 시뮬레이션', 'PITCH11 — Tactical Football Simulation Driven by Pitch Space')}</h2>
   <p class="slide-sub">${t(lang, '20개 구단 리그·공격/수비 포메이션·선발 11+교체 5명·팀 훈련을 2D 경기장 좌표계와 결정론적 시뮬레이션 엔진으로 연결해, 단순 확률이 아닌 전술적 판단 경험을 제공합니다.', 'Connects 20-club league management, attack/defense shapes, 11+5 squad prep, and training to a zero-dependency 2D spatial engine where tactical decisions drive match flow.')}</p>
@@ -520,10 +520,10 @@ export function buildProductTechPortfolioHtml(data, lang, edition, sub) {
 <!-- PAGE 12 — PITCH11: MATCH STATE MACHINE & MODULES (IVORY) -->
 <section class="slide s-ivory">
   <div class="topbar">
-    <span><span class="topbar-rule"></span>PART III · PITCH11 — MATCH STATE MACHINE &amp; MODULAR ENGINE</span>
-    <span>STATE TRANSITIONS</span>
+    <span style="font-size:14pt;font-weight:800;letter-spacing:0;"><span class="topbar-rule" style="background:#70b980;"></span>P03 · PITCH11</span>
+    <span>02 / 03</span>
   </div>
-  <h2 class="slide-title">${t(lang, '결정론적 경기 상태 전이 루프와 단일 책임 모듈 구조', 'Deterministic Match State Machine &amp; Modular Architecture')}</h2>
+  <h2 class="slide-title">${t(lang, 'PITCH11 — 결정론적 경기 상태 전이 루프와 단일 책임 모듈 구조', 'PITCH11 — Deterministic Match State Machine &amp; Modular Architecture')}</h2>
   <p class="slide-sub">${t(lang, '경기 준비, 시드 난수, 행동 계획·좌표 계산, 슈팅·심판 판정, 리그 집계를 독립 모듈로 분리해 Node.js 내장 테스트와 시즌 리허설을 자동화했습니다.', 'Separates preparation, seeded RNG, planner/geometry, shot/referee rules, and standings updates for reproducible Node.js testing and season rehearsal.')}</p>
 
   <div class="g-asym-r flex-1">
@@ -553,10 +553,10 @@ export function buildProductTechPortfolioHtml(data, lang, edition, sub) {
 <!-- PAGE 13 — PITCH11: ALPHA RUNTIME & SIMPLIFIED VERIFICATION SCOPE (CHARCOAL) -->
 <section class="slide s-dark">
   <div class="topbar">
-    <span><span class="topbar-rule"></span>PART III · PITCH11 — SEASON HIERARCHY &amp; ALPHA RUNTIME</span>
-    <span>ALPHA &amp; VERIFICATION</span>
+    <span style="font-size:14pt;font-weight:800;letter-spacing:0;"><span class="topbar-rule" style="background:#70b980;"></span>P03 · PITCH11</span>
+    <span>03 / 03</span>
   </div>
-  <h2 class="slide-title">${t(lang, 'Cloudflare Workers/D1 Alpha 격리와 검증 현황', 'Protected Alpha Isolation &amp; Verification Highlights')}</h2>
+  <h2 class="slide-title">${t(lang, 'PITCH11 — Cloudflare Workers/D1 Alpha 격리와 검증 현황', 'PITCH11 — Protected Alpha Isolation &amp; Verification Highlights')}</h2>
   <p class="slide-sub">${t(lang, 'Cloudflare Access JWT로 보호된 Alpha 환경과 독립 연습 빌드를 분리해 공식 리그 상태와 연습 데이터를 안전하게 격리했습니다.', 'Isolates the Cloudflare Access JWT + D1 Alpha worker from the localStorage practice build to keep official fixtures and practice runs separate.')}</p>
 
   <div class="g-asym-r flex-1">
@@ -578,8 +578,8 @@ export function buildProductTechPortfolioHtml(data, lang, edition, sub) {
 <!-- PAGE 14 — TWINE: PRODUCT PURPOSE & 1:1 PAIRING ACCESS CONTROL (IVORY) -->
 <section class="slide s-ivory">
   <div class="topbar">
-    <span><span class="topbar-rule"></span>PART III · INDEPENDENT 04 — TWINE · PRIVATE MOBILE COMMUNICATION FOR TWO</span>
-    <span>PRODUCT PURPOSE &amp; RLS</span>
+    <span style="font-size:14pt;font-weight:800;letter-spacing:0;"><span class="topbar-rule" style="background:#b69be8;"></span>P04 · Twine</span>
+    <span>01 / 02</span>
   </div>
   <h2 class="slide-title">${t(lang, 'Twine — 두 사람만의 프라이빗 대화·사진 공간을 지키는 모바일 메신저', 'Twine — Private Mobile Communication Built Exclusively for Two')}</h2>
   <p class="slide-sub">${t(lang, '다중 그룹 메신저의 피로감을 없애고 두 사람의 상호 승인 없이는 공간·데이터에 접근할 수 없도록 설계한 React Native/Expo 전용 메신저입니다.', 'Replaces noisy multi-group chat with a dedicated space for two—enforcing mutual pairing approval, 0-row pre-approval RLS isolation, and seamless session recovery.')}</p>
@@ -613,10 +613,10 @@ export function buildProductTechPortfolioHtml(data, lang, edition, sub) {
 <!-- PAGE 15 — TWINE: MESSAGE DELIVERY SEQUENCE & COMPRESSED QA (CHARCOAL) -->
 <section class="slide s-dark">
   <div class="topbar">
-    <span><span class="topbar-rule"></span>PART III · TWINE — MESSAGE TRANSPORT, MLS BOUNDARY &amp; DEVICE QA</span>
-    <span>SEQUENCE &amp; QA</span>
+    <span style="font-size:14pt;font-weight:800;letter-spacing:0;"><span class="topbar-rule" style="background:#b69be8;"></span>P04 · Twine</span>
+    <span>02 / 02</span>
   </div>
-  <h2 class="slide-title">${t(lang, '메시지 전달 시퀀스, MLS 보안 경계 및 실기기 검증', 'Message Transport Sequence, MLS Boundary &amp; Device QA')}</h2>
+  <h2 class="slide-title">${t(lang, 'Twine — 메시지 전달 시퀀스, MLS 보안 경계 및 실기기 검증', 'Twine — Message Transport Sequence, MLS Boundary &amp; Device QA')}</h2>
   <p class="slide-sub">${t(lang, 'Foreground Realtime, 비동기 Push Worker(1분/5분) 및 MLS 보안 경계를 결합해 실시간성과 모바일 전달 신뢰성을 확보했습니다.', 'Combines Foreground Realtime, async Push workers (1m/5m), and an MLS security boundary for responsive mobile messaging.')}</p>
 
   <div class="svg-wrap" style="margin-bottom:12pt;">${svgTwineSequence(lang)}</div>
