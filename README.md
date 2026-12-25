@@ -119,6 +119,8 @@ My experience in executive operations, strategic planning, new ventures and glob
 - [en] Strategic Planning Division / Manager (과장): corporate and business planning, pursuit strategy, project records, global coordination and group communications.
 
 ### Early Career — Project Delivery & R&D | 초기 경력 — 프로젝트 실행 및 연구개발
+- [ko] 종합건축사사무소근정 (2018.04–2019.08) — CM사업본부 / 과장: 공무 및 대관 업무.
+- [en] Geunjeong Architecture (2018.04–2019.08) — Construction Management Division / Manager: project administration and government liaison.
 - [ko] 행림종합건축사사무소 (2016.12–2018.03) — CM기술본부 / 대리: 사업 제안, 프로젝트 관리 및 수주전략 협업.
 - [en] Haenglim Architects (2016.12–2018.03) — CM Technical Division / Assistant Manager (대리): business proposals, project management and pursuit coordination.
 - [ko] 한양대학교 (2012.12–2016.12) — CM/CIC 연구실 / 실장: 연구과제 기획, R&D 및 컨설팅.
@@ -127,8 +129,8 @@ My experience in executive operations, strategic planning, new ventures and glob
 ## Product & Technology | 제품 및 기술
 
 ### KAPSULE | KAPSULE
-- [ko] 전략 과제 및 플랫폼 개발 지원.
-- [en] Strategic initiative and platform development support.
+- [ko] 경영진의 전략 수립 및 사업 우선순위 설정과 연계한 플랫폼 기획, 개발 추진 및 이해관계자 조율.
+- [en] Platform planning, delivery coordination and stakeholder alignment in support of executive strategy and business priorities.
 
 ### Public Portfolio | 공개 포트폴리오
 - [ko] 정적 웹사이트, 콘텐츠 동기화 및 자동 브라우저 검증. 공개 저장소에서 변경 이력 확인 가능.
