@@ -22,6 +22,11 @@ test('portfolio renders locally, persists language/theme, and validates all sect
   await expect(page.locator('#documents')).toBeVisible();
   await expect(page.locator('#contact')).toBeVisible();
 
+  await expect(page.locator('#documents h2')).toContainText('이력서 및 포트폴리오');
+  await expect(page.locator('#contact h2')).toContainText('연락처');
+  await expect(page.locator('main')).not.toContainText('짧은 재직기간을 숨기지');
+  await expect(page.locator('#disclosure')).toHaveCount(0);
+
   // Verify 6 career stages & all 10 organizations exist
   await expect(page.locator('#career .career-entry')).toHaveCount(6);
   const careerText = await page.locator('#career').textContent();
@@ -53,6 +58,10 @@ test('portfolio renders locally, persists language/theme, and validates all sect
   await expect(page.locator('h1')).toHaveText('Sue-Yeon Yun');
   await expect(page.locator('html')).toHaveAttribute('lang', 'en');
 
+  await expect(page.locator('#documents h2')).toContainText('Resume & Portfolio');
+  await expect(page.locator('#contact h2')).toContainText('Contact');
+  await expect(page.locator('main')).not.toContainText('Public Disclosure Policy');
+
   // Theme toggle and persistence across reload
   const initialTheme = await page.locator('html').getAttribute('data-theme');
   await page.locator('#theme').click();
@@ -79,7 +88,7 @@ test('portfolio renders locally, persists language/theme, and validates all sect
   await expect(page.locator('#case-portfolio-v2')).toBeVisible();
   const detailSummary = page.locator('#case-portfolio-v2 .case-detail summary');
   await detailSummary.click();
-  await expect(page.locator('#case-portfolio-v2 .case-contribution')).toHaveCount(4);
+  await expect(page.locator('#case-portfolio-v2 .case-contribution')).toHaveCount(3);
 
   // Product & Technology evidence links
   const evidenceLinks = page.locator('#product-technology .evidence-link');
