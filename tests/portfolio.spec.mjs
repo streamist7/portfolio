@@ -15,10 +15,12 @@ test('portfolio renders locally and supports language, theme and cases',async({p
  await page.locator('.case-tab').nth(1).click();
  await expect(page.locator('#work-2')).toBeVisible();
  await expect(page.locator('#work-1')).toBeHidden();
- await expect(page.locator('.case-tab')).toHaveCount(5);
+ await expect(page.locator('.case-tab')).toHaveCount(7);
  await page.locator('.case-tab').nth(4).click();
  await expect(page.locator('#work-5')).toBeVisible();
  await expect(page.locator('#work-5 .case-contribution')).toHaveCount(3);
+ await expect(page.locator('#career .career-entry')).toHaveCount(6);
+ await expect(page.locator('#product-technology')).toBeVisible();
  expect(errors).toEqual([]);
 });
 test('mobile layout fits viewport',async({page})=>{
