@@ -1,0 +1,1980 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <title>Sue-Yeon Yun — Engineering &amp; Technology Portfolio (KO)</title>
+  <style>
+  @page { size: 338.67mm 190.5mm; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #161b24;
+    font-family: "Noto Sans CJK KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, -apple-system, sans-serif;
+    word-break: keep-all;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .mono { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+
+  /* 16:9 Exact Slide Canvas: 1280px x 720px at 96dpi (= 338.67mm x 190.5mm) */
+  .slide {
+    width: 1280px;
+    height: 720px;
+    padding: 40px 56px 46px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    page-break-after: always;
+    break-after: page;
+  }
+  .slide:last-child { page-break-after: auto; break-after: auto; }
+
+  /* Theme Surfaces (Zero Green!) */
+  .s-dark {
+    background-color: #161b24;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.028) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.028) 1px, transparent 1px);
+    background-size: 64px 64px;
+    color: #f1f5f9;
+  }
+  .s-navy {
+    background: linear-gradient(135deg, #0c1b36 0%, #13284f 100%);
+    color: #f1f5f9;
+  }
+  .s-ivory {
+    background: #f6f4ee;
+    color: #142033;
+  }
+
+  /* Running Header & Footer */
+  .topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    margin-bottom: 14px;
+  }
+  .s-dark .topbar, .s-navy .topbar { color: #8fb0ff; }
+  .s-ivory .topbar { color: #1d43a8; }
+  .topbar-rule {
+    display: inline-block;
+    width: 24px;
+    height: 2px;
+    background: #2451d8;
+    vertical-align: middle;
+    margin-right: 10px;
+  }
+
+  .footer {
+    position: absolute;
+    left: 56px;
+    right: 56px;
+    bottom: 18px;
+    padding-top: 8px;
+    border-top: 1px solid rgba(148,163,184,0.28);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 10px;
+    letter-spacing: 0.04em;
+  }
+  .s-dark .footer, .s-navy .footer { color: #8a99b2; border-color: rgba(148,163,184,0.2); }
+  .s-ivory .footer { color: #526071; border-color: #d2d7df; }
+
+  /* Typography */
+  h1, h2, h3, h4, p { margin: 0; }
+  h2.slide-title {
+    font-size: 27px;
+    font-weight: 800;
+    line-height: 1.24;
+    letter-spacing: -0.025em;
+    margin-bottom: 6px;
+  }
+  .s-dark h2.slide-title, .s-navy h2.slide-title { color: #ffffff; }
+  .s-ivory h2.slide-title { color: #0f213d; }
+
+  .slide-sub {
+    font-size: 13.5px;
+    line-height: 1.55;
+    margin-bottom: 18px;
+    max-width: 980px;
+  }
+  .s-dark .slide-sub, .s-navy .slide-sub { color: #b9c8e0; }
+  .s-ivory .slide-sub { color: #475569; }
+
+  .cobalt { color: #4c76f6; }
+  .s-ivory .cobalt { color: #2451d8; }
+
+  /* Reusable Structural Elements */
+  .pill-row { display: flex; flex-wrap: wrap; gap: 7px; }
+  .pill {
+    font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 4px 9px;
+    border-radius: 3px;
+    letter-spacing: 0.04em;
+  }
+  .pill-dark { background: #1e283b; border: 1px solid #354769; color: #dbe7ff; }
+  .pill-cobalt { background: #2451d8; color: #ffffff; }
+  .pill-light { background: #ffffff; border: 1px solid #cbd5e1; color: #142850; }
+
+  .card-ivory {
+    background: #ffffff;
+    border: 1px solid #cfd5de;
+    border-radius: 4px;
+    padding: 15px 17px;
+  }
+  .card-dark {
+    background: #1d2536;
+    border: 1px solid #2e3d57;
+    border-radius: 4px;
+    padding: 15px 17px;
+  }
+  .card-navy {
+    background: #0f213d;
+    border: 1px solid #264273;
+    border-radius: 4px;
+    padding: 15px 17px;
+    color: #ffffff;
+  }
+  .card-navy .kicker { color: #8fb0ff !important; }
+  .card-navy p, .card-navy ul.clean li { color: #dbe7ff !important; }
+  .card-navy strong { color: #ffffff !important; }
+  .card-accent { border-top: 3px solid #2451d8; }
+  .card-left { border-left: 4px solid #2451d8; }
+
+  .kicker {
+    font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    color: #2451d8;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+  }
+  .s-dark .kicker, .s-navy .kicker { color: #8fb0ff; }
+
+  .body-text { font-size: 12.2px; line-height: 1.56; }
+  .s-dark .body-text, .s-navy .body-text { color: #cbd5e1; }
+  .s-ivory .body-text { color: #334155; }
+
+  ul.clean { margin: 6px 0 0; padding-left: 16px; }
+  ul.clean li { font-size: 11.8px; line-height: 1.52; margin-bottom: 5px; }
+  .s-dark ul.clean li, .s-navy ul.clean li { color: #cbd5e1; }
+  .s-ivory ul.clean li { color: #334155; }
+
+  .svg-wrap { display: flex; align-items: center; justify-content: center; }
+  .svg-wrap svg { max-width: 100%; max-height: 100%; height: auto; display: block; }
+
+  /* Cover Accent Geometry (Inspired by Strategy Portfolio) */
+  .cover-geo-1 {
+    position: absolute;
+    right: -40px;
+    top: -50px;
+    width: 310px;
+    height: 310px;
+    background: #2451d8;
+    transform: rotate(-11deg);
+  }
+  .cover-geo-2 {
+    position: absolute;
+    right: 175px;
+    top: 155px;
+    width: 165px;
+    height: 165px;
+    border: 2px solid #4c76f6;
+    transform: rotate(-11deg);
+  }
+
+  /* Grids */
+  .g-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+  .g-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .g-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  .g-asym-l { display: grid; grid-template-columns: 0.88fr 1.12fr; gap: 24px; }
+  .g-asym-r { display: grid; grid-template-columns: 1.16fr 0.84fr; gap: 24px; }
+  .flex-1 { flex: 1; min-height: 0; }
+
+  /* Comparison Table */
+  table.matrix {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 11.5px;
+    background: #ffffff;
+    border: 1px solid #cfd5de;
+  }
+  table.matrix th {
+    background: #0f213d;
+    color: #ffffff;
+    font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+    font-size: 10px;
+    letter-spacing: 0.08em;
+    text-align: left;
+    padding: 10px 12px;
+    border-right: 1px solid #264273;
+  }
+  table.matrix td {
+    padding: 10px 12px;
+    border-top: 1px solid #dce1e8;
+    border-right: 1px solid #e5e9f0;
+    vertical-align: top;
+    line-height: 1.48;
+    color: #1e293b;
+  }
+  table.matrix tr:nth-child(even) td { background: #f8f9fb; }
+  table.matrix td.dim {
+    font-weight: 700;
+    color: #0f213d;
+    background: #eef2f8 !important;
+    width: 14%;
+  }
+
+  /* Spec Table (Dark) */
+  table.dark-spec {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 11.5px;
+  }
+  table.dark-spec tr { border-bottom: 1px solid #2b3952; }
+  table.dark-spec th {
+    text-align: left;
+    padding: 8px 10px 8px 0;
+    color: #8fb0ff;
+    font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+    font-size: 10px;
+    width: 38%;
+    vertical-align: top;
+  }
+  table.dark-spec td {
+    padding: 8px 0;
+    color: #e2e8f0;
+    line-height: 1.45;
+  }
+</style>
+</head>
+<body>
+
+<!-- =========================================================================
+     PAGE 01 — COVER (DARK CHARCOAL ARCHITECTURAL GRID)
+     ========================================================================= -->
+<section class="slide s-dark" style="justify-content:space-between;">
+  <div class="cover-geo-1"></div>
+  <div class="cover-geo-2"></div>
+
+  <div class="topbar" style="z-index:2;">
+    <span><span class="topbar-rule"></span>ENGINEERING &amp; TECHNOLOGY PORTFOLIO · 2026</span>
+    <span>01 / 16</span>
+  </div>
+
+  <div style="z-index:2;max-width:860px;margin-top:20px;">
+    <div class="mono" style="font-size:12px;font-weight:700;letter-spacing:0.14em;color:#6c93ff;margin-bottom:14px;">
+      FROM BUSINESS STRATEGY TO TECHNICAL IMPLEMENTATION
+    </div>
+    <h1 style="font-size:48px;font-weight:800;line-height:1.15;letter-spacing:-0.03em;color:#ffffff;margin-bottom:18px;">
+      산업의 복잡한 문제를<br><span class="cobalt">시스템과 실행 코드</span>로 구현합니다
+    </h1>
+    <p style="font-size:15.5px;line-height:1.68;color:#cbd5e1;max-width:740px;margin-bottom:26px;">
+      경영·전략기획·사업개발·부동산 개발 경험을 바탕으로 요구사항 정의, 도메인 데이터 모델링, 시스템 아키텍처 설계, 풀스택 구현 및 자동화 검증까지 직접 수행한 독립 엔지니어링 포트폴리오입니다.
+    </p>
+    <div class="pill-row">
+      <span class="pill pill-cobalt">ASSET ONE · VERTICAL ERP</span>
+      <span class="pill pill-dark">DARUDESK · CLIENT-SIDE COMPUTING</span>
+      <span class="pill pill-dark">PITCH11 · DETERMINISTIC SIMULATION</span>
+      <span class="pill pill-dark">TWINE · PRIVATE MOBILE MESSENGER</span>
+    </div>
+  </div>
+
+  <div style="z-index:2;display:flex;justify-content:space-between;align-items:flex-end;border-top:1px solid #2b384f;padding-top:18px;">
+    <div>
+      <div style="font-size:18px;font-weight:800;color:#ffffff;">윤수연 <span style="font-weight:500;color:#94a3b8;margin-left:6px;">Sue-Yeon Yun</span></div>
+      <div class="mono" style="font-size:11px;color:#8fb0ff;margin-top:4px;">linkedin.com/in/streamist  ·  streamist7.github.io/portfolio</div>
+    </div>
+    <div style="text-align:right;max-width:440px;font-size:10.5px;color:#94a3b8;line-height:1.5;">
+      ※ 본 문서는 독립 개발 프로젝트의 기술 설계·구현·검증 기록이며, 기업 재직 중 수행한 경영·전략 경력과 명확히 구분됩니다.
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================================
+     PAGE 02 — EXECUTIVE ENGINEERING THESIS & 4-PROJECT PORTFOLIO OVERVIEW (IVORY)
+     ========================================================================= -->
+<section class="slide s-ivory">
+  <div class="topbar">
+    <span><span class="topbar-rule"></span>02 · ENGINEERING THESIS &amp; PORTFOLIO ARCHITECTURE</span>
+    <span>OVERVIEW</span>
+  </div>
+  <h2 class="slide-title">전략적 문제 정의에서 시스템 설계·검증까지 연결하는 실행 구조</h2>
+  <p class="slide-sub">
+    전업 소프트웨어 개발자 경력을 표방하지 않습니다. 13년 이상의 산업·경영 경험을 토대로 사업 제약을 도메인 모델과 아키텍처로 번역하고, 구현 상태와 검증 한계를 투명하게 통제하는 기술 실행 역량을 4개 독립 프로젝트로 제시합니다.
+  </p>
+
+  <!-- 4-Stage Value Chain Strip -->
+  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:18px;">
+    <div style="background:#0f213d;color:#fff;padding:10px 14px;border-radius:3px;">
+      <div class="mono" style="font-size:9px;color:#8fb0ff;">01 · DOMAIN PROBLEM</div>
+      <div style="font-size:12px;font-weight:700;margin-top:2px;">산업 구조·업무 병목 정의</div>
+    </div>
+    <div style="background:#18325e;color:#fff;padding:10px 14px;border-radius:3px;">
+      <div class="mono" style="font-size:9px;color:#9bb8ff;">02 · ARCHITECTURE &amp; DATA</div>
+      <div style="font-size:12px;font-weight:700;margin-top:2px;">데이터 모델·보안 경계 설계</div>
+    </div>
+    <div style="background:#2451d8;color:#fff;padding:10px 14px;border-radius:3px;">
+      <div class="mono" style="font-size:9px;color:#dbe7ff;">03 · IMPLEMENTATION</div>
+      <div style="font-size:12px;font-weight:700;margin-top:2px;">웹·모바일·엔진·엣지 구현</div>
+    </div>
+    <div style="background:#161b24;color:#fff;padding:10px 14px;border-radius:3px;">
+      <div class="mono" style="font-size:9px;color:#8fb0ff;">04 · EVIDENCE &amp; BOUNDS</div>
+      <div style="font-size:12px;font-weight:700;margin-top:2px;">실측 QA 및 미구현 범위 구분</div>
+    </div>
+  </div>
+
+  <!-- 4 Project Cards -->
+  <div class="g-4 flex-1">
+    <div class="card-ivory card-accent" style="display:flex;flex-direction:column;justify-content:space-between;">
+      <div>
+        <div class="kicker">PROJECT 01 · VERTICAL ERP</div>
+        <h3 style="font-size:17px;color:#0f213d;margin-bottom:6px;">Asset One</h3>
+        <p class="body-text" style="margin-bottom:10px;">부동산 자산 생애주기·운영을 위한 Vertical ERP. 물리 공간·법적 소유·임대 공간의 비1:1 관계와 청구·입금 원장 정합성을 모델링.</p>
+        <div class="pill-row"><span class="pill pill-light">Next.js</span><span class="pill pill-light">FastAPI</span><span class="pill pill-light">Postgres RLS</span></div>
+      </div>
+      <div style="border-top:1px solid #e2e8f0;padding-top:8px;margin-top:10px;font-size:10.5px;color:#1d43a8;font-weight:700;">
+        상태: 합성 데이터 웹 MVP · QA 38/38 PASS (상용 배포 전)
+      </div>
+    </div>
+
+    <div class="card-ivory card-accent" style="display:flex;flex-direction:column;justify-content:space-between;">
+      <div>
+        <div class="kicker">PROJECT 02 · CLIENT COMPUTE</div>
+        <h3 style="font-size:17px;color:#0f213d;margin-bottom:6px;">DaruDesk</h3>
+        <p class="body-text" style="margin-bottom:10px;">회원가입 없이 브라우저 내부에서 이미지 8종·PDF 12종(총 20종)과 한/영 검색 가능 OCR PDF를 처리하는 문서 도구 플랫폼.</p>
+        <div class="pill-row"><span class="pill pill-light">TypeScript</span><span class="pill pill-light">PDF.js</span><span class="pill pill-light">Tesseract</span></div>
+      </div>
+      <div style="border-top:1px solid #e2e8f0;padding-top:8px;margin-top:10px;font-size:10.5px;color:#1d43a8;font-weight:700;">
+        상태: QA 배포(darudesk.flairseed.com) · 3대 브라우저 검증
+      </div>
+    </div>
+
+    <div class="card-ivory card-accent" style="display:flex;flex-direction:column;justify-content:space-between;">
+      <div>
+        <div class="kicker">PROJECT 03 · SIMULATION</div>
+        <h3 style="font-size:17px;color:#0f213d;margin-bottom:6px;">PITCH11</h3>
+        <p class="body-text" style="margin-bottom:10px;">경기장 좌표계, 전술 포메이션, 심판 규칙, 리그 일정을 외부 의존성 없는 결정론적 엔진으로 통합한 축구 시뮬레이션 플랫폼.</p>
+        <div class="pill-row"><span class="pill pill-light">JS Core</span><span class="pill pill-light">CF Workers</span><span class="pill pill-light">D1 · JWT</span></div>
+      </div>
+      <div style="border-top:1px solid #e2e8f0;padding-top:8px;margin-top:10px;font-size:10.5px;color:#1d43a8;font-weight:700;">
+        상태: 보호된 Alpha + 독립 연습 빌드 (상용 운영 전)
+      </div>
+    </div>
+
+    <div class="card-ivory card-accent" style="display:flex;flex-direction:column;justify-content:space-between;">
+      <div>
+        <div class="kicker">PROJECT 04 · MOBILE MESSAGING</div>
+        <h3 style="font-size:17px;color:#0f213d;margin-bottom:6px;">Twine</h3>
+        <p class="body-text" style="margin-bottom:10px;">두 사람의 대화·사진 공유를 위한 커플 전용 모바일 메신저. 1:1 승인 기반 RLS 격리, Realtime, Push 및 MLS 메시지 보안 구현.</p>
+        <div class="pill-row"><span class="pill pill-light">React Native</span><span class="pill pill-light">Expo 57</span><span class="pill pill-light">MLS · RLS</span></div>
+      </div>
+      <div style="border-top:1px solid #e2e8f0;padding-top:8px;margin-top:10px;font-size:10.5px;color:#1d43a8;font-weight:700;">
+        상태: 실기기·브랜치 CI 검증 완료 (전체 감사·상용 전)
+      </div>
+    </div>
+  </div>
+  <div class="footer">
+    <span>윤수연 · Sue-Yeon Yun — Engineering &amp; Technology Portfolio</span>
+    <span class="mono">02 / 16</span>
+  </div>
+</section>
+
+<!-- =========================================================================
+     PAGE 03 — ASSET ONE INTRO + AXONOMETRIC BUILDING CUTAWAY (DEEP NAVY)
+     ========================================================================= -->
+<section class="slide s-navy">
+  <div class="topbar">
+    <span><span class="topbar-rule"></span>PROJECT 01 · ASSET ONE — REAL ESTATE LIFECYCLE INTELLIGENCE</span>
+    <span>DOMAIN &amp; SPATIAL MODEL</span>
+  </div>
+
+  <div class="g-asym-l flex-1" style="align-items:center;">
+    <div style="display:flex;flex-direction:column;gap:14px;">
+      <div>
+        <div class="kicker">VERTICAL ERP ARCHITECTURE</div>
+        <h2 class="slide-title" style="font-size:29px;">Asset One</h2>
+        <p class="body-text" style="font-size:13px;color:#dbe7ff;">
+          부동산 자산의 생애주기와 임대·운영·재무 업무를 단일 데이터 모델로 통합하기 위해 설계한 Real Estate Lifecycle Intelligence Platform입니다.
+        </p>
+      </div>
+
+      <div class="card-dark card-left">
+        <div class="kicker">산업의 구조적 문제</div>
+        <p class="body-text">
+          범용 ERP나 스프레드시트는 건물·호실·계약을 1:1로 가정합니다. 그러나 실제 부동산 현장에서는 하나의 층이 다수 임차인에게 분할 임대되거나, 여러 구분소유 단위가 하나의 계약으로 묶이는 등 물리·법적·임대 경계가 일치하지 않아 청구·입금·수익률 정합성이 붕괴됩니다.
+        </p>
+      </div>
+
+      <div class="card-dark">
+        <div class="kicker">모듈러 모놀리스 &amp; 기술 스택</div>
+        <div class="pill-row" style="margin-bottom:8px;">
+          <span class="pill pill-cobalt">Next.js (Web/BFF)</span>
+          <span class="pill pill-dark">FastAPI · Python</span>
+          <span class="pill pill-dark">PostgreSQL · Supabase</span>
+          <span class="pill pill-dark">JWT/JWKS · RLS</span>
+        </div>
+        <p class="body-text" style="font-size:11.2px;color:#94a3b8;">
+          ※ Web-first · Cloud-first · On-premises-ready · Container-ready는 아키텍처 설계 방향이며, 현재 확인된 구현 범위는 합성 데이터 기반 웹 MVP입니다.
+        </p>
+      </div>
+    </div>
+
+    <div class="svg-wrap" style="background:#0a1529;border:1px solid #243b6b;border-radius:6px;padding:12px;">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 470" width="600" height="470" font-family="'Noto Sans CJK KR', system-ui, -apple-system, sans-serif">
+    <defs>
+      <linearGradient id="cobaltGrad" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#3b68f6"/>
+        <stop offset="100%" stop-color="#1b3da8"/>
+      </linearGradient>
+    </defs>
+
+    <!-- Subtle Isometric Reference Grid -->
+    <g stroke="#2a3d66" stroke-width="0.7" opacity="0.55">
+      <line x1="40" y1="90" x2="560" y2="90"/>
+      <line x1="40" y1="225" x2="560" y2="225"/>
+      <line x1="40" y1="360" x2="560" y2="360"/>
+    </g>
+
+    <!-- Vertical Alignment Axis (Dashed Projection Lines) -->
+    <g stroke="#5b84f7" stroke-width="1" stroke-dasharray="4 4" opacity="0.65">
+      <line x1="215" y1="78" x2="215" y2="395"/>
+      <line x1="115" y1="125" x2="115" y2="352"/>
+      <line x1="315" y1="125" x2="315" y2="352"/>
+    </g>
+
+    <!-- LAYER 3 (TOP): LEASABLE & USABLE SPACE (MULTI-TENANT / SUB-UNIT) -->
+    <g transform="translate(0, 0)">
+      <!-- Isometric Slab -->
+      <polygon points="215,38 335,88 215,138 95,88" fill="#1d3566" stroke="#6c93ff" stroke-width="1.5"/>
+      <polygon points="95,88 215,138 215,152 95,102" fill="#14264d" stroke="#4c76f6" stroke-width="1"/>
+      <polygon points="335,88 215,138 215,152 335,102" fill="#0d1c3a" stroke="#4c76f6" stroke-width="1"/>
+      <!-- Sub-divided Tenant Zones on Top Face -->
+      <polygon points="215,46 285,75 215,104 145,75" fill="url(#cobaltGrad)" opacity="0.88" stroke="#dbe7ff" stroke-width="1"/>
+      <polygon points="285,75 325,92 260,119 215,104" fill="#2c52b8" opacity="0.72" stroke="#9bb8ff" stroke-width="1"/>
+      <polygon points="145,75 215,104 165,125 105,92" fill="#23408f" opacity="0.72" stroke="#9bb8ff" stroke-width="1"/>
+      <text x="215" y="79" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">SUITE A-1</text>
+      <text x="272" y="102" text-anchor="middle" font-size="9" font-weight="600" fill="#dbe7ff">A-2</text>
+      <text x="160" y="102" text-anchor="middle" font-size="9" font-weight="600" fill="#dbe7ff">COMMON</text>
+      <!-- Callout Right -->
+      <line x1="340" y1="92" x2="380" y2="92" stroke="#6c93ff" stroke-width="1.2"/>
+      <circle cx="340" cy="92" r="3" fill="#6c93ff"/>
+      <text x="388" y="80" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" font-weight="700" fill="#8fb0ff">LAYER 03 · LEASABLE SPACE</text>
+      <text x="388" y="99" font-size="13" font-weight="700" fill="#ffffff">실제 임대 · 사용 공간</text>
+      <text x="388" y="116" font-size="10.5" fill="#b9c8e0">다수 임차인 분할·병합 및 계약 매핑</text>
+    </g>
+
+    <!-- LAYER 2 (MIDDLE): LEGAL OWNERSHIP UNIT (PARCEL / STRATA) -->
+    <g transform="translate(0, 138)">
+      <polygon points="215,38 335,88 215,138 95,88" fill="#162a52" stroke="#9bb8ff" stroke-width="1.5"/>
+      <polygon points="95,88 215,138 215,152 95,102" fill="#101f3d" stroke="#5b78b3" stroke-width="1"/>
+      <polygon points="335,88 215,138 215,152 335,102" fill="#0b162e" stroke="#5b78b3" stroke-width="1"/>
+      <!-- Legal Strata Boundary Split -->
+      <line x1="155" y1="63" x2="275" y2="113" stroke="#f6f4ee" stroke-width="1.6" stroke-dasharray="5 3"/>
+      <text x="175" y="96" text-anchor="middle" font-size="10" font-weight="700" fill="#f6f4ee">UNIT #101</text>
+      <text x="258" y="82" text-anchor="middle" font-size="10" font-weight="700" fill="#9bb8ff">UNIT #102</text>
+      <!-- Callout Right -->
+      <line x1="340" y1="92" x2="380" y2="92" stroke="#9bb8ff" stroke-width="1.2"/>
+      <circle cx="340" cy="92" r="3" fill="#9bb8ff"/>
+      <text x="388" y="80" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" font-weight="700" fill="#8fb0ff">LAYER 02 · LEGAL OWNERSHIP</text>
+      <text x="388" y="99" font-size="13" font-weight="700" fill="#ffffff">법적 소유권 단위</text>
+      <text x="388" y="116" font-size="10.5" fill="#b9c8e0">필지·구분소유·지분 및 등기 경계</text>
+    </g>
+
+    <!-- LAYER 1 (BOTTOM): PHYSICAL BUILDING STRUCTURE -->
+    <g transform="translate(0, 276)">
+      <polygon points="215,38 335,88 215,138 95,88" fill="#1d2b45" stroke="#cbd5e1" stroke-width="1.5"/>
+      <polygon points="95,88 215,138 215,162 95,112" fill="#141e33" stroke="#64748b" stroke-width="1"/>
+      <polygon points="335,88 215,138 215,162 335,112" fill="#0d1524" stroke="#64748b" stroke-width="1"/>
+      <!-- Structural Columns Grid -->
+      <g fill="#cbd5e1" opacity="0.8">
+        <circle cx="215" cy="58" r="2.8"/><circle cx="155" cy="88" r="2.8"/><circle cx="275" cy="88" r="2.8"/><circle cx="215" cy="118" r="2.8"/>
+      </g>
+      <text x="215" y="92" text-anchor="middle" font-size="10.5" font-weight="700" fill="#e2e8f0">CORE &amp; FLOORPLATE</text>
+      <!-- Callout Right -->
+      <line x1="340" y1="92" x2="380" y2="92" stroke="#cbd5e1" stroke-width="1.2"/>
+      <circle cx="340" cy="92" r="3" fill="#cbd5e1"/>
+      <text x="388" y="80" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" font-weight="700" fill="#94a3b8">LAYER 01 · PHYSICAL ASSET</text>
+      <text x="388" y="99" font-size="13" font-weight="700" fill="#ffffff">물리적 건축물 및 층·공간</text>
+      <text x="388" y="116" font-size="10.5" fill="#b9c8e0">동·층·구조체·연면적 기준 실체</text>
+    </g>
+
+    <!-- Bottom Caption -->
+    <rect x="24" y="440" width="552" height="24" rx="3" fill="#0b172e" stroke="#263d6e" stroke-width="1"/>
+    <text x="300" y="456" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.2" fill="#9bb8ff">NON-1:1 RELATIONSHIPS · 물리 공간 ≠ 법적 소유 ≠ 임대 계약의 분리 모델링</text>
+  </svg>
+    </div>
+  </div>
+  <div class="footer">
+    <span>윤수연 · Sue-Yeon Yun — Engineering &amp; Technology Portfolio</span>
+    <span class="mono">03 / 16</span>
+  </div>
+</section>
+
+<!-- =========================================================================
+     PAGE 04 — ASSET ONE: CONCEPTUAL DATA MODEL & ACCOUNTING INTEGRITY (IVORY)
+     ========================================================================= -->
+<section class="slide s-ivory">
+  <div class="topbar">
+    <span><span class="topbar-rule"></span>PROJECT 01 · ASSET ONE — DATA ARCHITECTURE &amp; FINANCIAL INTEGRITY</span>
+    <span>CONCEPTUAL DATA MODEL</span>
+  </div>
+  <h2 class="slide-title">자산·계약·청구·입금·대사를 관통하는 개념 데이터 모델</h2>
+  <p class="slide-sub" style="margin-bottom:12px;">
+    부동산 운영 데이터와 재무 원장의 정합성을 보장하기 위해 엔티티 경계, 계산 책임 및 출처 추적성을 구조적으로 분리했습니다.
+  </p>
+
+  <div class="svg-wrap" style="margin-bottom:14px;">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 330" width="1160" height="330" font-family="'Noto Sans CJK KR', system-ui, -apple-system, sans-serif">
+    <defs>
+      <marker id="mBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+        <path d="M1 1.5L8.5 5L1 8.5" fill="none" stroke="#2451d8" stroke-width="1.8" stroke-linecap="round"/>
+      </marker>
+    </defs>
+
+    <!-- Background Frame -->
+    <rect x="0" y="0" width="1160" height="330" rx="6" fill="#ffffff" stroke="#cfd5de" stroke-width="1.2"/>
+    <rect x="0" y="0" width="1160" height="34" rx="5" fill="#0f213d"/>
+    <text x="18" y="21" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#ffffff">CONCEPTUAL DATA MODEL · REAL ESTATE LIFECYCLE &amp; ACCOUNTING INTEGRITY</text>
+    <text x="1142" y="21" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#9bb8ff">개념 데이터 모델 (물리 스키마 컬럼 추정 제외)</text>
+
+    <!-- Column 1: Spatial & Ownership Foundation -->
+    <g transform="translate(22, 54)">
+      <rect width="205" height="196" rx="4" fill="#f6f4ee" stroke="#142850" stroke-width="1.4"/>
+      <rect width="205" height="26" rx="3" fill="#142850"/>
+      <text x="12" y="17" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" font-weight="700" fill="#ffffff">01 · ASSET &amp; SPACE</text>
+      <rect x="12" y="38" width="181" height="42" rx="3" fill="#ffffff" stroke="#94a3b8"/>
+      <text x="22" y="56" font-size="11.5" font-weight="700" fill="#142850">물리적 건축물 / 공간</text>
+      <text x="22" y="72" font-size="9.5" fill="#526071">동 · 층 · 구획 · 면적</text>
+
+      <rect x="12" y="90" width="181" height="42" rx="3" fill="#ffffff" stroke="#94a3b8"/>
+      <text x="22" y="108" font-size="11.5" font-weight="700" fill="#142850">법적 소유권 단위</text>
+      <text x="22" y="124" font-size="9.5" fill="#526071">필지 · 구분소유 · 소유 지분</text>
+
+      <rect x="12" y="142" width="181" height="42" rx="3" fill="#e9effd" stroke="#2451d8"/>
+      <text x="22" y="160" font-size="11.5" font-weight="700" fill="#1d43a8">임대 · 사용 공간 단위</text>
+      <text x="22" y="176" font-size="9.5" fill="#334155">N:M 매핑 · 공실/점유 상태</text>
+    </g>
+
+    <line x1="227" y1="152" x2="262" y2="152" stroke="#2451d8" stroke-width="2" marker-end="url(#mBlue)"/>
+
+    <!-- Column 2: Contract & Lease Terms -->
+    <g transform="translate(268, 54)">
+      <rect width="210" height="196" rx="4" fill="#ffffff" stroke="#2451d8" stroke-width="1.5"/>
+      <rect width="210" height="26" rx="3" fill="#2451d8"/>
+      <text x="12" y="17" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" font-weight="700" fill="#ffffff">02 · LEASE &amp; TERMS</text>
+      <text x="14" y="48" font-size="12" font-weight="700" fill="#142850">임대차계약 &amp; 임대조건</text>
+      <text x="14" y="68" font-size="10.2" fill="#334155">• 임차인 · 계약기간 · 갱신</text>
+      <text x="14" y="86" font-size="10.2" fill="#334155">• 임대료 · 관리비 · 인상률</text>
+      <text x="14" y="104" font-size="10.2" fill="#334155">• 렌트프리 · 특약 조건</text>
+      <rect x="12" y="122" width="186" height="62" rx="3" fill="#f0f4ff" stroke="#9bb8ff"/>
+      <text x="20" y="140" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" font-weight="700" fill="#1d43a8">SEPARATION RULE</text>
+      <text x="20" y="157" font-size="10" font-weight="600" fill="#142850">보증금(부채) ≠ 임대매출</text>
+      <text x="20" y="173" font-size="9.5" fill="#475569">문서 OCR 해석 ≠ 규칙 계산 엔진</text>
+    </g>
+
+    <line x1="478" y1="152" x2="513" y2="152" stroke="#2451d8" stroke-width="2" marker-end="url(#mBlue)"/>
+
+    <!-- Column 3: Rule-Based Billing Engine -->
+    <g transform="translate(519, 54)">
+      <rect width="196" height="196" rx="4" fill="#f6f4ee" stroke="#142850" stroke-width="1.4"/>
+      <rect width="196" height="26" rx="3" fill="#142850"/>
+      <text x="12" y="17" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" font-weight="700" fill="#ffffff">03 · BILLING LEDGER</text>
+      <text x="14" y="48" font-size="12" font-weight="700" fill="#142850">규칙 기반 청구 원장</text>
+      <text x="14" y="68" font-size="10.2" fill="#334155">• Python 계산 엔진 산출</text>
+      <text x="14" y="86" font-size="10.2" fill="#334155">• 청구 항목·기준일 명세</text>
+      <text x="14" y="104" font-size="10.2" fill="#334155">• 보증금 변동 별도 추적</text>
+      <rect x="12" y="126" width="172" height="56" rx="3" fill="#ffffff" stroke="#cbd5e1"/>
+      <text x="20" y="146" font-size="10" font-weight="700" fill="#142850">재무·업무 정합성 기준</text>
+      <text x="20" y="164" font-size="9.5" fill="#526071">동일 계약 조건 → 결정적 청구</text>
+    </g>
+
+    <line x1="715" y1="152" x2="750" y2="152" stroke="#2451d8" stroke-width="2" marker-end="url(#mBlue)"/>
+
+    <!-- Column 4: Payment & Reconciliation -->
+    <g transform="translate(756, 54)">
+      <rect width="186" height="196" rx="4" fill="#ffffff" stroke="#2451d8" stroke-width="1.5"/>
+      <rect width="186" height="26" rx="3" fill="#2451d8"/>
+      <text x="12" y="17" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" font-weight="700" fill="#ffffff">04 · RECONCILIATION</text>
+      <text x="14" y="48" font-size="12" font-weight="700" fill="#142850">입금 원장 &amp; 대사</text>
+      <text x="14" y="68" font-size="10.2" fill="#334155">• CSV 입금 내역 적재</text>
+      <text x="14" y="86" font-size="10.2" fill="#334155">• 청구 ↔ 실입금 대사</text>
+      <text x="14" y="104" font-size="10.2" fill="#334155">• 미수·연체·부분입금</text>
+      <rect x="12" y="126" width="162" height="56" rx="3" fill="#f0f4ff" stroke="#9bb8ff"/>
+      <text x="20" y="146" font-size="10" font-weight="700" fill="#1d43a8">원격 원장 검증</text>
+      <text x="20" y="164" font-size="9.5" fill="#475569">합성 데이터 기반 정합성</text>
+    </g>
+
+    <line x1="942" y1="152" x2="972" y2="152" stroke="#2451d8" stroke-width="2" marker-end="url(#mBlue)"/>
+
+    <!-- Column 5: Operating Performance -->
+    <g transform="translate(978, 54)">
+      <rect width="160" height="196" rx="4" fill="#0f213d"/>
+      <text x="14" y="26" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" font-weight="700" fill="#9bb8ff">05 · PERFORMANCE</text>
+      <text x="14" y="52" font-size="12.5" font-weight="700" fill="#ffffff">운영 성과 지표</text>
+      <line x1="14" y1="64" x2="146" y2="64" stroke="#2c467a"/>
+      <text x="14" y="86" font-size="10.2" fill="#dbe7ff">• 임대율 · 공실률</text>
+      <text x="14" y="106" font-size="10.2" fill="#dbe7ff">• 수납률 · 연체 현황</text>
+      <text x="14" y="126" font-size="10.2" fill="#dbe7ff">• 현금흐름 구조</text>
+      <text x="14" y="146" font-size="10.2" fill="#dbe7ff">• 자산별 운영 요약</text>
+    </g>
+
+    <!-- Bottom Cross-Cutting Provenance & Audit Rail -->
+    <rect x="22" y="268" width="1116" height="44" rx="4" fill="#161b24"/>
+    <text x="38" y="286" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" font-weight="700" fill="#6c93ff">CROSS-CUTTING GOVERNANCE · DATA PROVENANCE &amp; TRACEABILITY RAIL</text>
+    <text x="38" y="303" font-size="10.5" fill="#e2e8f0">모든 핵심 엔티티에 데이터 출처(Source) · 적용 기준일(As-of Date) · 가정(Assumptions) · 변경 이력(Audit Trail) 추적 원칙 적용</text>
+  </svg>
+  </div>
+
+  <div class="g-3 flex-1">
+    <div class="card-ivory card-left">
+      <div class="kicker">01 · 보증금과 매출의 회계적 분리</div>
+      <p class="body-text">임대보증금(반환 의무 부채)과 월 임대료·관리비 매출을 원장 구조에서 명확히 구분하여 현금흐름 왜곡을 방지합니다.</p>
+    </div>
+    <div class="card-ivory card-left">
+      <div class="kicker">02 · 문서 해석과 규칙 계산 분리</div>
+      <p class="body-text">계약서 OCR 텍스트 추출과 Python 규칙 기반 청구 계산 엔진을 분리해 확률적 해석 오류가 재무 수치에 직접 반영되지 않도록 차단합니다.</p>
+    </div>
+    <div class="card-ivory card-left">
+      <div class="kicker">03 · 출처·기준일·이력 추적성</div>
+      <p class="body-text">데이터 출처, 적용 기준일(As-of Date), 계산 가정 및 변경 이력을 추적 가능한 구조로 설계해 감사 대응력을 확보했습니다.</p>
+    </div>
+  </div>
+  <div class="footer">
+    <span>윤수연 · Sue-Yeon Yun — Engineering &amp; Technology Portfolio</span>
+    <span class="mono">04 / 16</span>
+  </div>
+</section>
+
+<!-- =========================================================================
+     PAGE 05 — ASSET ONE: SECURITY BOUNDARY, OCR PIPELINE & VERIFIED QA (CHARCOAL)
+     ========================================================================= -->
+<section class="slide s-dark">
+  <div class="topbar">
+    <span><span class="topbar-rule"></span>PROJECT 01 · ASSET ONE — SECURITY BOUNDARIES, OCR &amp; VERIFICATION</span>
+    <span>SYSTEM &amp; QA SCOPE</span>
+  </div>
+  <h2 class="slide-title">다계층 보안 경계, OCR 검토 게이트 및 원격 원장 검증</h2>
+  <p class="slide-sub" style="margin-bottom:14px;">
+    Next.js BFF에서 FastAPI JWT/JWKS 검증, Supabase PostgreSQL RLS까지 이중 신뢰 경계를 적용하고, 합성 데이터 기반 원격 QA로 핵심 흐름을 검증했습니다.
+  </p>
+
+  <div class="g-asym-r flex-1" style="align-items:stretch;">
+    <div class="svg-wrap">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 670 430" width="670" height="430" font-family="'Noto Sans CJK KR', system-ui, -apple-system, sans-serif">
+    <defs>
+      <marker id="mLight" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+        <path d="M1 1.5L8.5 5L1 8.5" fill="none" stroke="#6c93ff" stroke-width="1.8" stroke-linecap="round"/>
+      </marker>
+    </defs>
+
+    <!-- Top Panel: System Tiers & Security Boundary -->
+    <rect x="0" y="0" width="670" height="206" rx="5" fill="#1e2636" stroke="#334155"/>
+    <text x="16" y="24" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.2" fill="#8fb0ff">SYSTEM TIERS &amp; SECURITY BOUNDARIES (MODULAR MONOLITH)</text>
+
+    <!-- Tier 1: Next.js Web + BFF -->
+    <rect x="16" y="40" width="184" height="148" rx="4" fill="#111827" stroke="#4c76f6" stroke-width="1.4"/>
+    <rect x="16" y="40" width="184" height="24" rx="3" fill="#2451d8"/>
+    <text x="26" y="56" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.2" font-weight="700" fill="#ffffff">WEB + BFF LAYER</text>
+    <text x="26" y="84" font-size="12" font-weight="700" fill="#ffffff">Next.js App</text>
+    <text x="26" y="104" font-size="10" fill="#b9c8e0">• 자산·계약·원장 UI</text>
+    <text x="26" y="122" font-size="10" fill="#b9c8e0">• OCR 검토·승인 화면</text>
+    <text x="26" y="140" font-size="10" fill="#b9c8e0">• BFF 세션·토큰 전달</text>
+    <text x="26" y="172" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.8" fill="#8fb0ff">Supabase Auth Client</text>
+
+    <line x1="200" y1="114" x2="232" y2="114" stroke="#6c93ff" stroke-width="1.8" marker-end="url(#mLight)"/>
+    <text x="216" y="105" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8" fill="#9bb8ff">JWT</text>
+
+    <!-- Tier 2: FastAPI + Domain Engine -->
+    <rect x="238" y="40" width="204" height="148" rx="4" fill="#111827" stroke="#6c93ff" stroke-width="1.4"/>
+    <rect x="238" y="40" width="204" height="24" rx="3" fill="#18325e"/>
+    <text x="248" y="56" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.2" font-weight="700" fill="#ffffff">API &amp; BUSINESS ENGINE</text>
+    <text x="248" y="84" font-size="12" font-weight="700" fill="#ffffff">FastAPI + Python</text>
+    <text x="248" y="104" font-size="10" fill="#b9c8e0">• JWT/JWKS 서명 검증</text>
+    <text x="248" y="122" font-size="10" fill="#b9c8e0">• 규칙 기반 재무 계산</text>
+    <text x="248" y="140" font-size="10" fill="#b9c8e0">• 입금 대사 · CSV 처리</text>
+    <text x="248" y="172" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.8" fill="#8fb0ff">Trust Boundary #1</text>
+
+    <line x1="442" y1="114" x2="474" y2="114" stroke="#6c93ff" stroke-width="1.8" marker-end="url(#mLight)"/>
+    <text x="458" y="105" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8" fill="#9bb8ff">RLS</text>
+
+    <!-- Tier 3: Supabase PostgreSQL -->
+    <rect x="480" y="40" width="174" height="148" rx="4" fill="#0f213d" stroke="#9bb8ff" stroke-width="1.4"/>
+    <rect x="480" y="40" width="174" height="24" rx="3" fill="#091529"/>
+    <text x="490" y="56" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.2" font-weight="700" fill="#9bb8ff">DATA &amp; POLICY GATE</text>
+    <text x="490" y="84" font-size="12" font-weight="700" fill="#ffffff">PostgreSQL</text>
+    <text x="490" y="104" font-size="10" fill="#dbe7ff">• Row-Level Security</text>
+    <text x="490" y="122" font-size="10" fill="#dbe7ff">• 원격 청구·입금 원장</text>
+    <text x="490" y="140" font-size="10" fill="#dbe7ff">• Migration · Seed 관리</text>
+    <text x="490" y="172" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.8" fill="#8fb0ff">Trust Boundary #2</text>
+
+    <!-- Bottom Panel: Contract OCR -> Human Review -> Registration Sequence -->
+    <rect x="0" y="222" width="670" height="208" rx="5" fill="#1e2636" stroke="#334155"/>
+    <text x="16" y="246" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.2" fill="#8fb0ff">CONTRACT OCR → HUMAN REVIEW → LEDGER REGISTRATION PIPELINE</text>
+
+    <!-- 4 Step Sequence Flow -->
+    <g transform="translate(16, 266)">
+      <rect width="144" height="114" rx="4" fill="#111827" stroke="#475569"/>
+      <text x="10" y="20" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" font-weight="700" fill="#8fb0ff">STEP 01</text>
+      <text x="10" y="40" font-size="11.5" font-weight="700" fill="#ffffff">계약서 입력</text>
+      <text x="10" y="60" font-size="9.5" fill="#b9c8e0">합성 임대차계약서</text>
+      <text x="10" y="76" font-size="9.5" fill="#b9c8e0">로컬 OCR 추출</text>
+      <text x="10" y="100" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.5" fill="#94a3b8">Draft Payload</text>
+    </g>
+    <line x1="160" y1="323" x2="180" y2="323" stroke="#6c93ff" stroke-width="1.8" marker-end="url(#mLight)"/>
+
+    <g transform="translate(186, 266)">
+      <rect width="148" height="114" rx="4" fill="#18325e" stroke="#4c76f6" stroke-width="1.5"/>
+      <text x="10" y="20" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" font-weight="700" fill="#9bb8ff">STEP 02 · GATE</text>
+      <text x="10" y="40" font-size="11.5" font-weight="700" fill="#ffffff">담당자 검토</text>
+      <text x="10" y="60" font-size="9.5" fill="#dbe7ff">OCR 추출 필드 대조</text>
+      <text x="10" y="76" font-size="9.5" fill="#dbe7ff">보증금·임대료 확정</text>
+      <text x="10" y="100" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.5" fill="#9bb8ff">No Blind Auto-Write</text>
+    </g>
+    <line x1="334" y1="323" x2="354" y2="323" stroke="#6c93ff" stroke-width="1.8" marker-end="url(#mLight)"/>
+
+    <g transform="translate(360, 266)">
+      <rect width="144" height="114" rx="4" fill="#111827" stroke="#475569"/>
+      <text x="10" y="20" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" font-weight="700" fill="#8fb0ff">STEP 03</text>
+      <text x="10" y="40" font-size="11.5" font-weight="700" fill="#ffffff">계약 등록</text>
+      <text x="10" y="60" font-size="9.5" fill="#b9c8e0">JWT/RLS 권한 확인</text>
+      <text x="10" y="76" font-size="9.5" fill="#b9c8e0">공간·조건 연결 저장</text>
+      <text x="10" y="100" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.5" fill="#94a3b8">Remote Postgres</text>
+    </g>
+    <line x1="504" y1="323" x2="524" y2="323" stroke="#6c93ff" stroke-width="1.8" marker-end="url(#mLight)"/>
+
+    <g transform="translate(530, 266)">
+      <rect width="124" height="114" rx="4" fill="#2451d8"/>
+      <text x="10" y="20" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" font-weight="700" fill="#dbe7ff">STEP 04</text>
+      <text x="10" y="40" font-size="11.5" font-weight="700" fill="#ffffff">원장·대사</text>
+      <text x="10" y="60" font-size="9.5" fill="#e2ecff">규칙 기반 청구</text>
+      <text x="10" y="76" font-size="9.5" fill="#e2ecff">입금 대사 반영</text>
+      <text x="10" y="100" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.5" fill="#ffffff">Audit Tracked</text>
+    </g>
+
+    <text x="16" y="410" font-size="9.8" fill="#94a3b8">설계 원칙: 문서 해석(OCR)과 재무 계산(Rule Engine)을 분리하고, 담당자 검토 게이트를 거쳐 원장 오염을 방지</text>
+  </svg>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:12px;">
+      <div class="card-navy" style="border-top:3px solid #4c76f6;">
+        <div class="kicker">VERIFIED REMOTE QA EVIDENCE</div>
+        <div style="display:flex;align-items:baseline;gap:12px;margin:4px 0 8px;">
+          <span style="font-size:32px;font-weight:800;color:#ffffff;">38 / 38</span>
+          <span class="mono" style="font-size:12px;font-weight:700;color:#8fb0ff;">PASS · REMOTE SUPABASE QA</span>
+        </div>
+        <ul class="clean">
+          <li>실제 Supabase 환경에서 인증, BFF, JWT/JWKS, RLS 정책 연계 검증</li>
+          <li>합성 계약서 로컬 OCR → 검토 화면 → 계약 등록 → 원격 원장 반영 확인</li>
+          <li>합성 데이터로만 수행되었으며 QA 종료 후 테스트 리소스 정리 완료</li>
+        </ul>
+      </div>
+
+      <div class="card-dark" style="flex:1;">
+        <div class="kicker">구현 완료 vs. 향후 로드맵 구분</div>
+        <table class="dark-spec">
+          <tr>
+            <th>구현·검증됨</th>
+            <td>자산·공간·계약·임대조건, 청구·입금 원장, CSV 처리, 입금 대사, 합성 계약 OCR·검토, JWT/RLS 원격 연동</td>
+          </tr>
+          <tr>
+            <th>미완료 / 향후</th>
+            <td>Pre-DD 웹 기능, 상용 고객 운영 및 Production 배포, 개발사업·PF 장기 확장 모듈은 향후 과제로 명확히 분리</td>
+          </tr>
+        </table>
+      </div>
+    </div>
+  </div>
+  <div class="footer">
+    <span>윤수연 · Sue-Yeon Yun — Engineering &amp; Technology Portfolio</span>
+    <span class="mono">05 / 16</span>
+  </div>
+</section>
+
+<!-- =========================================================================
+     PAGE 06 — DARUDESK INTRO + CLIENT VS SERVER TOPOLOGY (IVORY)
+     ========================================================================= -->
+<section class="slide s-ivory">
+  <div class="topbar">
+    <span><span class="topbar-rule"></span>PROJECT 02 · DARUDESK — BROWSER-INTERNAL DOCUMENT PLATFORM</span>
+    <span>CLIENT-SIDE ARCHITECTURE</span>
+  </div>
+
+  <div class="g-asym-l flex-1" style="align-items:center;">
+    <div style="display:flex;flex-direction:column;gap:14px;">
+      <div>
+        <div class="kicker">ZERO-UPLOAD COMPUTING</div>
+        <h2 class="slide-title" style="font-size:29px;">DaruDesk</h2>
+        <p class="body-text" style="font-size:13px;">
+          회원가입 없이 브라우저 내부에서 이미지 8종과 PDF 12종(총 20종) 및 한국어·영어 OCR을 즉시 실행하는 클라이언트 중심 파일 처리 플랫폼입니다.
+        </p>
+      </div>
+
+      <div class="card-ivory card-left">
+        <div class="kicker">핵심 설계 판단: 프라이버시 + 원가 구조</div>
+        <p class="body-text">
+          기존 온라인 PDF 도구는 민감한 계약서·신분증을 원격 서버로 업로드해 개인정보 노출 우려와 서버 연산·트래픽 비용을 동시에 유발합니다. DaruDesk는 모든 변환·OCR 연산을 사용자 브라우저 메모리로 이전해 전송 노출과 인프라 변동비를 구조적으로 제거했습니다.
+        </p>
+      </div>
+
+      <div class="card-navy">
+        <div class="kicker">VERIFIED QA DEPLOYMENT &amp; SCOPE</div>
+        <div class="mono" style="font-size:12.5px;font-weight:700;color:#ffffff;margin-bottom:6px;">https://darudesk.flairseed.com/</div>
+        <ul class="clean" style="margin-top:4px;">
+          <li>Cloudflare Pages QA 배포 완료 (공개 URL HTTP 200 확인 · noindex 유지)</li>
+          <li>총 20종 도구 · 국문/영문 46개 정적 페이지 구성</li>
+          <li>정식 상용 출시, 회원가입, 결제 및 수익화 기능은 미구현 상태</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="svg-wrap">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" font-family="'Noto Sans CJK KR', system-ui, -apple-system, sans-serif">
+    <defs>
+      <marker id="mDaru" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+        <path d="M1 1.5L8.5 5L1 8.5" fill="none" stroke="#2451d8" stroke-width="1.8" stroke-linecap="round"/>
+      </marker>
+    </defs>
+
+    <!-- Top Box: Traditional Server Upload Model (Muted Comparison) -->
+    <rect x="0" y="0" width="640" height="132" rx="5" fill="#ebeef3" stroke="#cbd5e1"/>
+    <text x="16" y="23" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" font-weight="700" fill="#64748b">CONVENTIONAL SERVER-SIDE FILE TOOL (CONTRAST)</text>
+
+    <rect x="16" y="40" width="132" height="72" rx="4" fill="#ffffff" stroke="#94a3b8"/>
+    <text x="82" y="68" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">사용자 기기</text>
+    <text x="82" y="88" text-anchor="middle" font-size="9.5" fill="#64748b">원본 파일 업로드</text>
+
+    <line x1="148" y1="76" x2="218" y2="76" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <text x="183" y="66" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.5" fill="#64748b">UPLOAD</text>
+
+    <rect x="224" y="40" width="192" height="72" rx="4" fill="#dce1e8" stroke="#94a3b8"/>
+    <text x="320" y="66" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">원격 서버 · 임시 저장소</text>
+    <text x="320" y="86" text-anchor="middle" font-size="9.5" fill="#475569">전송 노출 · 서버 연산/스토리지 비용</text>
+
+    <line x1="416" y1="76" x2="486" y2="76" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <text x="451" y="66" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.5" fill="#64748b">DOWNLOAD</text>
+
+    <rect x="492" y="40" width="132" height="72" rx="4" fill="#ffffff" stroke="#94a3b8"/>
+    <text x="558" y="68" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">결과 파일 수신</text>
+    <text x="558" y="88" text-anchor="middle" font-size="9.5" fill="#64748b">대기열 · 대역폭 병목</text>
+
+    <!-- Bottom Box: DaruDesk Zero-Upload Browser Architecture -->
+    <rect x="0" y="150" width="640" height="270" rx="5" fill="#0f213d"/>
+    <rect x="0" y="150" width="640" height="5" fill="#2451d8"/>
+    <text x="18" y="178" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1" fill="#8fb0ff">DARUDESK ARCHITECTURE · BROWSER-INTERNAL EXECUTION</text>
+
+    <!-- Static CDN Delivery -->
+    <rect x="18" y="196" width="154" height="156" rx="4" fill="#172d54" stroke="#4c76f6"/>
+    <text x="30" y="218" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.8" font-weight="700" fill="#9bb8ff">EDGE DELIVERY</text>
+    <text x="30" y="238" font-size="12" font-weight="700" fill="#ffffff">Cloudflare Pages</text>
+    <text x="30" y="260" font-size="9.8" fill="#dbe7ff">• 46개 정적 페이지</text>
+    <text x="30" y="278" font-size="9.8" fill="#dbe7ff">• TypeScript 번들</text>
+    <text x="30" y="296" font-size="9.8" fill="#dbe7ff">• 회원가입 불필요</text>
+    <text x="30" y="334" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.5" fill="#8fb0ff">Static Assets Only →</text>
+
+    <!-- Browser Sandbox Boundary -->
+    <rect x="192" y="196" width="430" height="156" rx="4" fill="#111b2e" stroke="#6c93ff" stroke-width="1.6"/>
+    <text x="206" y="216" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" font-weight="700" fill="#ffffff">LOCAL BROWSER SANDBOX (NO DOCUMENT UPLOAD TO SERVER)</text>
+
+    <rect x="206" y="230" width="122" height="106" rx="3" fill="#1b3057" stroke="#4c76f6"/>
+    <text x="267" y="252" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">로컬 파일 입력</text>
+    <text x="267" y="272" text-anchor="middle" font-size="9.2" fill="#dbe7ff">이미지 · PDF</text>
+    <text x="267" y="288" text-anchor="middle" font-size="9.2" fill="#dbe7ff">일괄 작업 큐</text>
+    <text x="267" y="318" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.5" fill="#9bb8ff">File / Blob API</text>
+
+    <line x1="328" y1="283" x2="346" y2="283" stroke="#6c93ff" stroke-width="1.8" marker-end="url(#mDaru)"/>
+
+    <rect x="352" y="230" width="132" height="106" rx="3" fill="#2451d8"/>
+    <text x="418" y="252" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">브라우저 연산</text>
+    <text x="418" y="272" text-anchor="middle" font-size="9.2" fill="#e2ecff">PDF.js 6.5.438</text>
+    <text x="418" y="288" text-anchor="middle" font-size="9.2" fill="#e2ecff">CMap · Canvas</text>
+    <text x="418" y="304" text-anchor="middle" font-size="9.2" fill="#e2ecff">Tesseract OCR</text>
+    <text x="418" y="324" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.5" fill="#ffffff">20 Tools</text>
+
+    <line x1="484" y1="283" x2="502" y2="283" stroke="#6c93ff" stroke-width="1.8" marker-end="url(#mDaru)"/>
+
+    <rect x="508" y="230" width="100" height="106" rx="3" fill="#1b3057" stroke="#4c76f6"/>
+    <text x="558" y="252" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">로컬 출력</text>
+    <text x="558" y="274" text-anchor="middle" font-size="9.2" fill="#dbe7ff">PDF / JPG</text>
+    <text x="558" y="290" text-anchor="middle" font-size="9.2" fill="#dbe7ff">PNG / ZIP</text>
+    <text x="558" y="318" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.5" fill="#9bb8ff">Zero Egress</text>
+
+    <!-- Honest Caveat Footer -->
+    <rect x="18" y="366" width="604" height="38" rx="3" fill="#091529" stroke="#263d6e"/>
+    <text x="30" y="382" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.5" font-weight="700" fill="#8fb0ff">DESIGN TRADE-OFF &amp; SECURITY BOUNDARY</text>
+    <text x="30" y="397" font-size="9.5" fill="#cbd5e1">서버 파일 전송 노출과 연산 비용을 최소화하나, 브라우저 로컬 처리가 악성 PDF 완전 무해화를 보장하지는 않음</text>
+  </svg>
+    </div>
+  </div>
+  <div class="footer">
+    <span>윤수연 · Sue-Yeon Yun — Engineering &amp; Technology Portfolio</span>
+    <span class="mono">06 / 16</span>
+  </div>
+</section>
+
+<!-- =========================================================================
+     PAGE 07 — DARUDESK: EXPLODED PDF LAYER & ENGINEERING GUARDRAILS (CHARCOAL)
+     ========================================================================= -->
+<section class="slide s-dark">
+  <div class="topbar">
+    <span><span class="topbar-rule"></span>PROJECT 02 · DARUDESK — DOCUMENT LAYERS &amp; OCR ENGINE</span>
+    <span>PDF &amp; OCR INTERNALS</span>
+  </div>
+  <h2 class="slide-title">원본 시각 품질을 보존하는 비가시 OCR 텍스트 레이어 구조</h2>
+  <p class="slide-sub" style="margin-bottom:14px;">
+    PDF.js 6.5.438 Legacy·CMap과 Tesseract 한/영 OCR을 결합해 원본 페이지를 훼손하지 않으면서 검색 가능한 PDF를 생성하며, 브라우저 메모리 한계를 고려한 보수적 처리 정책을 적용했습니다.
+  </p>
+
+  <div class="g-asym-r flex-1" style="align-items:center;">
+    <div class="svg-wrap" style="background:#0f1726;border:1px solid #2b3b59;border-radius:6px;padding:10px;">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 430" width="650" height="430" font-family="'Noto Sans CJK KR', system-ui, -apple-system, sans-serif">
+    <!-- Isometric Exploded Document Stack -->
+    <!-- Layer 3 (Top): Invisible OCR Text Layer -->
+    <g transform="translate(30, 12)">
+      <polygon points="180,20 350,76 230,136 60,80" fill="#2451d8" fill-opacity="0.22" stroke="#6c93ff" stroke-width="1.8" stroke-dasharray="5 3"/>
+      <!-- Simulated Invisible Text Bounding Boxes -->
+      <g stroke="#9bb8ff" stroke-width="1" fill="#4c76f6" fill-opacity="0.28">
+        <polygon points="150,52 245,83 238,90 143,59"/>
+        <polygon points="135,66 265,108 258,115 128,73"/>
+        <polygon points="120,80 215,111 208,118 113,87"/>
+      </g>
+      <line x1="340" y1="76" x2="395" y2="76" stroke="#6c93ff" stroke-width="1.3"/>
+      <circle cx="340" cy="76" r="3.2" fill="#6c93ff"/>
+      <text x="404" y="64" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" font-weight="700" fill="#8fb0ff">LAYER 02 · INVISIBLE TEXT</text>
+      <text x="404" y="83" font-size="13" font-weight="700" fill="#ffffff">비가시 OCR 텍스트 레이어</text>
+      <text x="404" y="100" font-size="10.2" fill="#b9c8e0">Tesseract 한/영 인식 좌표 정렬</text>
+    </g>
+
+    <!-- Vertical Alignment Guides -->
+    <g stroke="#4c76f6" stroke-width="1" stroke-dasharray="3 4" opacity="0.6">
+      <line x1="210" y1="32" x2="210" y2="275"/>
+      <line x1="90" y1="92" x2="90" y2="335"/>
+      <line x1="380" y1="88" x2="380" y2="331"/>
+    </g>
+
+    <!-- Layer 2 (Middle): Original Visual / Raster Page -->
+    <g transform="translate(30, 134)">
+      <polygon points="180,20 350,76 230,136 60,80" fill="#f6f4ee" stroke="#cbd5e1" stroke-width="1.6"/>
+      <!-- Simulated Document Visual Lines -->
+      <g stroke="#142850" stroke-width="2.2" opacity="0.7">
+        <line x1="150" y1="54" x2="245" y2="85"/>
+        <line x1="135" y1="68" x2="265" y2="110"/>
+        <line x1="120" y1="82" x2="215" y2="113"/>
+      </g>
+      <line x1="340" y1="76" x2="395" y2="76" stroke="#cbd5e1" stroke-width="1.3"/>
+      <circle cx="340" cy="76" r="3.2" fill="#cbd5e1"/>
+      <text x="404" y="64" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" font-weight="700" fill="#cbd5e1">LAYER 01 · ORIGINAL VISUAL</text>
+      <text x="404" y="83" font-size="13" font-weight="700" fill="#ffffff">원본 시각 이미지 유지</text>
+      <text x="404" y="100" font-size="10.2" fill="#b9c8e0">PDF.js 6.5.438 Legacy + CMap</text>
+    </g>
+
+    <!-- Layer 1 (Bottom): Composite Searchable PDF Output -->
+    <g transform="translate(30, 256)">
+      <polygon points="180,20 350,76 230,136 60,80" fill="#18325e" stroke="#6c93ff" stroke-width="1.8"/>
+      <polygon points="60,80 230,136 230,148 60,92" fill="#0f213d" stroke="#4c76f6"/>
+      <polygon points="350,76 230,136 230,148 350,88" fill="#091529" stroke="#4c76f6"/>
+      <text x="205" y="85" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">SEARCHABLE PDF</text>
+      <line x1="340" y1="76" x2="395" y2="76" stroke="#6c93ff" stroke-width="1.3"/>
+      <circle cx="340" cy="76" r="3.2" fill="#6c93ff"/>
+      <text x="404" y="64" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" font-weight="700" fill="#8fb0ff">OUTPUT · COMPOSITE</text>
+      <text x="404" y="83" font-size="13" font-weight="700" fill="#ffffff">검색 가능한 PDF 생성</text>
+      <text x="404" y="100" font-size="10.2" fill="#b9c8e0">기존 텍스트 페이지 자동 제외 정책</text>
+    </g>
+  </svg>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:12px;">
+      <div class="card-navy" style="border-left:4px solid #4c76f6;">
+        <div class="kicker">검증된 처리 제한 및 안전 정책</div>
+        <table class="dark-spec">
+          <tr>
+            <th>PDF OCR SCOPE</th>
+            <td>파일 1개 · 최대 25 MiB · 최대 200페이지 · 작업당 OCR 선택 최대 10페이지</td>
+          </tr>
+          <tr>
+            <th>TEXT-SKIP POLICY</th>
+            <td>이미 텍스트가 존재하는 페이지는 OCR 대상에서 자동 제외</td>
+          </tr>
+          <tr>
+            <th>RESTRICTED PDFS</th>
+            <td>암호화·전자서명·양식(Form) 포함 PDF는 보수적 처리 또는 거부</td>
+          </tr>
+          <tr>
+            <th>KNOWN LIMITS</th>
+            <td>텍스트+이미지 혼재 페이지의 부분 영역 OCR 미지원 · 이미지→PDF 변환 시 JPEG 재인코딩 적용</td>
+          </tr>
+        </table>
+      </div>
+
+      <div class="card-dark">
+        <div class="kicker">엔지니어링 설계 의의</div>
+        <p class="body-text">
+          클라이언트 메모리 환경에서 무제한 대용량 처리를 약속하지 않고, 예측 가능한 상한과 보수적 거부 규칙을 코드로 강제함으로써 브라우저 크래시와 문서 손상을 방지합니다.
+        </p>
+      </div>
+    </div>
+  </div>
+  <div class="footer">
+    <span>윤수연 · Sue-Yeon Yun — Engineering &amp; Technology Portfolio</span>
+    <span class="mono">07 / 16</span>
+  </div>
+</section>
+
+<!-- =========================================================================
+     PAGE 08 — DARUDESK: 20-TOOL TAXONOMY & CROSS-BROWSER QA MATRIX (IVORY)
+     ========================================================================= -->
+<section class="slide s-ivory">
+  <div class="topbar">
+    <span><span class="topbar-rule"></span>PROJECT 02 · DARUDESK — 20-TOOL TAXONOMY &amp; MULTI-SUITE QA</span>
+    <span>FUNCTIONAL SCOPE &amp; VERIFICATION</span>
+  </div>
+  <h2 class="slide-title">20종 파일 처리 도구 체계 및 교차 브라우저 검증 매트릭스</h2>
+  <p class="slide-sub" style="margin-bottom:14px;">
+    이미지 8종·PDF 12종(각 OCR 포함, 중복 집계 없음)을 일관된 TypeScript 파이프라인으로 구성하고, 단위·브라우저·Poppler·호스트별 검증을 성격에 따라 분리 기록했습니다.
+  </p>
+
+  <div class="g-2" style="margin-bottom:16px;">
+    <div class="card-ivory card-accent">
+      <div class="kicker">IMAGE PROCESSING SUITE · 8 TOOLS (BATCH + ZIP)</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 14px;margin-top:8px;font-size:12px;color:#1e293b;">
+        <div>01. 포맷 변환 (Format Convert)</div>
+        <div>05. 회전 및 반전 (Rotate / Flip)</div>
+        <div>02. 압축 최적화 (Compress)</div>
+        <div>06. 텍스트·로고 워터마크</div>
+        <div>03. 크기 조정 (Resize)</div>
+        <div>07. 한/영 이미지 OCR</div>
+        <div>04. 자르기 (Crop)</div>
+        <div>08. 일괄 처리 및 ZIP 패키징</div>
+      </div>
+    </div>
+
+    <div class="card-ivory card-accent">
+      <div class="kicker">PDF PROCESSING SUITE · 12 TOOLS (46 BILINGUAL PAGES)</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 14px;margin-top:8px;font-size:12px;color:#1e293b;">
+        <div>01–02. 병합(Merge) · 분할(Split)</div>
+        <div>07. PDF → JPG / PNG 변환</div>
+        <div>03. 페이지 순서 재정렬</div>
+        <div>08. 이미지 → PDF 생성</div>
+        <div>04–05. 페이지 추출 · 삭제</div>
+        <div>09–10. 페이지 번호 · 압축</div>
+        <div>06. 페이지 회전 (Rotate)</div>
+        <div>11–12. 워터마크 · 검색가능 OCR</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="svg-wrap flex-1">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 225" width="1160" height="225" font-family="'Noto Sans CJK KR', system-ui, -apple-system, sans-serif">
+    <rect x="0" y="0" width="1160" height="225" rx="5" fill="#ffffff" stroke="#cfd5de" stroke-width="1.2"/>
+    <rect x="0" y="0" width="1160" height="32" rx="4" fill="#142850"/>
+    <text x="16" y="20" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.1" fill="#ffffff">MULTI-LAYER VERIFICATION MATRIX · SEPARATED BY SUITE TYPE (NOT SUMMED)</text>
+
+    <!-- 5 Verification Columns -->
+    <g transform="translate(18, 46)">
+      <rect width="212" height="158" rx="4" fill="#f6f4ee" stroke="#cbd5e1"/>
+      <text x="12" y="22" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" font-weight="700" fill="#2451d8">01 · UNIT SUITES</text>
+      <text x="12" y="48" font-size="20" font-weight="800" fill="#142850">30/30 · 49/49</text>
+      <text x="12" y="68" font-size="10.5" font-weight="700" fill="#1d43a8">PASS (Separate Suites)</text>
+      <line x1="12" y1="80" x2="200" y2="80" stroke="#cbd5e1"/>
+      <text x="12" y="100" font-size="9.8" fill="#475569">Node.js 기반 단위 테스트</text>
+      <text x="12" y="118" font-size="9.8" fill="#475569">핵심 변환·옵션 로직 검증</text>
+      <text x="12" y="142" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.5" fill="#64748b">Independent suites</text>
+    </g>
+
+    <g transform="translate(246, 46)">
+      <rect width="212" height="158" rx="4" fill="#f6f4ee" stroke="#cbd5e1"/>
+      <text x="12" y="22" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" font-weight="700" fill="#2451d8">02 · CROSS-BROWSER</text>
+      <text x="12" y="48" font-size="16" font-weight="800" fill="#142850">Chromium · WebKit</text>
+      <text x="12" y="68" font-size="16" font-weight="800" fill="#142850">Firefox</text>
+      <line x1="12" y1="80" x2="200" y2="80" stroke="#cbd5e1"/>
+      <text x="12" y="100" font-size="9.8" fill="#475569">3대 브라우저 엔진 동작 확인</text>
+      <text x="12" y="118" font-size="9.8" fill="#475569">Canvas·Blob·PDF.js 호환성</text>
+      <text x="12" y="142" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.5" fill="#64748b">CI Automated Matrix</text>
+    </g>
+
+    <g transform="translate(474, 46)">
+      <rect width="212" height="158" rx="4" fill="#f6f4ee" stroke="#cbd5e1"/>
+      <text x="12" y="22" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" font-weight="700" fill="#2451d8">03 · DOCUMENT CHECK</text>
+      <text x="12" y="48" font-size="18" font-weight="800" fill="#142850">Poppler QA</text>
+      <text x="12" y="68" font-size="10.5" font-weight="700" fill="#1d43a8">PDF Structural Audit</text>
+      <line x1="12" y1="80" x2="200" y2="80" stroke="#cbd5e1"/>
+      <text x="12" y="100" font-size="9.8" fill="#475569">출력 PDF 텍스트 레이어 확인</text>
+      <text x="12" y="118" font-size="9.8" fill="#475569">페이지 수·구조 무결성 검증</text>
+      <text x="12" y="142" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.5" fill="#64748b">External PDF Inspector</text>
+    </g>
+
+    <g transform="translate(702, 46)">
+      <rect width="212" height="158" rx="4" fill="#f6f4ee" stroke="#cbd5e1"/>
+      <text x="12" y="22" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" font-weight="700" fill="#2451d8">04 · SECURITY &amp; UPLOAD</text>
+      <text x="12" y="48" font-size="18" font-weight="800" fill="#142850">Zero-Upload</text>
+      <text x="12" y="68" font-size="10.5" font-weight="700" fill="#1d43a8">Network &amp; Policy Check</text>
+      <line x1="12" y1="80" x2="200" y2="80" stroke="#cbd5e1"/>
+      <text x="12" y="100" font-size="9.8" fill="#475569">보안 헤더 및 업로드 차단 검사</text>
+      <text x="12" y="118" font-size="9.8" fill="#475569">암호화·서명 PDF 보수적 거부</text>
+      <text x="12" y="142" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.5" fill="#64748b">Automated Guard</text>
+    </g>
+
+    <g transform="translate(930, 46)">
+      <rect width="212" height="158" rx="4" fill="#0f213d"/>
+      <text x="12" y="22" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" font-weight="700" fill="#8fb0ff">05 · DUAL-HOST QA</text>
+      <text x="12" y="48" font-size="20" font-weight="800" fill="#ffffff">252/252 · 15/15</text>
+      <text x="12" y="68" font-size="10.5" font-weight="700" fill="#9bb8ff">PASS (Per Host)</text>
+      <line x1="12" y1="80" x2="200" y2="80" stroke="#2c467a"/>
+      <text x="12" y="100" font-size="9.8" fill="#dbe7ff">공식·QA 2개 호스트 각각 검증</text>
+      <text x="12" y="118" font-size="9.8" fill="#dbe7ff">46개 한영 페이지 라우트 확인</text>
+      <text x="12" y="142" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.5" fill="#8fb0ff">Cloudflare Pages QA</text>
+    </g>
+  </svg>
+  </div>
+  <div class="footer">
+    <span>윤수연 · Sue-Yeon Yun — Engineering &amp; Technology Portfolio</span>
+    <span class="mono">08 / 16</span>
+  </div>
+</section>
+
+<!-- =========================================================================
+     PAGE 09 — PITCH11 INTRO + FOOTBALL PITCH SPATIAL MODEL (DEEP NAVY)
+     ========================================================================= -->
+<section class="slide s-navy">
+  <div class="topbar">
+    <span><span class="topbar-rule"></span>PROJECT 03 · PITCH11 — DETERMINISTIC FOOTBALL SIMULATION ENGINE</span>
+    <span>SPATIAL &amp; TACTICAL MODELING</span>
+  </div>
+  <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:14px;">
+    <div>
+      <h2 class="slide-title">PITCH11 — 좌표·상태·전술 기반 축구 경기 시뮬레이션 플랫폼</h2>
+      <p class="slide-sub" style="margin-bottom:0;">
+        단순 확률 스코어 생성기가 아니라, 경기장 2D 좌표계·선수 상태·공격/수비 포메이션·심판 규칙·리그 일정을 외부 npm 의존성 없는 결정론적 JavaScript 엔진으로 통합했습니다.
+      </p>
+    </div>
+    <div class="pill-row" style="flex-shrink:0;margin-left:16px;">
+      <span class="pill pill-cobalt">ZERO NPM DEPS CORE</span>
+      <span class="pill pill-dark">CLOUDFLARE WORKERS + D1</span>
+    </div>
+  </div>
+
+  <div class="svg-wrap flex-1">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 350" width="1160" height="350" font-family="'Noto Sans CJK KR', system-ui, -apple-system, sans-serif">
+    <!-- Technical Navy Pitch Blueprint (Zero green! Navy/Charcoal/Cobalt blueprint aesthetic) -->
+    <rect x="0" y="0" width="1160" height="350" rx="6" fill="#0b172e" stroke="#2a4375" stroke-width="1.4"/>
+
+    <!-- Left 740px: 2D Spatial Coordinate Pitch -->
+    <g transform="translate(36, 32)">
+      <!-- Coordinate Grid -->
+      <g stroke="#1d3563" stroke-width="0.8">
+        <line x1="0" y1="56" x2="700" y2="56"/><line x1="0" y1="112" x2="700" y2="112"/>
+        <line x1="0" y1="168" x2="700" y2="168"/><line x1="0" y1="224" x2="700" y2="224"/>
+        <line x1="116" y1="0" x2="116" y2="280"/><line x1="233" y1="0" x2="233" y2="280"/>
+        <line x1="350" y1="0" x2="350" y2="280"/><line x1="466" y1="0" x2="466" y2="280"/>
+        <line x1="583" y1="0" x2="583" y2="280"/>
+      </g>
+
+      <!-- Pitch Boundary Lines -->
+      <rect x="0" y="0" width="700" height="280" fill="none" stroke="#8fb0ff" stroke-width="1.8"/>
+      <line x1="350" y1="0" x2="350" y2="280" stroke="#8fb0ff" stroke-width="1.5"/>
+      <circle cx="350" cy="140" r="46" fill="none" stroke="#8fb0ff" stroke-width="1.5"/>
+      <circle cx="350" cy="140" r="3" fill="#8fb0ff"/>
+      <!-- Penalty Areas -->
+      <rect x="0" y="64" width="102" height="152" fill="none" stroke="#8fb0ff" stroke-width="1.4"/>
+      <rect x="0" y="102" width="38" height="76" fill="none" stroke="#8fb0ff" stroke-width="1.2"/>
+      <rect x="598" y="64" width="102" height="152" fill="none" stroke="#8fb0ff" stroke-width="1.4"/>
+      <rect x="662" y="102" width="38" height="76" fill="none" stroke="#8fb0ff" stroke-width="1.2"/>
+
+      <!-- Zone Labels -->
+      <text x="175" y="18" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.5" fill="#6c93ff">BUILD-UP THIRD (X: 0–33)</text>
+      <text x="350" y="18" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.5" fill="#6c93ff">MIDDLE THIRD (X: 33–66)</text>
+      <text x="525" y="18" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.5" fill="#6c93ff">FINAL THIRD (X: 66–100)</text>
+
+      <!-- Spatial Occupancy Ellipses (Conceptual) -->
+      <ellipse cx="320" cy="140" rx="88" ry="62" fill="#2451d8" fill-opacity="0.18" stroke="#4c76f6" stroke-dasharray="4 3"/>
+      <ellipse cx="520" cy="115" rx="70" ry="50" fill="#4c76f6" fill-opacity="0.16" stroke="#8fb0ff" stroke-dasharray="4 3"/>
+
+      <!-- Home Team (Cobalt Nodes — 4-3-3 Conceptual) -->
+      <g fill="#2451d8" stroke="#ffffff" stroke-width="1.6">
+        <circle cx="48" cy="140" r="9"/><!-- GK -->
+        <circle cx="155" cy="48" r="9"/><circle cx="145" cy="108" r="9"/><circle cx="145" cy="172" r="9"/><circle cx="155" cy="232" r="9"/><!-- DEF -->
+        <circle cx="290" cy="76" r="9"/><circle cx="268" cy="140" r="9"/><circle cx="290" cy="204" r="9"/><!-- MID -->
+        <circle cx="465" cy="56" r="9"/><circle cx="495" cy="140" r="9"/><circle cx="465" cy="224" r="9"/><!-- FWD -->
+      </g>
+      <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="7.5" font-weight="700" fill="#ffffff" text-anchor="middle">
+        <text x="48" y="143">1</text><text x="155" y="51">2</text><text x="145" y="111">4</text><text x="145" y="175">5</text><text x="155" y="235">3</text>
+        <text x="290" y="79">8</text><text x="268" y="143">6</text><text x="290" y="207">10</text>
+        <text x="465" y="59">7</text><text x="495" y="143">9</text><text x="465" y="227">11</text>
+      </g>
+
+      <!-- Tactical Passing / Action Vectors -->
+      <g stroke="#9bb8ff" stroke-width="1.4" stroke-dasharray="3 3" fill="none">
+        <path d="M277 140 L456 62"/>
+        <path d="M474 62 L492 131"/>
+        <path d="M504 140 L630 132" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="none"/>
+      </g>
+
+      <!-- Opponent Defensive Block (Hollow Slate Nodes) -->
+      <g fill="#161b24" stroke="#94a3b8" stroke-width="1.5">
+        <circle cx="652" cy="140" r="8"/>
+        <circle cx="560" cy="64" r="8"/><circle cx="568" cy="116" r="8"/><circle cx="568" cy="164" r="8"/><circle cx="560" cy="216" r="8"/>
+        <circle cx="430" cy="96" r="8"/><circle cx="422" cy="140" r="8"/><circle cx="430" cy="184" r="8"/>
+      </g>
+
+      <!-- Axes Legend -->
+      <text x="0" y="298" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.8" fill="#8fb0ff">ORIGIN (0,0) · X-AXIS: PITCH LENGTH · Y-AXIS: PITCH WIDTH (CONCEPTUAL SPATIAL MODEL)</text>
+    </g>
+
+    <!-- Right 360px: Spatial & Tactical Modeling Callouts -->
+    <g transform="translate(768, 32)">
+      <rect width="358" height="280" rx="4" fill="#132342" stroke="#2c467a"/>
+      <text x="18" y="28" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" font-weight="700" fill="#8fb0ff">SPATIAL &amp; STATE MODELING</text>
+      <text x="18" y="52" font-size="14" font-weight="700" fill="#ffffff">좌표·포메이션·전술 연계</text>
+      <line x1="18" y1="64" x2="340" y2="64" stroke="#2a4375"/>
+
+      <text x="18" y="90" font-size="11" font-weight="700" fill="#9bb8ff">01 · 공간 좌표 모듈 (Geometry)</text>
+      <text x="18" y="108" font-size="10" fill="#dbe7ff">경기장 좌표계와 구역 기반 위치·거리 계산</text>
+
+      <text x="18" y="140" font-size="11" font-weight="700" fill="#9bb8ff">02 · 공격·수비 포메이션 &amp; 선수 상태</text>
+      <text x="18" y="158" font-size="10" fill="#dbe7ff">선발 11명 + 교체 5명, 팀 훈련 및 전술 상태 반영</text>
+
+      <text x="18" y="190" font-size="11" font-weight="700" fill="#9bb8ff">03 · 행동 계획 및 결정론적 실행</text>
+      <text x="18" y="208" font-size="10" fill="#dbe7ff">시드 난수 기반 재현 가능한 경기 이벤트 생성</text>
+
+      <rect x="18" y="228" width="322" height="36" rx="3" fill="#0b172e" stroke="#2a4375"/>
+      <text x="28" y="244" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.2" fill="#8fb0ff">MODELING BOUNDARY</text>
+      <text x="28" y="258" font-size="9.2" fill="#b9c8e0">개념적 공간 표현 (미확인 물리 수식·확률분포 미생성)</text>
+    </g>
+  </svg>
+  </div>
+
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px;">
+    <div class="card-dark" style="padding:11px 14px;">
+      <div class="kicker">DETERMINISTIC REPRODUCIBILITY</div>
+      <p class="body-text" style="font-size:11.2px;">시드 기반 난수 처리로 동일 전술·라인업 입력 시 경기 결과와 이벤트를 100% 재현하여 전술 밸런스 회귀 검증을 지원합니다.</p>
+    </div>
+    <div class="card-dark" style="padding:11px 14px;">
+      <div class="kicker">MODULAR SIMULATION CORE</div>
+      <p class="body-text" style="font-size:11.2px;">엔진·행동계획·좌표·슈팅·심판·시계·세션·일정을 독립 모듈로 분리해 Node.js 내장 테스트 러너로 빠르게 단위 검증합니다.</p>
+    </div>
+    <div class="card-dark" style="padding:11px 14px;">
+      <div class="kicker">CAREER &amp; LEAGUE CONTINUITY</div>
+      <p class="body-text" style="font-size:11.2px;">단일 경기 시뮬레이션을 선수·감독 커리어, 팀 훈련, 포메이션 준비, 시즌 리허설 및 리그 순위표로 연속 연결합니다.</p>
+    </div>
+  </div>
+  <div class="footer">
+    <span>윤수연 · Sue-Yeon Yun — Engineering &amp; Technology Portfolio</span>
+    <span class="mono">09 / 16</span>
+  </div>
+</section>
+
+<!-- =========================================================================
+     PAGE 10 — PITCH11: MATCH STATE MACHINE & MODULE TOPOLOGY (IVORY)
+     ========================================================================= -->
+<section class="slide s-ivory">
+  <div class="topbar">
+    <span><span class="topbar-rule"></span>PROJECT 03 · PITCH11 — ENGINE ARCHITECTURE &amp; STATE TRANSITIONS</span>
+    <span>STATE MACHINE &amp; MODULES</span>
+  </div>
+  <h2 class="slide-title">경기 상태 전이 구조와 무의존성 모듈 아키텍처</h2>
+  <p class="slide-sub" style="margin-bottom:14px;">
+    경기 준비부터 시간 틱(Tick), 행동 계획, 슈팅·심판 판정, 리그 결과 집계까지 각 책임을 단일 목적 모듈로 분리하여 유지보수성과 테스트 용이성을 확보했습니다.
+  </p>
+
+  <div class="g-asym-r flex-1" style="align-items:stretch;">
+    <div class="svg-wrap">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 420" width="620" height="420" font-family="'Noto Sans CJK KR', system-ui, -apple-system, sans-serif">
+    <defs>
+      <marker id="mP11" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+        <path d="M1 1.5L8.5 5L1 8.5" fill="none" stroke="#2451d8" stroke-width="1.8" stroke-linecap="round"/>
+      </marker>
+    </defs>
+
+    <rect x="0" y="0" width="620" height="420" rx="5" fill="#ffffff" stroke="#cfd5de" stroke-width="1.2"/>
+    <rect x="0" y="0" width="620" height="32" rx="4" fill="#142850"/>
+    <text x="16" y="20" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.8" font-weight="700" letter-spacing="1" fill="#ffffff">MATCH STATE TRANSITION &amp; DETERMINISTIC EXECUTION LOOP</text>
+
+    <!-- State 1: Match Prep -->
+    <rect x="24" y="54" width="170" height="66" rx="4" fill="#f6f4ee" stroke="#142850" stroke-width="1.4"/>
+    <text x="36" y="74" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.5" font-weight="700" fill="#2451d8">STATE 01</text>
+    <text x="36" y="93" font-size="12" font-weight="700" fill="#142850">경기 준비 · 포메이션</text>
+    <text x="36" y="109" font-size="9.2" fill="#526071">match-preparation.js</text>
+
+    <line x1="194" y1="87" x2="232" y2="87" stroke="#2451d8" stroke-width="1.8" marker-end="url(#mP11)"/>
+
+    <!-- State 2: Session & Clock Init -->
+    <rect x="238" y="54" width="170" height="66" rx="4" fill="#f6f4ee" stroke="#142850" stroke-width="1.4"/>
+    <text x="250" y="74" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.5" font-weight="700" fill="#2451d8">STATE 02</text>
+    <text x="250" y="93" font-size="12" font-weight="700" fill="#142850">세션 · 시계 초기화</text>
+    <text x="250" y="109" font-size="9.2" fill="#526071">shared-match-clock.js</text>
+
+    <line x1="408" y1="87" x2="446" y2="87" stroke="#2451d8" stroke-width="1.8" marker-end="url(#mP11)"/>
+
+    <!-- State 3: Seeded RNG -->
+    <rect x="452" y="54" width="144" height="66" rx="4" fill="#0f213d"/>
+    <text x="464" y="74" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.5" font-weight="700" fill="#8fb0ff">SEEDED RNG</text>
+    <text x="464" y="93" font-size="12" font-weight="700" fill="#ffffff">결정론적 난수</text>
+    <text x="464" y="109" font-size="9.2" fill="#9bb8ff">random.js</text>
+
+    <!-- Down Arrow into Simulation Loop -->
+    <line x1="323" y1="120" x2="323" y2="152" stroke="#2451d8" stroke-width="1.8" marker-end="url(#mP11)"/>
+
+    <!-- Central Active Match Loop Box -->
+    <rect x="24" y="158" width="572" height="148" rx="5" fill="#f0f4ff" stroke="#2451d8" stroke-width="1.6"/>
+    <text x="38" y="180" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.2" font-weight="700" fill="#1d43a8">ACTIVE SIMULATION TICK LOOP (engine.js / offline-match-engine.js)</text>
+
+    <rect x="38" y="196" width="164" height="86" rx="4" fill="#ffffff" stroke="#2451d8"/>
+    <text x="48" y="216" font-size="11" font-weight="700" fill="#142850">행동 계획 · 공간 계산</text>
+    <text x="48" y="236" font-size="9.2" fill="#475569">planner.js</text>
+    <text x="48" y="252" font-size="9.2" fill="#475569">geometry.js</text>
+    <text x="48" y="270" font-size="9" fill="#1d43a8">전술·위치 상태 평가</text>
+
+    <line x1="202" y1="239" x2="224" y2="239" stroke="#2451d8" stroke-width="1.8" marker-end="url(#mP11)"/>
+
+    <rect x="230" y="196" width="160" height="86" rx="4" fill="#2451d8"/>
+    <text x="240" y="216" font-size="11" font-weight="700" fill="#ffffff">슈팅 · 이벤트 생성</text>
+    <text x="240" y="236" font-size="9.2" fill="#dbe7ff">shot-engine.js</text>
+    <text x="240" y="252" font-size="9.2" fill="#dbe7ff">game-model.js</text>
+    <text x="240" y="270" font-size="9" fill="#ffffff">득점·점유·이벤트 기록</text>
+
+    <line x1="390" y1="239" x2="412" y2="239" stroke="#2451d8" stroke-width="1.8" marker-end="url(#mP11)"/>
+
+    <rect x="418" y="196" width="164" height="86" rx="4" fill="#ffffff" stroke="#2451d8"/>
+    <text x="428" y="216" font-size="11" font-weight="700" fill="#142850">규칙 · 심판 판정</text>
+    <text x="428" y="236" font-size="9.2" fill="#475569">referee-core.js</text>
+    <text x="428" y="252" font-size="9.2" fill="#475569">반칙·재개·시간 갱신</text>
+    <text x="428" y="270" font-size="9" fill="#1d43a8">↺ 다음 틱 반복</text>
+
+    <!-- Down Arrow to Finalization -->
+    <line x1="310" y1="306" x2="310" y2="334" stroke="#2451d8" stroke-width="1.8" marker-end="url(#mP11)"/>
+
+    <!-- Final State: Full-Time & League Rollup -->
+    <rect x="24" y="340" width="572" height="60" rx="4" fill="#142850"/>
+    <text x="38" y="362" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" font-weight="700" fill="#8fb0ff">FULL-TIME · SEASON &amp; VALIDATION OUTPUT</text>
+    <text x="38" y="384" font-size="10.2" font-weight="600" fill="#ffffff">리그 일정·순위 갱신 (league-schedule) · 시즌 리허설 (ops) · 전술 균형 리포트</text>
+  </svg>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:12px;">
+      <div class="card-ivory card-accent" style="flex:1;">
+        <div class="kicker">핵심 엔진 계층 (Core Simulation)</div>
+        <ul class="clean">
+          <li><strong>Engine &amp; Offline Engine</strong> — 경기 시뮬레이션 루프 및 오프라인 실행</li>
+          <li><strong>Planner &amp; Geometry</strong> — 선수 행동 계획 및 경기장 좌표·공간 계산</li>
+          <li><strong>Shot &amp; Referee Core</strong> — 슈팅 처리, 경기 규칙 및 심판 판정 상태 관리</li>
+          <li><strong>Deterministic Random</strong> — 시드 기반 난수 스트림으로 결과 재현성 보장</li>
+          <li><strong>Game Model &amp; Clock</strong> — 게임 상태 모델, 공유 경기 세션 및 시간 관리</li>
+        </ul>
+      </div>
+
+      <div class="card-navy">
+        <div class="kicker">운영·분석·검증 자동화 계층</div>
+        <ul class="clean">
+          <li><strong>League Schedule &amp; Match Prep</strong> — 일정 생성 및 공격/수비 포메이션·라인업 준비</li>
+          <li><strong>Season Rehearsal &amp; Ops Queue</strong> — 시즌 단위 리허설 및 운영 작업 대기열 처리</li>
+          <li><strong>Tactical Balance Reporter</strong> — 합성 시즌 데이터 기반 전술 균형 분석 리포트</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer">
+    <span>윤수연 · Sue-Yeon Yun — Engineering &amp; Technology Portfolio</span>
+    <span class="mono">10 / 16</span>
+  </div>
+</section>
+
+<!-- =========================================================================
+     PAGE 11 — PITCH11: SEASON HIERARCHY, ALPHA ISOLATION & BOUNDARIES (CHARCOAL)
+     ========================================================================= -->
+<section class="slide s-dark">
+  <div class="topbar">
+    <span><span class="topbar-rule"></span>PROJECT 03 · PITCH11 — RUNTIME ISOLATION &amp; MATURITY BOUNDARIES</span>
+    <span>ALPHA &amp; VERIFICATION</span>
+  </div>
+  <h2 class="slide-title">보호된 Alpha 환경, 독립 연습 리그 및 검증 범위 분리</h2>
+  <p class="slide-sub" style="margin-bottom:14px;">
+    Cloudflare Access JWT·D1 기반 Alpha 환경과 브라우저 localStorage 기반 연습 리그를 분리하고, UI 관찰 결과·연습 리그 검증·미배포 운영 항목을 엄격하게 구분합니다.
+  </p>
+
+  <div class="g-asym-r flex-1" style="align-items:stretch;">
+    <div class="svg-wrap">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" font-family="'Noto Sans CJK KR', system-ui, -apple-system, sans-serif">
+    <!-- Top Half: Club -> League -> Season Hierarchy -->
+    <rect x="0" y="0" width="640" height="196" rx="5" fill="#1e2636" stroke="#334155"/>
+    <text x="16" y="24" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.8" font-weight="700" fill="#8fb0ff">GAME DOMAIN HIERARCHY · MATCH → LEAGUE → SEASON</text>
+
+    <g transform="translate(16, 42)">
+      <rect width="186" height="136" rx="4" fill="#0f213d" stroke="#4c76f6"/>
+      <text x="12" y="22" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.8" font-weight="700" fill="#9bb8ff">TIER 1 · SEASON</text>
+      <text x="12" y="44" font-size="12.5" font-weight="700" fill="#ffffff">시즌 운영 체계</text>
+      <text x="12" y="68" font-size="9.8" fill="#dbe7ff">• 20개 구단 리그 관리</text>
+      <text x="12" y="86" font-size="9.8" fill="#dbe7ff">• 190/190 경기 진행 추적</text>
+      <text x="12" y="104" font-size="9.8" fill="#dbe7ff">• 시즌 리허설 검증</text>
+      <text x="12" y="124" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.2" fill="#8fb0ff">28-Day Season: Flagged</text>
+    </g>
+
+    <g transform="translate(226, 42)">
+      <rect width="186" height="136" rx="4" fill="#111827" stroke="#475569"/>
+      <text x="12" y="22" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.8" font-weight="700" fill="#8fb0ff">TIER 2 · CLUB &amp; SQUAD</text>
+      <text x="12" y="44" font-size="12.5" font-weight="700" fill="#ffffff">구단 · 스쿼드 · 훈련</text>
+      <text x="12" y="68" font-size="9.8" fill="#b9c8e0">• 선발 11명 + 교체 5명</text>
+      <text x="12" y="86" font-size="9.8" fill="#b9c8e0">• 공격/수비 포메이션</text>
+      <text x="12" y="104" font-size="9.8" fill="#b9c8e0">• 팀 훈련 및 선수 상태</text>
+      <text x="12" y="124" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.2" fill="#94a3b8">Player / Manager Career</text>
+    </g>
+
+    <g transform="translate(436, 42)">
+      <rect width="188" height="136" rx="4" fill="#2451d8"/>
+      <text x="12" y="22" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.8" font-weight="700" fill="#dbe7ff">TIER 3 · FIXTURE</text>
+      <text x="12" y="44" font-size="12.5" font-weight="700" fill="#ffffff">개별 경기 세션</text>
+      <text x="12" y="68" font-size="9.8" fill="#e2ecff">• 공유 경기 세션·시계</text>
+      <text x="12" y="86" font-size="9.8" fill="#e2ecff">• 결정론적 이벤트 로그</text>
+      <text x="12" y="104" font-size="9.8" fill="#e2ecff">• 결과·스코어 확정</text>
+      <text x="12" y="124" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.2" fill="#ffffff">Zero npm deps core</text>
+    </g>
+
+    <!-- Bottom Half: Two Isolated Runtime Environments -->
+    <rect x="0" y="212" width="640" height="208" rx="5" fill="#1e2636" stroke="#334155"/>
+    <text x="16" y="236" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.8" font-weight="700" fill="#8fb0ff">RUNTIME ISOLATION · PROTECTED ALPHA VS. STANDALONE PRACTICE</text>
+
+    <!-- Protected Alpha Worker -->
+    <rect x="16" y="254" width="308" height="148" rx="4" fill="#0f213d" stroke="#6c93ff" stroke-width="1.4"/>
+    <text x="28" y="276" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.8" font-weight="700" fill="#8fb0ff">ENV A · PROTECTED ALPHA</text>
+    <text x="28" y="298" font-size="12.5" font-weight="700" fill="#ffffff">Cloudflare Workers + D1</text>
+    <text x="28" y="320" font-size="9.8" fill="#dbe7ff">• Cloudflare Access JWT 인증 게이트</text>
+    <text x="28" y="338" font-size="9.8" fill="#dbe7ff">• 사용자별 게임 상태·데이터 격리</text>
+    <text x="28" y="356" font-size="9.8" fill="#dbe7ff">• 운영 작업 대기열 (ops/queue.js)</text>
+    <text x="28" y="384" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.4" fill="#9bb8ff">Prod D1 Migration / Secrets: Pending</text>
+
+    <!-- Standalone Practice Build -->
+    <rect x="340" y="254" width="284" height="148" rx="4" fill="#111827" stroke="#64748b"/>
+    <text x="352" y="276" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.8" font-weight="700" fill="#cbd5e1">ENV B · STANDALONE PRACTICE</text>
+    <text x="352" y="298" font-size="12.5" font-weight="700" fill="#ffffff">독립 BOT 연습 리그</text>
+    <text x="352" y="320" font-size="9.8" fill="#b9c8e0">• 8개 팀 · 56경기 규모 검증 완료</text>
+    <text x="352" y="338" font-size="9.8" fill="#b9c8e0">• 브라우저 localStorage 독립 저장</text>
+    <text x="352" y="356" font-size="9.8" fill="#b9c8e0">• 공식 리그 데이터와 완전 분리</text>
+    <text x="352" y="384" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.4" fill="#94a3b8">Offline Regression Harness</text>
+  </svg>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:11px;">
+      <div class="card-navy" style="border-left:4px solid #4c76f6;">
+        <div class="kicker">01 · 독립 BOT 연습 리그 검증</div>
+        <p class="body-text">8개 팀·56경기 규모의 독립 BOT 연습 리그를 별도 환경에서 검증했습니다. localStorage를 사용해 공식 경기 기록과 완전히 격리됩니다.</p>
+      </div>
+
+      <div class="card-dark" style="border-left:4px solid #8fb0ff;">
+        <div class="kicker">02 · 브라우저 UI 확인 기능 (별도 관찰 범위)</div>
+        <p class="body-text">20개 구단 리그 관리, 190/190 경기 진행 상태, 경기 결과·스코어, 공격·수비 포메이션, 선발 11명·교체 5명, 팀 훈련 및 시즌 진행 UI를 확인했습니다.</p>
+      </div>
+
+      <div class="card-dark" style="flex:1;">
+        <div class="kicker">03 · 현재 상태 및 미완료 경계</div>
+        <ul class="clean">
+          <li>28일 시즌 및 인증 기반 게임 기능은 일부 Feature Flag 상태</li>
+          <li>Production D1 Migration 및 Secret 활성화는 미완료 상태</li>
+          <li>공식 상용 운영, 실이용자, 유료 결제 및 매출 실적 없음</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer">
+    <span>윤수연 · Sue-Yeon Yun — Engineering &amp; Technology Portfolio</span>
+    <span class="mono">11 / 16</span>
+  </div>
+</section>
+
+<!-- =========================================================================
+     PAGE 12 — TWINE INTRO + PAIRING & RLS ACCESS CONTROL GRAPH (IVORY)
+     ========================================================================= -->
+<section class="slide s-ivory">
+  <div class="topbar">
+    <span><span class="topbar-rule"></span>PROJECT 04 · TWINE — PRIVATE TWO-USER MOBILE MESSENGER</span>
+    <span>PAIRING &amp; ACCESS CONTROL</span>
+  </div>
+  <h2 class="slide-title">Twine — 두 사람의 연결 승인·접근제어·보안 통신에 집중한 모바일 메신저</h2>
+  <p class="slide-sub" style="margin-bottom:14px;">
+    다중 채널 채팅앱과 달리, Twine은 오직 두 사람의 초대·승인 관계와 승인 이전 데이터 비노출, 모바일 기기 간 실시간·보안 메시지 전달을 핵심 엔지니어링 과제로 설계했습니다.
+  </p>
+
+  <div class="g-2 flex-1" style="align-items:center;">
+    <div class="svg-wrap">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 400" width="580" height="400" font-family="'Noto Sans CJK KR', system-ui, -apple-system, sans-serif">
+    <defs>
+      <marker id="mTw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+        <path d="M1 1.5L8.5 5L1 8.5" fill="none" stroke="#2451d8" stroke-width="1.8" stroke-linecap="round"/>
+      </marker>
+    </defs>
+
+    <rect x="0" y="0" width="580" height="400" rx="5" fill="#ffffff" stroke="#cfd5de" stroke-width="1.2"/>
+    <rect x="0" y="0" width="580" height="32" rx="4" fill="#142850"/>
+    <text x="16" y="20" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1" fill="#ffffff">1:1 PAIRING STATE MACHINE &amp; ROW-LEVEL SECURITY GATE</text>
+
+    <!-- User A & User B Nodes -->
+    <g transform="translate(26, 52)">
+      <rect width="160" height="72" rx="4" fill="#f0f4ff" stroke="#2451d8" stroke-width="1.5"/>
+      <text x="80" y="26" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.8" font-weight="700" fill="#1d43a8">USER A (INVITER)</text>
+      <text x="80" y="46" text-anchor="middle" font-size="11.5" font-weight="700" fill="#142850">OTP 인증 · 초대 생성</text>
+      <text x="80" y="62" text-anchor="middle" font-size="9" fill="#475569">Supabase Auth</text>
+    </g>
+
+    <g transform="translate(394, 52)">
+      <rect width="160" height="72" rx="4" fill="#f0f4ff" stroke="#2451d8" stroke-width="1.5"/>
+      <text x="80" y="26" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.8" font-weight="700" fill="#1d43a8">USER B (PARTNER)</text>
+      <text x="80" y="46" text-anchor="middle" font-size="11.5" font-weight="700" fill="#142850">OTP 인증 · 연결 승인</text>
+      <text x="80" y="62" text-anchor="middle" font-size="9" fill="#475569">Mutual Consent</text>
+    </g>
+
+    <!-- Arrows to Pending Gate -->
+    <line x1="186" y1="88" x2="226" y2="88" stroke="#2451d8" stroke-width="1.6" marker-end="url(#mTw)"/>
+    <line x1="394" y1="88" x2="354" y2="88" stroke="#2451d8" stroke-width="1.6" marker-end="url(#mTw)"/>
+
+    <!-- Pending / Pre-Approval RLS Gate -->
+    <rect x="232" y="52" width="116" height="72" rx="4" fill="#161b24"/>
+    <text x="290" y="76" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.5" font-weight="700" fill="#8fb0ff">RLS GATE</text>
+    <text x="290" y="96" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">승인 전 차단</text>
+    <text x="290" y="112" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" fill="#9bb8ff">0 ROWS</text>
+
+    <!-- Verified Pre-Approval Callout -->
+    <rect x="26" y="146" width="528" height="68" rx="4" fill="#f6f4ee" stroke="#94a3b8"/>
+    <text x="40" y="168" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" font-weight="700" fill="#1d43a8">VERIFIED ACCESS-CONTROL BEHAVIOR (DEV ENVIRONMENT)</text>
+    <text x="40" y="188" font-size="10.2" fill="#142850">연결 승인 이전 요청자가 공간(Space)·멤버십(Membership) 테이블을 직접 조회 시 각각 0행 반환 확인</text>
+    <text x="40" y="204" font-size="9.2" fill="#526071">※ 해당 조건의 접근제어 검증 결과이며 전체 시스템 보안 감사를 의미하지 않음</text>
+
+    <!-- Down Arrow to Approved Couple Space -->
+    <line x1="290" y1="214" x2="290" y2="246" stroke="#2451d8" stroke-width="2" marker-end="url(#mTw)"/>
+
+    <!-- Approved Couple Space Box -->
+    <rect x="26" y="252" width="528" height="126" rx="5" fill="#0f213d"/>
+    <text x="42" y="276" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.2" font-weight="700" fill="#8fb0ff">APPROVED STATE · PRIVATE 1:1 COUPLE SPACE</text>
+    <text x="42" y="300" font-size="13.5" font-weight="700" fill="#ffffff">승인된 두 멤버만 접근 가능한 전용 대화·사진 공간</text>
+    <line x1="42" y1="312" x2="538" y2="312" stroke="#2c467a"/>
+
+    <text x="42" y="334" font-size="10.2" fill="#dbe7ff">• PostgreSQL Row-Level Security로 공간·멤버십·메시지 접근 경계 강제</text>
+    <text x="42" y="354" font-size="10.2" fill="#dbe7ff">• 재접속 시 세션 복구 및 기존 대화 이력 유지 (Native SecureStore / Web localStorage)</text>
+  </svg>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:14px;">
+      <div class="card-navy">
+        <div class="kicker">MOBILE &amp; BACKEND STACK</div>
+        <div class="pill-row" style="margin:6px 0 10px;">
+          <span class="pill pill-cobalt">React Native</span>
+          <span class="pill pill-dark">Expo SDK 57</span>
+          <span class="pill pill-dark">React 19 · TS</span>
+          <span class="pill pill-dark">Navigation 7</span>
+          <span class="pill pill-dark">Supabase Auth/RLS</span>
+          <span class="pill pill-dark">Realtime · Expo Push</span>
+          <span class="pill pill-dark">SecureStore · MLS</span>
+        </div>
+        <p class="body-text" style="font-size:11.2px;">
+          네이티브 모바일 환경에서는 Native SecureStore를 사용하며, 웹 미리보기 환경에서는 localStorage로 대체 동작합니다.
+        </p>
+      </div>
+
+      <div class="card-ivory card-left">
+        <div class="kicker">핵심 구현 기능 범위</div>
+        <ul class="clean">
+          <li><strong>OTP 인증 및 1:1 초대·승인:</strong> 두 계정의 OTP 로그인, 초대 코드 발송, 상대방 승인 완료 후 전용 커플 공간 생성</li>
+          <li><strong>PostgreSQL RLS 멤버십 격리:</strong> 승인 전 공간·멤버십 직접 조회 시 0행 반환 검증 및 PGlite 기반 격리 Migration/RLS 테스트</li>
+          <li><strong>모바일 UX 및 세션 복구:</strong> 삼성 키보드·채팅 레이아웃 검증, 재접속 시 세션 유지 및 기존 대화 이력 복원</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer">
+    <span>윤수연 · Sue-Yeon Yun — Engineering &amp; Technology Portfolio</span>
+    <span class="mono">12 / 16</span>
+  </div>
+</section>
+
+<!-- =========================================================================
+     PAGE 13 — TWINE: MESSAGE DELIVERY SEQUENCE, MLS & DEVICE QA (CHARCOAL)
+     ========================================================================= -->
+<section class="slide s-dark">
+  <div class="topbar">
+    <span><span class="topbar-rule"></span>PROJECT 04 · TWINE — MESSAGE TRANSPORT, MLS BOUNDARY &amp; QA</span>
+    <span>SEQUENCE &amp; VERIFICATION</span>
+  </div>
+  <h2 class="slide-title">메시지 전달 시퀀스, MLS 보안 경계 및 실기기·자동화 검증</h2>
+  <p class="slide-sub" style="margin-bottom:12px;">
+    Foreground Realtime, 비동기 Push Worker 및 MLS 보안 계층을 결합하고, 실제 Android 기기·에뮬레이터 검증과 브랜치 오프라인 CI 결과를 검증 기준별로 분리해 관리합니다.
+  </p>
+
+  <div class="svg-wrap" style="margin-bottom:14px;">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 320" width="1160" height="320" font-family="'Noto Sans CJK KR', system-ui, -apple-system, sans-serif">
+    <defs>
+      <marker id="mSeq" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+        <path d="M1 1.5L8.5 5L1 8.5" fill="none" stroke="#6c93ff" stroke-width="1.8" stroke-linecap="round"/>
+      </marker>
+    </defs>
+
+    <rect x="0" y="0" width="1160" height="320" rx="5" fill="#1e2636" stroke="#334155"/>
+    <text x="18" y="24" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.1" fill="#8fb0ff">MESSAGE DELIVERY SEQUENCE · MLS CONCEPTUAL BOUNDARY · REALTIME &amp; PUSH PIPELINE</text>
+
+    <!-- Lifelines (5 Actors) -->
+    <g transform="translate(0, 40)">
+      <!-- Actor Boxes -->
+      <rect x="24" y="0" width="176" height="44" rx="4" fill="#2451d8"/>
+      <text x="112" y="19" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">Device A (Sender)</text>
+      <text x="112" y="35" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.2" fill="#dbe7ff">Expo · SecureStore · MLS</text>
+
+      <rect x="256" y="0" width="184" height="44" rx="4" fill="#0f213d" stroke="#6c93ff"/>
+      <text x="348" y="19" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">Supabase Postgres</text>
+      <text x="348" y="35" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.2" fill="#9bb8ff">Auth · RLS · Message Store</text>
+
+      <rect x="496" y="0" width="176" height="44" rx="4" fill="#0f213d" stroke="#6c93ff"/>
+      <text x="584" y="19" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">Supabase Realtime</text>
+      <text x="584" y="35" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.2" fill="#9bb8ff">Foreground Subscription</text>
+
+      <rect x="728" y="0" width="184" height="44" rx="4" fill="#111827" stroke="#64748b"/>
+      <text x="820" y="19" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">Push Workers</text>
+      <text x="820" y="35" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.2" fill="#94a3b8">Send 1m · Receipt 5m</text>
+
+      <rect x="968" y="0" width="168" height="44" rx="4" fill="#2451d8"/>
+      <text x="1052" y="19" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">Device B (Partner)</text>
+      <text x="1052" y="35" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.2" fill="#dbe7ff">Expo · MLS · Android Push</text>
+
+      <!-- Vertical Dashed Lifelines -->
+      <g stroke="#3b4d6b" stroke-width="1.2" stroke-dasharray="4 4">
+        <line x1="112" y1="44" x2="112" y2="246"/>
+        <line x1="348" y1="44" x2="348" y2="246"/>
+        <line x1="584" y1="44" x2="584" y2="246"/>
+        <line x1="820" y1="44" x2="820" y2="246"/>
+        <line x1="1052" y1="44" x2="1052" y2="246"/>
+      </g>
+
+      <!-- MLS Trust Boundary Bracket -->
+      <rect x="14" y="54" width="1132" height="32" rx="3" fill="#2451d8" fill-opacity="0.16" stroke="#4c76f6" stroke-dasharray="5 3"/>
+      <text x="580" y="74" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" font-weight="700" fill="#9bb8ff">CONCEPTUAL MLS SECURITY BOUNDARY · 단말 간 MLS 초기 연결·양방향 송수신 검증 (내부 암호 세부 구현 추정 제외)</text>
+
+      <!-- Step 1: Send Message -->
+      <line x1="112" y1="112" x2="342" y2="112" stroke="#6c93ff" stroke-width="1.8" marker-end="url(#mSeq)"/>
+      <text x="227" y="104" text-anchor="middle" font-size="10" font-weight="600" fill="#ffffff">1. 인증된 메시지 전송 + RLS 검증</text>
+
+      <!-- Step 2: Foreground Realtime Path -->
+      <line x1="348" y1="146" x2="578" y2="146" stroke="#6c93ff" stroke-width="1.8" marker-end="url(#mSeq)"/>
+      <text x="463" y="138" text-anchor="middle" font-size="9.8" fill="#dbe7ff">2a. DB 이벤트 발행</text>
+
+      <line x1="584" y1="146" x2="1046" y2="146" stroke="#6c93ff" stroke-width="1.8" marker-end="url(#mSeq)"/>
+      <text x="815" y="138" text-anchor="middle" font-size="9.8" font-weight="600" fill="#ffffff">2b. Foreground Realtime 즉시 수신 (PASS)</text>
+
+      <!-- Step 3: Background / Offline Push Path -->
+      <line x1="348" y1="186" x2="814" y2="186" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#mSeq)"/>
+      <text x="581" y="178" text-anchor="middle" font-size="9.8" fill="#cbd5e1">3a. Push 대기열 적재 → Send Worker (1분 주기)</text>
+
+      <line x1="820" y1="186" x2="1046" y2="186" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#mSeq)"/>
+      <text x="933" y="178" text-anchor="middle" font-size="9.8" fill="#dbe7ff">3b. Expo Push</text>
+
+      <!-- Step 4: Receipt Polling & Caveat -->
+      <line x1="1052" y1="224" x2="826" y2="224" stroke="#64748b" stroke-width="1.4" stroke-dasharray="3 3" marker-end="url(#mSeq)"/>
+      <text x="939" y="216" text-anchor="middle" font-size="9.2" fill="#94a3b8">4. Receipt Worker (5m) · 초기 Backlog 3/3 처리</text>
+
+      <text x="24" y="266" font-size="9.5" fill="#94a3b8">검증 한계 구분: Expo Receipt 수신은 전달 확인 단계이며, 사용자 단말 화면의 실제 알림 표시 완료와는 구분하여 해석</text>
+    </g>
+  </svg>
+  </div>
+
+  <div class="g-3 flex-1">
+    <div class="card-navy" style="border-top:3px solid #4c76f6;">
+      <div class="kicker">01 · 실제 기기 &amp; MLS 검증</div>
+      <ul class="clean">
+        <li>실제 삼성 기기 ↔ 에뮬레이터 간 MLS 초기 연결 및 양방향 송수신 확인 (이전 소스 기준)</li>
+        <li>Android 실기기 Push Notification E2E 및 삼성 키보드 채팅 UI 검증</li>
+      </ul>
+    </div>
+
+    <div class="card-dark" style="border-top:3px solid #8fb0ff;">
+      <div class="kicker">02 · 자동화 테스트 &amp; 화면 검증</div>
+      <ul class="clean">
+        <li>개발 브랜치 오프라인 CI 151/151 PASS (현재 main 전체 최신 결과와 구분)</li>
+        <li>Playwright Mock: 두 계정 OTP·초대·승인·세션 유지 (390×844 · 320×568 · 1280×800)</li>
+      </ul>
+    </div>
+
+    <div class="card-dark" style="border-top:3px solid #64748b;">
+      <div class="kicker">03 · 검증 한계 및 미완료 영역</div>
+      <ul class="clean">
+        <li>PGlite 격리 테스트는 원격 DB 동시성 부하 검증과 구분</li>
+        <li>전체 RPC 보안 감사, 장기 안정성, 장애 복구 체계 및 상용 출시는 미완료</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer">
+    <span>윤수연 · Sue-Yeon Yun — Engineering &amp; Technology Portfolio</span>
+    <span class="mono">13 / 16</span>
+  </div>
+</section>
+
+<!-- =========================================================================
+     PAGE 14 — CROSS-PROJECT TECHNICAL SYNTHESIS (IVORY COMPARATIVE MATRIX)
+     ========================================================================= -->
+<section class="slide s-ivory">
+  <div class="topbar">
+    <span><span class="topbar-rule"></span>14 · CROSS-PROJECT ARCHITECTURE COMPARISON</span>
+    <span>TECHNICAL SYNTHESIS</span>
+  </div>
+  <h2 class="slide-title">4개 독립 프로젝트의 기술적 과제, 아키텍처 및 검증 전략 비교</h2>
+  <p class="slide-sub" style="margin-bottom:16px;">
+    단일 패턴을 반복 복제하지 않고, 각 산업·제품의 본질적 제약(회계 정합성·프라이버시/원가·결정론적 재현·1:1 모바일 보안)에 맞춰 서로 다른 아키텍처를 선택했습니다.
+  </p>
+
+  <div class="flex-1">
+    <table class="matrix">
+      <thead>
+        <tr>
+          <th style="width:14%;">DIMENSION</th>
+          <th style="width:21.5%;">ASSET ONE (ERP)</th>
+          <th style="width:21.5%;">DARUDESK (DOCUMENTS)</th>
+          <th style="width:21.5%;">PITCH11 (SIMULATION)</th>
+          <th style="width:21.5%;">TWINE (MOBILE)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="dim">핵심 기술 과제</td>
+          <td>복잡한 부동산 물리·법적·임대 데이터와 청구·입금 업무 규칙의 정합성</td>
+          <td>서버 업로드 없이 브라우저 내부에서 문서·이미지 변환 및 OCR 수행</td>
+          <td>시간·좌표·전술·규칙이 연동되는 결정론적 경기 및 시즌 시뮬레이션</td>
+          <td>두 사용자의 1:1 승인 격리, 실시간 메시지 전달 및 모바일 보안 통신</td>
+        </tr>
+        <tr>
+          <td class="dim">아키텍처 패러다임</td>
+          <td>Modular Monolith · Web + BFF + FastAPI + Supabase Postgres</td>
+          <td>Zero-Upload Static Client App · Cloudflare Pages + Browser APIs</td>
+          <td>Zero-Dep JS Core Engine + Cloudflare Workers + D1 Edge State</td>
+          <td>React Native (Expo 57) Mobile Client + Supabase + Async Push Workers</td>
+        </tr>
+        <tr>
+          <td class="dim">데이터 · 상태 전략</td>
+          <td>보증금/매출 분리, OCR/계산 분리, 출처·기준일·이력 추적</td>
+          <td>로컬 메모리/Blob 처리, 텍스트 페이지 자동 제외, 보수적 상한</td>
+          <td>시드 난수 기반 상태 전이, Alpha(D1) vs 연습(localStorage) 분리</td>
+          <td>1:1 커플 공간·멤버십, Native SecureStore 세션 복구</td>
+        </tr>
+        <tr>
+          <td class="dim">보안 · 프라이버시</td>
+          <td>Supabase Auth + FastAPI JWT/JWKS + PostgreSQL RLS</td>
+          <td>로컬 처리로 전송 노출 축소 + 암호화/서명 PDF 보수적 거부</td>
+          <td>Cloudflare Access JWT + 사용자별 게임 데이터 격리</td>
+          <td>OTP Auth + PostgreSQL RLS (0-row gate) + MLS 보안 경계</td>
+        </tr>
+        <tr>
+          <td class="dim">검증 근거</td>
+          <td>원격 Supabase 합성 데이터 QA 38/38 PASS</td>
+          <td>단위 30/30·49/49, 3대 브라우저, Poppler, 2개 호스트 252/252·15/15</td>
+          <td>Node 내장 테스트, 8팀 56경기 BOT 리그, 20구단 UI 확인</td>
+          <td>삼성 실기기 MLS·Push E2E, Playwright Mock, 브랜치 CI 151/151</td>
+        </tr>
+        <tr>
+          <td class="dim">현재 성숙도</td>
+          <td><strong>Web MVP</strong> (합성 데이터 · 상용 전)</td>
+          <td><strong>QA Deployed</strong> (darudesk.flairseed.com · noindex)</td>
+          <td><strong>Protected Alpha</strong> + 연습 빌드 (상용 전)</td>
+          <td><strong>Dev / Device Verified</strong> (전체 감사·출시 전)</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="footer">
+    <span>윤수연 · Sue-Yeon Yun — Engineering &amp; Technology Portfolio</span>
+    <span class="mono">14 / 16</span>
+  </div>
+</section>
+
+<!-- =========================================================================
+     PAGE 15 — 12 SHARED ENGINEERING COMPETENCIES EVIDENCE MATRIX (CHARCOAL)
+     ========================================================================= -->
+<section class="slide s-dark">
+  <div class="topbar">
+    <span><span class="topbar-rule"></span>15 · CROSS-PROJECT ENGINEERING COMPETENCY MATRIX</span>
+    <span>12 CAPABILITIES × 4 SYSTEMS</span>
+  </div>
+  <h2 class="slide-title">12대 공통 엔지니어링 역량과 프로젝트별 구현 근거</h2>
+  <p class="slide-sub" style="margin-bottom:12px;">
+    근거 없는 숙련도 막대나 기술 로고 나열을 배제하고, 12개 엔지니어링 역량이 4개 프로젝트의 실제 설계·구현·검증 어디에 어떻게 적용되었는지 직접 매핑했습니다.
+  </p>
+
+  <div class="svg-wrap flex-1">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 492" width="1160" height="492" font-family="'Noto Sans CJK KR', system-ui, -apple-system, sans-serif">
+    <rect x="0" y="0" width="1160" height="492" rx="5" fill="#111827" stroke="#2c3e5e" stroke-width="1.2"/>
+    <rect x="0" y="0" width="1160" height="58" rx="4" fill="#0f213d"/>
+    <text x="28" y="34" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" font-weight="700" fill="#8fb0ff">12 ENGINEERING COMPETENCIES</text>
+    <text x="365" y="34" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700" fill="#ffffff">ASSET ONE</text>
+    <text x="485" y="34" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700" fill="#ffffff">DARUDESK</text>
+    <text x="605" y="34" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700" fill="#ffffff">PITCH11</text>
+    <text x="725" y="34" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700" fill="#ffffff">TWINE</text>
+    <text x="795" y="34" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700" fill="#8fb0ff">VERIFIED IMPLEMENTATION EVIDENCE</text>
+
+    
+        <rect x="16" y="68" width="1128" height="32" fill="#1b2333"/>
+        <text x="28" y="88" font-size="10.8" font-weight="600" fill="#f1f5f9">제품 전략 (Product Strategy)</text>
+        <circle cx="365" cy="84" r="6.5" fill="#4c76f6"/><circle cx="365" cy="84" r="2.5" fill="#ffffff"/>
+        <circle cx="485" cy="84" r="6.5" fill="#4c76f6"/><circle cx="485" cy="84" r="2.5" fill="#ffffff"/>
+        <circle cx="605" cy="84" r="6.5" fill="#4c76f6"/><circle cx="605" cy="84" r="2.5" fill="#ffffff"/>
+        <circle cx="725" cy="84" r="6.5" fill="#4c76f6"/><circle cx="725" cy="84" r="2.5" fill="#ffffff"/>
+        <text x="795" y="88" font-size="10" fill="#cbd5e1">산업 문제 정의 → 제품 구조화</text>
+      
+        <rect x="16" y="101" width="1128" height="32" fill="#161d2b"/>
+        <text x="28" y="121" font-size="10.8" font-weight="600" fill="#f1f5f9">요구사항 정의 (Requirements)</text>
+        <circle cx="365" cy="117" r="6.5" fill="#4c76f6"/><circle cx="365" cy="117" r="2.5" fill="#ffffff"/>
+        <circle cx="485" cy="117" r="6.5" fill="#4c76f6"/><circle cx="485" cy="117" r="2.5" fill="#ffffff"/>
+        <circle cx="605" cy="117" r="6.5" fill="#4c76f6"/><circle cx="605" cy="117" r="2.5" fill="#ffffff"/>
+        <circle cx="725" cy="117" r="6.5" fill="#4c76f6"/><circle cx="725" cy="117" r="2.5" fill="#ffffff"/>
+        <text x="795" y="121" font-size="10" fill="#cbd5e1">업무 규칙·제한 정책·경계 명문화</text>
+      
+        <rect x="16" y="134" width="1128" height="32" fill="#1b2333"/>
+        <text x="28" y="154" font-size="10.8" font-weight="600" fill="#f1f5f9">시스템 아키텍처 (Architecture)</text>
+        <circle cx="365" cy="150" r="6.5" fill="#4c76f6"/><circle cx="365" cy="150" r="2.5" fill="#ffffff"/>
+        <circle cx="485" cy="150" r="6.5" fill="#4c76f6"/><circle cx="485" cy="150" r="2.5" fill="#ffffff"/>
+        <circle cx="605" cy="150" r="6.5" fill="#4c76f6"/><circle cx="605" cy="150" r="2.5" fill="#ffffff"/>
+        <circle cx="725" cy="150" r="6.5" fill="#4c76f6"/><circle cx="725" cy="150" r="2.5" fill="#ffffff"/>
+        <text x="795" y="154" font-size="10" fill="#cbd5e1">Modular Monolith · Client · Workers · Mobile</text>
+      
+        <rect x="16" y="167" width="1128" height="32" fill="#161d2b"/>
+        <text x="28" y="187" font-size="10.8" font-weight="600" fill="#f1f5f9">데이터 모델링 (Data Modeling)</text>
+        <circle cx="365" cy="183" r="6.5" fill="#4c76f6"/><circle cx="365" cy="183" r="2.5" fill="#ffffff"/>
+        <circle cx="485" cy="183" r="6.5" fill="none" stroke="#8fb0ff" stroke-width="1.8"/><path d="M485 176.5 A6.5 6.5 0 0 1 485 189.5 Z" fill="#8fb0ff"/>
+        <circle cx="605" cy="183" r="6.5" fill="#4c76f6"/><circle cx="605" cy="183" r="2.5" fill="#ffffff"/>
+        <circle cx="725" cy="183" r="6.5" fill="#4c76f6"/><circle cx="725" cy="183" r="2.5" fill="#ffffff"/>
+        <text x="795" y="187" font-size="10" fill="#cbd5e1">비1:1 부동산 모델 · 시즌 상태 · 1:1 멤버십</text>
+      
+        <rect x="16" y="200" width="1128" height="32" fill="#1b2333"/>
+        <text x="28" y="220" font-size="10.8" font-weight="600" fill="#f1f5f9">비즈니스 로직 (Business Logic)</text>
+        <circle cx="365" cy="216" r="6.5" fill="#4c76f6"/><circle cx="365" cy="216" r="2.5" fill="#ffffff"/>
+        <circle cx="485" cy="216" r="6.5" fill="#4c76f6"/><circle cx="485" cy="216" r="2.5" fill="#ffffff"/>
+        <circle cx="605" cy="216" r="6.5" fill="#4c76f6"/><circle cx="605" cy="216" r="2.5" fill="#ffffff"/>
+        <circle cx="725" cy="216" r="6.5" fill="none" stroke="#8fb0ff" stroke-width="1.8"/><path d="M725 209.5 A6.5 6.5 0 0 1 725 222.5 Z" fill="#8fb0ff"/>
+        <text x="795" y="220" font-size="10" fill="#cbd5e1">청구/대사 엔진 · OCR 정책 · 경기 시뮬레이션</text>
+      
+        <rect x="16" y="233" width="1128" height="32" fill="#161d2b"/>
+        <text x="28" y="253" font-size="10.8" font-weight="600" fill="#f1f5f9">프론트·백엔드 구현 (Full-Stack)</text>
+        <circle cx="365" cy="249" r="6.5" fill="#4c76f6"/><circle cx="365" cy="249" r="2.5" fill="#ffffff"/>
+        <circle cx="485" cy="249" r="6.5" fill="#4c76f6"/><circle cx="485" cy="249" r="2.5" fill="#ffffff"/>
+        <circle cx="605" cy="249" r="6.5" fill="#4c76f6"/><circle cx="605" cy="249" r="2.5" fill="#ffffff"/>
+        <circle cx="725" cy="249" r="6.5" fill="#4c76f6"/><circle cx="725" cy="249" r="2.5" fill="#ffffff"/>
+        <text x="795" y="253" font-size="10" fill="#cbd5e1">Next.js/FastAPI · TS · JS/Workers · RN/Expo</text>
+      
+        <rect x="16" y="266" width="1128" height="32" fill="#1b2333"/>
+        <text x="28" y="286" font-size="10.8" font-weight="600" fill="#f1f5f9">API 통합 (API Integration)</text>
+        <circle cx="365" cy="282" r="6.5" fill="#4c76f6"/><circle cx="365" cy="282" r="2.5" fill="#ffffff"/>
+        <circle cx="485" cy="282" r="6.5" fill="none" stroke="#8fb0ff" stroke-width="1.8"/><path d="M485 275.5 A6.5 6.5 0 0 1 485 288.5 Z" fill="#8fb0ff"/>
+        <circle cx="605" cy="282" r="6.5" fill="#4c76f6"/><circle cx="605" cy="282" r="2.5" fill="#ffffff"/>
+        <circle cx="725" cy="282" r="6.5" fill="#4c76f6"/><circle cx="725" cy="282" r="2.5" fill="#ffffff"/>
+        <text x="795" y="286" font-size="10" fill="#cbd5e1">BFF ↔ FastAPI · Supabase · Expo Push</text>
+      
+        <rect x="16" y="299" width="1128" height="32" fill="#161d2b"/>
+        <text x="28" y="319" font-size="10.8" font-weight="600" fill="#f1f5f9">인증·인가 (AuthN &amp; AuthZ)</text>
+        <circle cx="365" cy="315" r="6.5" fill="#4c76f6"/><circle cx="365" cy="315" r="2.5" fill="#ffffff"/>
+        <circle cx="485" cy="315" r="5.5" fill="none" stroke="#475569" stroke-width="1.4"/>
+        <circle cx="605" cy="315" r="6.5" fill="#4c76f6"/><circle cx="605" cy="315" r="2.5" fill="#ffffff"/>
+        <circle cx="725" cy="315" r="6.5" fill="#4c76f6"/><circle cx="725" cy="315" r="2.5" fill="#ffffff"/>
+        <text x="795" y="319" font-size="10" fill="#cbd5e1">JWT/JWKS · Cloudflare Access · OTP + RLS</text>
+      
+        <rect x="16" y="332" width="1128" height="32" fill="#1b2333"/>
+        <text x="28" y="352" font-size="10.8" font-weight="600" fill="#f1f5f9">테스트·QA (Testing &amp; QA)</text>
+        <circle cx="365" cy="348" r="6.5" fill="#4c76f6"/><circle cx="365" cy="348" r="2.5" fill="#ffffff"/>
+        <circle cx="485" cy="348" r="6.5" fill="#4c76f6"/><circle cx="485" cy="348" r="2.5" fill="#ffffff"/>
+        <circle cx="605" cy="348" r="6.5" fill="#4c76f6"/><circle cx="605" cy="348" r="2.5" fill="#ffffff"/>
+        <circle cx="725" cy="348" r="6.5" fill="#4c76f6"/><circle cx="725" cy="348" r="2.5" fill="#ffffff"/>
+        <text x="795" y="352" font-size="10" fill="#cbd5e1">38/38 · 30/30&amp;49/49 · 56경기 · 151/151(브랜치)</text>
+      
+        <rect x="16" y="365" width="1128" height="32" fill="#161d2b"/>
+        <text x="28" y="385" font-size="10.8" font-weight="600" fill="#f1f5f9">CI/CD 자동화 (CI/CD)</text>
+        <circle cx="365" cy="381" r="6.5" fill="none" stroke="#8fb0ff" stroke-width="1.8"/><path d="M365 374.5 A6.5 6.5 0 0 1 365 387.5 Z" fill="#8fb0ff"/>
+        <circle cx="485" cy="381" r="6.5" fill="#4c76f6"/><circle cx="485" cy="381" r="2.5" fill="#ffffff"/>
+        <circle cx="605" cy="381" r="6.5" fill="none" stroke="#8fb0ff" stroke-width="1.8"/><path d="M605 374.5 A6.5 6.5 0 0 1 605 387.5 Z" fill="#8fb0ff"/>
+        <circle cx="725" cy="381" r="6.5" fill="#4c76f6"/><circle cx="725" cy="381" r="2.5" fill="#ffffff"/>
+        <text x="795" y="385" font-size="10" fill="#cbd5e1">GitHub Actions 교차 브라우저·오프라인 CI</text>
+      
+        <rect x="16" y="398" width="1128" height="32" fill="#1b2333"/>
+        <text x="28" y="418" font-size="10.8" font-weight="600" fill="#f1f5f9">클라우드 배포 (Cloud Deployment)</text>
+        <circle cx="365" cy="414" r="6.5" fill="none" stroke="#8fb0ff" stroke-width="1.8"/><path d="M365 407.5 A6.5 6.5 0 0 1 365 420.5 Z" fill="#8fb0ff"/>
+        <circle cx="485" cy="414" r="6.5" fill="#4c76f6"/><circle cx="485" cy="414" r="2.5" fill="#ffffff"/>
+        <circle cx="605" cy="414" r="6.5" fill="#4c76f6"/><circle cx="605" cy="414" r="2.5" fill="#ffffff"/>
+        <circle cx="725" cy="414" r="6.5" fill="none" stroke="#8fb0ff" stroke-width="1.8"/><path d="M725 407.5 A6.5 6.5 0 0 1 725 420.5 Z" fill="#8fb0ff"/>
+        <text x="795" y="418" font-size="10" fill="#cbd5e1">Cloudflare Pages QA · Protected Alpha Worker</text>
+      
+        <rect x="16" y="431" width="1128" height="32" fill="#161d2b"/>
+        <text x="28" y="451" font-size="10.8" font-weight="600" fill="#f1f5f9">보안·운영 거버넌스 (Governance)</text>
+        <circle cx="365" cy="447" r="6.5" fill="#4c76f6"/><circle cx="365" cy="447" r="2.5" fill="#ffffff"/>
+        <circle cx="485" cy="447" r="6.5" fill="#4c76f6"/><circle cx="485" cy="447" r="2.5" fill="#ffffff"/>
+        <circle cx="605" cy="447" r="6.5" fill="#4c76f6"/><circle cx="605" cy="447" r="2.5" fill="#ffffff"/>
+        <circle cx="725" cy="447" r="6.5" fill="#4c76f6"/><circle cx="725" cy="447" r="2.5" fill="#ffffff"/>
+        <text x="795" y="451" font-size="10" fill="#cbd5e1">RLS 격리 · Zero-Upload · MLS 경계 · 범위 구분</text>
+      
+
+    <!-- Legend Footer -->
+    <g transform="translate(28, 474)">
+      <circle cx="6" cy="-4" r="5" fill="#4c76f6"/><circle cx="6" cy="-4" r="2" fill="#ffffff"/>
+      <text x="18" y="0" font-size="9.5" fill="#cbd5e1">핵심 설계·구현 근거 확인</text>
+      <circle cx="196" cy="-4" r="5" fill="none" stroke="#8fb0ff" stroke-width="1.5"/>
+      <text x="208" y="0" font-size="9.5" fill="#cbd5e1">부분 적용 / QA·Alpha 범위</text>
+      <circle cx="386" cy="-4" r="4.5" fill="none" stroke="#475569" stroke-width="1.3"/>
+      <text x="398" y="0" font-size="9.5" fill="#94a3b8">의도적 미적용 (예: DaruDesk 무가입 설계)</text>
+    </g>
+  </svg>
+  </div>
+  <div class="footer">
+    <span>윤수연 · Sue-Yeon Yun — Engineering &amp; Technology Portfolio</span>
+    <span class="mono">15 / 16</span>
+  </div>
+</section>
+
+<!-- =========================================================================
+     PAGE 16 — CLOSING: FROM BUSINESS STRATEGY TO TECHNICAL IMPLEMENTATION (NAVY)
+     ========================================================================= -->
+<section class="slide s-navy" style="justify-content:space-between;">
+  <div class="cover-geo-1" style="opacity:0.35;"></div>
+
+  <div class="topbar" style="z-index:2;">
+    <span><span class="topbar-rule"></span>16 · CLOSING &amp; DEMONSTRATION ACCESS</span>
+    <span>FROM STRATEGY TO IMPLEMENTATION</span>
+  </div>
+
+  <div style="z-index:2;max-width:960px;">
+    <div class="mono" style="font-size:11.5px;font-weight:700;letter-spacing:0.14em;color:#8fb0ff;margin-bottom:14px;">
+      EXECUTIVE STRATEGY MEETS HANDS-ON SYSTEMS DELIVERY
+    </div>
+    <h2 style="font-size:38px;font-weight:800;line-height:1.22;letter-spacing:-0.025em;color:#ffffff;margin-bottom:18px;">
+      사업의 언어로 문제를 정의하고,<br>엔지니어링의 언어로 <span class="cobalt">끝까지 검증</span>합니다.
+    </h2>
+    <p style="font-size:14.5px;line-height:1.68;color:#cbd5e1;max-width:820px;margin-bottom:24px;">
+      경영·전략기획·사업개발·부동산 개발의 도메인 이해를 바탕으로 제품 요구사항, 데이터 모델, 보안 경계, 자동화 검증까지 직접 설계하고 통제할 수 있습니다. 각 시스템은 요청 시 실시간 데모와 기술 아키텍처 심층 리뷰를 제공합니다.
+    </p>
+
+    <div class="g-3" style="max-width:960px;">
+      <div class="card-dark">
+        <div class="kicker">LIVE QA ACCESS</div>
+        <div style="font-size:13px;font-weight:700;color:#ffffff;margin-bottom:4px;">DaruDesk</div>
+        <div class="mono" style="font-size:10.5px;color:#8fb0ff;">https://darudesk.flairseed.com/</div>
+      </div>
+      <div class="card-dark">
+        <div class="kicker">PRIVATE DEMONSTRATION</div>
+        <div style="font-size:13px;font-weight:700;color:#ffffff;margin-bottom:4px;">Asset One · PITCH11 · Twine</div>
+        <div style="font-size:11px;color:#cbd5e1;">인증·접근 제한 환경 — 미팅 시 직접 시연</div>
+      </div>
+      <div class="card-dark">
+        <div class="kicker">ROLE BOUNDARY</div>
+        <div style="font-size:13px;font-weight:700;color:#ffffff;margin-bottom:4px;">경력 및 독립 개발 구분</div>
+        <div style="font-size:11px;color:#cbd5e1;">기업 재직 경영·전략 성과와 독립 개발 산출물 분리</div>
+      </div>
+    </div>
+  </div>
+
+  <div style="z-index:2;display:flex;justify-content:space-between;align-items:flex-end;border-top:1px solid #2a4375;padding-top:18px;">
+    <div>
+      <div style="font-size:18px;font-weight:800;color:#ffffff;">윤수연 <span style="font-weight:500;color:#9bb8ff;margin-left:6px;">Sue-Yeon Yun</span></div>
+      <div class="mono" style="font-size:11px;color:#8fb0ff;margin-top:4px;">https://www.linkedin.com/in/streamist/  ·  https://streamist7.github.io/portfolio/</div>
+    </div>
+    <div class="mono" style="font-size:10px;color:#8a99b2;">16 / 16 · ENGINEERING &amp; TECHNOLOGY PORTFOLIO</div>
+  </div>
+</section>
+
+</body>
+</html>
