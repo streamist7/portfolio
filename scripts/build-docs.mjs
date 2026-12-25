@@ -172,18 +172,13 @@ function buildResumeHtml(lang, edition, sub) {
     </section>
 
     <section class="avoid-break">
-      <h2>${isKo ? '학력 · 자격 · 대외활동' : 'Education, Certifications & Activities'}</h2>
+      <h2>${isKo ? '학력 · 자격' : 'Education & Certifications'}</h2>
       ${eduHtml}
       <p style="font-size:8.5pt;margin-top:5px;"><strong>${isKo ? '자격 및 인증:' : 'Certifications:'}</strong> ${esc(pick(data.researchFoundation.certifications, lang).join(' · '))}</p>
-      <p style="font-size:8.5pt;"><strong>${isKo ? '대외활동:' : 'Professional Activities:'}</strong> ${data.researchFoundation.activities
-        .map((a) => `${esc(pick(a.title, lang))} (${esc(pick(a.role, lang))})`)
-        .join(' · ')}</p>
+      
     </section>
 
-    <footer class="footer-note">
-      <span>${esc(pick(data.meta.name, lang))} — Resume</span>
-      <span>${esc(data.meta.siteUrl)}</span>
-    </footer>
+    
   </body></html>`;
 }
 
@@ -225,8 +220,8 @@ function buildCvHtml(lang, edition, sub) {
       (c) => `
       <div class="cv-case avoid-break">
         <div class="cv-case-head"><span class="mono blue">${c.code} / ${c.category}</span> — <strong>${esc(pick(c.title, lang))}</strong></div>
-        <p><strong>${isKo ? '배경 및 과제:' : 'Context & Problem:'}</strong> ${esc(pick(c.sections.context, lang))} ${esc(pick(c.sections.problem, lang))}</p>
-        <p><strong>${isKo ? '전략적 판단 및 실행:' : 'Judgment & Execution:'}</strong> ${esc(pick(c.sections.judgment, lang))} ${esc(pick(c.sections.execution, lang))}</p>
+        <p><strong>${isKo ? '배경 및 과제:' : 'Context & Problem:'}</strong> ${esc(pick(c.sections.problem, lang))}</p>
+        <p><strong>${isKo ? '전략적 판단 및 실행:' : 'Judgment & Execution:'}</strong> ${esc(pick(c.sections.execution, lang))}</p>
         <p><strong>${isKo ? '성과:' : 'Outcome:'}</strong> ${esc(pick(c.sections.outcome, lang))} </p>
       </div>`
     )
@@ -291,7 +286,7 @@ function buildCvHtml(lang, edition, sub) {
       <h2>01. ${isKo ? '경영 프로필 및 포지셔닝' : 'Executive Profile & Positioning'}</h2>
       <p><strong>${esc(pick(data.about.statement, lang))}</strong> ${esc(pick(data.about.detail, lang))}</p>
       <p>${esc(pick(data.about.extended, lang))}</p>
-      <div class="chips">${pick(data.meta.targetRoles, lang).map((r) => `<span class="chip">${esc(r)}</span>`).join('')}</div>
+      
       <p style="font-size:8.8pt;color:#1d43a8;font-weight:600;">${isKo ? '커리어 확장 경로: ' : 'Career Trajectory: '}${esc(pick(data.meta.trajectory, lang).join(' → '))}</p>
     </section>
 
