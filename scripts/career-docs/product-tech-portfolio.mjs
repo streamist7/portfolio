@@ -250,7 +250,7 @@ export function buildProductTechPortfolioHtml(data, lang, edition, sub) {
   <p class="slide-sub" style="margin-bottom:10pt;">${cv('case-sto', 'judgment')}</p>
 
   <div class="svg-wrap" style="margin-bottom:11pt;">
-    ${svgStoFlow(lang, true)}
+    <div style="font-size:10pt;font-weight:700;line-height:1.15;margin-bottom:3pt;">Real Estate STO · ${t(lang, '개념도', 'Diagram')}</div>${svgStoFlow(lang, true)}
   </div>
 
   <div class="g-3 flex-1">
@@ -274,7 +274,7 @@ export function buildProductTechPortfolioHtml(data, lang, edition, sub) {
 <!-- PAGE 04 — CORPORATE: ELECTRONIC PROMISSORY NOTE STO & KAPSULE (IVORY) -->
 <section class="slide s-ivory">
   <div class="topbar">
-    <span style="font-size:14pt;font-weight:800;letter-spacing:0;"><span class="topbar-rule" style="background:currentColor;"></span>C02 · Electronic Note STO / C03 · KAPSULE</span>
+    <span style="font-size:14pt;font-weight:800;letter-spacing:0;"><span class="topbar-rule" style="background:currentColor;"></span>C02 · Electronic Promissory Note STO / C03 · KAPSULE</span>
     <span>BU TECHNOLOGY · MP CORP</span>
   </div>
   <h2 class="slide-title">${t(lang, '전자어음 STO 사업모델 기획 및 KAPSULE 피벗·MVP 추진', 'Electronic Promissory Note STO &amp; KAPSULE Pivot-to-MVP')}</h2>
@@ -296,7 +296,7 @@ export function buildProductTechPortfolioHtml(data, lang, edition, sub) {
       </div>
     </div>
 
-    <div class="svg-wrap">${svgKapsulePivot(lang, false)}</div>
+    <div class="svg-wrap"><div style="font-size:10pt;font-weight:700;line-height:1.15;margin-bottom:3pt;">KAPSULE · ${t(lang, '개념도', 'Diagram')}</div>${svgKapsulePivot(lang, false)}</div>
   </div>
   ${footer(4)}
 </section>
@@ -333,7 +333,7 @@ export function buildProductTechPortfolioHtml(data, lang, edition, sub) {
     </div>
 
     <div class="svg-wrap svg-box-dark">
-      ${svgAssetOneAxonometric(lang)}
+      <div style="font-size:10pt;font-weight:700;line-height:1.15;margin-bottom:3pt;">Asset One · ${t(lang, '개념도', 'Diagram')}</div>${svgAssetOneAxonometric(lang)}
     </div>
   </div>
   ${footer(5)}
@@ -348,7 +348,7 @@ export function buildProductTechPortfolioHtml(data, lang, edition, sub) {
   <h2 class="slide-title">${t(lang, 'Asset One — 자산·공간·계약·청구·입금을 일관되게 연결하는 개념 데이터 모델', 'Asset One — Conceptual Data Model: Space, Leases, Billing &amp; Cash')}</h2>
 
   <div class="svg-wrap" style="margin:6pt 0 12pt;">
-    ${svgAssetOneDataModel(lang)}
+    <div style="font-size:10pt;font-weight:700;line-height:1.15;margin-bottom:3pt;">Asset One · ${t(lang, '개념도', 'Diagram')}</div>${svgAssetOneDataModel(lang)}
   </div>
 
   <div class="g-3">
@@ -378,7 +378,7 @@ export function buildProductTechPortfolioHtml(data, lang, edition, sub) {
   <p class="slide-sub">${t(lang, 'Next.js BFF → FastAPI JWT/JWKS → PostgreSQL RLS 계층으로 접근을 통제하고, 담당자 검토를 거쳐 계약을 원격 원장에 반영합니다.', 'Enforces access control across BFF, FastAPI JWT/JWKS, and Postgres RLS while gating contract writes behind human OCR review.')}</p>
 
   <div class="g-asym-r flex-1">
-    <div class="svg-wrap">${svgAssetOneSecurityAndOcr(lang)}</div>
+    <div class="svg-wrap"><div style="font-size:10pt;font-weight:700;line-height:1.15;margin-bottom:3pt;">Asset One · ${t(lang, '개념도', 'Diagram')}</div>${svgAssetOneSecurityAndOcr(lang)}</div>
     <div style="display:flex;flex-direction:column;gap:12pt;">
       <div class="card-navy accent-top">
         <div class="kicker">VERIFIED REMOTE SUPABASE QA</div>
@@ -453,7 +453,7 @@ export function buildProductTechPortfolioHtml(data, lang, edition, sub) {
   <p class="slide-sub">${t(lang, 'PDF.js와 Tesseract 한/영 OCR을 결합해 원본 시각 품질을 그대로 보존한 검색 가능 PDF를 생성하고, 예측 가능한 상한으로 브라우저 안정성을 확보했습니다.', 'Combines PDF.js and Tesseract KR/EN OCR to output searchable PDFs without altering visual fidelity while keeping browser memory predictable.')}</p>
 
   <div class="g-asym-r flex-1">
-    <div class="svg-wrap svg-box-dark">${svgDaruDeskPdfLayers(lang)}</div>
+    <div class="svg-wrap svg-box-dark"><div style="font-size:10pt;font-weight:700;line-height:1.15;margin-bottom:3pt;">DaruDesk · ${t(lang, '개념도', 'Diagram')}</div>${svgDaruDeskPdfLayers(lang)}</div>
     <div style="display:flex;flex-direction:column;gap:12pt;">
       <div class="card-navy accent-left">
         <div class="kicker">${t(lang, '핵심 설계 정책', 'CORE PROCESSING POLICIES')}</div>
@@ -500,7 +500,7 @@ export function buildProductTechPortfolioHtml(data, lang, edition, sub) {
     </div>
   </div>
 
-  <div class="svg-wrap flex-1">${svgDaruDeskValidationMatrix(lang)}</div>
+  <div class="svg-wrap flex-1"><div style="font-size:10pt;font-weight:700;line-height:1.15;margin-bottom:3pt;">DaruDesk · ${t(lang, '개념도', 'Diagram')}</div>${svgDaruDeskValidationMatrix(lang)}</div>
   ${footer(10)}
 </section>
 
@@ -513,7 +513,7 @@ export function buildProductTechPortfolioHtml(data, lang, edition, sub) {
   <h2 class="slide-title">${t(lang, 'PITCH11 — 전술 선택과 경기장 공간 점유가 결과를 만드는 축구 시뮬레이션', 'PITCH11 — Tactical Football Simulation Driven by Pitch Space')}</h2>
   <p class="slide-sub">${t(lang, '20개 구단 리그·공격/수비 포메이션·선발 11+교체 5명·팀 훈련을 2D 경기장 좌표계와 결정론적 시뮬레이션 엔진으로 연결해, 단순 확률이 아닌 전술적 판단 경험을 제공합니다.', 'Connects 20-club league management, attack/defense shapes, 11+5 squad prep, and training to a zero-dependency 2D spatial engine where tactical decisions drive match flow.')}</p>
 
-  <div class="svg-wrap flex-1">${svgPitch11Spatial(lang)}</div>
+  <div class="svg-wrap flex-1"><div style="font-size:10pt;font-weight:700;line-height:1.15;margin-bottom:3pt;">PITCH11 · ${t(lang, '개념도', 'Diagram')}</div>${svgPitch11Spatial(lang)}</div>
   ${footer(11)}
 </section>
 
@@ -527,7 +527,7 @@ export function buildProductTechPortfolioHtml(data, lang, edition, sub) {
   <p class="slide-sub">${t(lang, '경기 준비, 시드 난수, 행동 계획·좌표 계산, 슈팅·심판 판정, 리그 집계를 독립 모듈로 분리해 Node.js 내장 테스트와 시즌 리허설을 자동화했습니다.', 'Separates preparation, seeded RNG, planner/geometry, shot/referee rules, and standings updates for reproducible Node.js testing and season rehearsal.')}</p>
 
   <div class="g-asym-r flex-1">
-    <div class="svg-wrap">${svgPitch11StateMachine(lang)}</div>
+    <div class="svg-wrap"><div style="font-size:10pt;font-weight:700;line-height:1.15;margin-bottom:3pt;">PITCH11 · ${t(lang, '개념도', 'Diagram')}</div>${svgPitch11StateMachine(lang)}</div>
     <div style="display:flex;flex-direction:column;gap:12pt;">
       <div class="card-ivory accent-top">
         <div class="kicker">CORE SIMULATION MODULES (ZERO NPM DEPS)</div>
@@ -560,7 +560,7 @@ export function buildProductTechPortfolioHtml(data, lang, edition, sub) {
   <p class="slide-sub">${t(lang, 'Cloudflare Access JWT로 보호된 Alpha 환경과 독립 연습 빌드를 분리해 공식 리그 상태와 연습 데이터를 안전하게 격리했습니다.', 'Isolates the Cloudflare Access JWT + D1 Alpha worker from the localStorage practice build to keep official fixtures and practice runs separate.')}</p>
 
   <div class="g-asym-r flex-1">
-    <div class="svg-wrap">${svgPitch11Hierarchy(lang)}</div>
+    <div class="svg-wrap"><div style="font-size:10pt;font-weight:700;line-height:1.15;margin-bottom:3pt;">PITCH11 · ${t(lang, '개념도', 'Diagram')}</div>${svgPitch11Hierarchy(lang)}</div>
     <div style="display:flex;flex-direction:column;gap:12pt;">
       <div class="card-navy accent-left">
         <div class="kicker">01 · ${t(lang, '연습 리그 &amp; UI 검증', 'PRACTICE LEAGUE &amp; UI')}</div>
@@ -585,7 +585,7 @@ export function buildProductTechPortfolioHtml(data, lang, edition, sub) {
   <p class="slide-sub">${t(lang, '다중 그룹 메신저의 피로감을 없애고 두 사람의 상호 승인 없이는 공간·데이터에 접근할 수 없도록 설계한 React Native/Expo 전용 메신저입니다.', 'Replaces noisy multi-group chat with a dedicated space for two—enforcing mutual pairing approval, 0-row pre-approval RLS isolation, and seamless session recovery.')}</p>
 
   <div class="g-2 flex-1">
-    <div class="svg-wrap">${svgTwinePairingRls(lang)}</div>
+    <div class="svg-wrap"><div style="font-size:10pt;font-weight:700;line-height:1.15;margin-bottom:3pt;">Twine · ${t(lang, '개념도', 'Diagram')}</div>${svgTwinePairingRls(lang)}</div>
     <div style="display:flex;flex-direction:column;gap:12pt;">
       <div class="card-navy">
         <div class="kicker">MOBILE EXPERIENCE &amp; STACK</div>
@@ -619,7 +619,7 @@ export function buildProductTechPortfolioHtml(data, lang, edition, sub) {
   <h2 class="slide-title">${t(lang, 'Twine — 메시지 전달 시퀀스, MLS 보안 경계 및 실기기 검증', 'Twine — Message Transport Sequence, MLS Boundary &amp; Device QA')}</h2>
   <p class="slide-sub">${t(lang, 'Foreground Realtime, 비동기 Push Worker(1분/5분) 및 MLS 보안 경계를 결합해 실시간성과 모바일 전달 신뢰성을 확보했습니다.', 'Combines Foreground Realtime, async Push workers (1m/5m), and an MLS security boundary for responsive mobile messaging.')}</p>
 
-  <div class="svg-wrap" style="margin-bottom:12pt;">${svgTwineSequence(lang)}</div>
+  <div class="svg-wrap" style="margin-bottom:12pt;"><div style="font-size:10pt;font-weight:700;line-height:1.15;margin-bottom:3pt;">Twine · ${t(lang, '개념도', 'Diagram')}</div>${svgTwineSequence(lang)}</div>
 
   <div class="g-3 flex-1">
     <div class="card-navy accent-top compact-card">

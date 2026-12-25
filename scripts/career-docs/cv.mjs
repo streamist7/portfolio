@@ -384,7 +384,7 @@ export function buildCvHtml(data, lang, edition, sub) {
         (e) => `
       <div class="info-card" style="margin-bottom:5pt;">
         <div class="cv-role-head"><strong>${esc(pick(e.institution, lang))}</strong><span class="period">${esc(e.period)}</span></div>
-        <p style="font-weight:600;color:${COLORS.primaryNavy};margin-bottom:2pt;">${esc(pick(e.degree, lang).replace(/Ph\.D\.[^,;]*(?:ABD|no degree)[^,;]*/i, 'Ph.D. Candidate (ABD)'))}</p>
+        <p style="font-weight:600;color:${COLORS.primaryNavy};margin-bottom:2pt;">${esc(pick(e.degree, lang))}</p>
         <p>${esc(pick(e.details, lang))}</p>
       </div>`
       )

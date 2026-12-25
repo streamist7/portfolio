@@ -250,7 +250,7 @@ export function buildBusinessPortfolioHtml(data, assets, lang, edition, sub) {
   <div class="case-judgment">${cv('case-bibc', 'judgment')}</div>
 
   <div class="g-asym-r flex-1">
-    <div class="svg-wrap">${svgBibcStructure(lang)}</div>
+    <div class="svg-wrap"><div style="font-size:10pt;font-weight:700;line-height:1.15;margin-bottom:3pt;">BIBC · ${t(lang, '개념도', 'Diagram')}</div>${svgBibcStructure(lang)}</div>
     <div style="display:flex;flex-direction:column;gap:12pt;">
       <div class="rule-block">
         <div class="kicker">${t(lang, '사업성 판단 과제', 'COMMERCIAL VIABILITY CHALLENGE')}</div>
@@ -281,7 +281,7 @@ export function buildBusinessPortfolioHtml(data, assets, lang, edition, sub) {
   <div class="case-judgment">${cv('case-sto', 'judgment')}</div>
 
   <div class="svg-wrap" style="margin-bottom:12pt;">
-    ${svgStoFlow(lang, true)}
+    <div style="font-size:10pt;font-weight:700;line-height:1.15;margin-bottom:3pt;">Real Estate STO · ${t(lang, '개념도', 'Diagram')}</div>${svgStoFlow(lang, true)}
   </div>
 
   <div class="g-3 flex-1">
@@ -323,7 +323,7 @@ export function buildBusinessPortfolioHtml(data, assets, lang, edition, sub) {
       </div>
       <p class="meta-note">${t(lang, '※ 회사 참고: WSP는 ENR 2026 국제 설계·건축·교통 3개 부문 세계 1위(기업 위상과 개인 기여 구분).', 'Company Context: WSP ranks ENR 2026 No. 1 in International Design, Building &amp; Transportation (distinct from individual credit).')}</p>
     </div>
-    <div class="svg-wrap">${svgWspStrategy(lang)}</div>
+    <div class="svg-wrap"><div style="font-size:10pt;font-weight:700;line-height:1.15;margin-bottom:3pt;">WSP Korea · ${t(lang, '개념도', 'Diagram')}</div>${svgWspStrategy(lang)}</div>
   </div>
 
   <div class="outcome-strip">
@@ -343,7 +343,7 @@ export function buildBusinessPortfolioHtml(data, assets, lang, edition, sub) {
   <div class="case-judgment">${cv('case-paju', 'judgment')}</div>
 
   <div class="g-asym-r flex-1">
-    <div class="svg-wrap">${svgPajuSpcPfv(lang)}</div>
+    <div class="svg-wrap"><div style="font-size:10pt;font-weight:700;line-height:1.15;margin-bottom:3pt;">Paju Medical Cluster · ${t(lang, '개념도', 'Diagram')}</div>${svgPajuSpcPfv(lang)}</div>
     <div style="display:flex;flex-direction:column;gap:11pt;">
       <div class="card-dark">
         <div class="kicker">${t(lang, '사업구조 및 리스크 검토 (파주메디컬클러스터)', 'STRUCTURE &amp; RISK REVIEW (PAJU MEDICAL)')}</div>
@@ -374,7 +374,7 @@ export function buildBusinessPortfolioHtml(data, assets, lang, edition, sub) {
   <div class="case-judgment">${t(lang, '도구 도입보다 경영 의사결정 구조, 사업 우선순위 기준, 조직 정렬과 성과 책임 체계를 먼저 정립해 실행력을 높였습니다.', 'Built executive decision governance, portfolio prioritization, organizational alignment, and performance cadence ahead of tooling.')}</div>
 
   <div class="svg-wrap" style="margin-bottom:12pt;">
-    ${svgCooOperatingModel(lang)}
+    <div style="font-size:10pt;font-weight:700;line-height:1.15;margin-bottom:3pt;">MODPARTY / FANMATE · ${t(lang, '개념도', 'Diagram')}</div>${svgCooOperatingModel(lang)}
   </div>
 
   <div class="g-2 flex-1">
@@ -416,7 +416,7 @@ export function buildBusinessPortfolioHtml(data, assets, lang, edition, sub) {
       </div>
       <p class="meta-note">${t(lang, '※ 재직 중 진행 중인 내부 프로젝트로 비공개 화면·내부 지표는 제외.', 'Note: Active internal initiative; unreleased screens and proprietary metrics excluded.')}</p>
     </div>
-    <div class="svg-wrap">${svgKapsulePivot(lang, true)}</div>
+    <div class="svg-wrap"><div style="font-size:10pt;font-weight:700;line-height:1.15;margin-bottom:3pt;">KAPSULE · ${t(lang, '개념도', 'Diagram')}</div>${svgKapsulePivot(lang, true)}</div>
   </div>
   ${footer(9)}
 </section>
