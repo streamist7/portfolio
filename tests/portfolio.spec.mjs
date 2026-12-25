@@ -92,7 +92,8 @@ test('portfolio renders locally, persists language/theme, and validates all sect
 
   // Product & Technology evidence links
   const evidenceLinks = page.locator('#product-technology .evidence-link');
-  await expect(evidenceLinks).toHaveCount(4);
+  await expect(evidenceLinks).toHaveCount(1);
+  await expect(evidenceLinks.first()).toHaveAttribute('href', 'https://github.com/streamist7/portfolio');
 
   // Public career documents: verify all 8 PDF links resolve HTTP 200
   const docLinks = page.locator('#documents a.doc-btn');

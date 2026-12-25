@@ -1331,31 +1331,10 @@
         "links": [
           {
             "label": {
-              "ko": "공개 저장소",
-              "en": "Public Repository"
+              "ko": "GitHub",
+              "en": "GitHub"
             },
             "url": "https://github.com/streamist7/portfolio"
-          },
-          {
-            "label": {
-              "ko": "PR #1 변경 이력",
-              "en": "PR #1 History"
-            },
-            "url": "https://github.com/streamist7/portfolio/pull/1"
-          },
-          {
-            "label": {
-              "ko": "GitHub Actions 검증",
-              "en": "GitHub Actions CI"
-            },
-            "url": "https://github.com/streamist7/portfolio/actions"
-          },
-          {
-            "label": {
-              "ko": "아키텍처 문서",
-              "en": "Architecture Notes"
-            },
-            "url": "./docs/portfolio-v2.md"
           }
         ]
       },
