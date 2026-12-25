@@ -64,6 +64,16 @@ My experience in executive operations, strategic planning, new ventures and glob
 - [ko] 기여: 사업성 및 개발 구조 검토, 계약·인허가·금융 관련 업무 협의.
 - [en] Contribution: feasibility and development structure reviews, and coordination on contracts, permits and financing.
 
+### Portfolio Engineering | 포트폴리오 개발
+- [ko] 역할: 개인 포트폴리오의 정보구조 및 기술 구현 관리.
+- [en] Role: information architecture and technical delivery of this personal portfolio.
+- [ko] 문제: 외부 README 호출과 단일 HTML 파일에 의존하는 구조의 유지보수 및 검증 제약.
+- [en] Problem: maintainability and validation constraints arising from remote README loading and a monolithic HTML file.
+- [ko] 구현: CSS와 JavaScript 분리, 정적 콘텐츠 동기화, GitHub Actions 및 Playwright 검증 환경 구성.
+- [en] Implementation: separated CSS and JavaScript, static content synchronization, GitHub Actions and Playwright validation.
+- [ko] 검증 범위: 개편 브랜치의 자동 검증 통과 기록. 실제 공개 사이트 배포 여부와는 구분.
+- [en] Evidence: passing automated checks on the refactor branch, distinct from production deployment.
+
 ## Career | 주요 경력
 
 ### Executive & Service Operations | 경영 및 서비스 운영
