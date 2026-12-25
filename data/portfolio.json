@@ -16,12 +16,12 @@
       "en": "SUE-YEON YUN / PORTFOLIO"
     },
     "eyebrow": {
-      "ko": "전략 / 사업개발 / 경영운영 / 부동산·제품",
-      "en": "STRATEGY / BUSINESS DEVELOPMENT / OPERATIONS / PRODUCT"
+      "ko": "부동산 개발 및 투자 / 기술 기반 신사업 / 제품 및 플랫폼",
+      "en": "REAL ESTATE & INVESTMENT / TECHNOLOGY-ENABLED VENTURES / PRODUCT & PLATFORM"
     },
     "tagline": {
-      "ko": "전략 · 사업개발 · 경영운영 · 부동산 개발 · 제품 및 기술",
-      "en": "Strategy · Business Development · Executive Operations · Real Estate · Product & Technology"
+      "ko": "경영 · 전략기획 · 사업개발",
+      "en": "Executive Management · Strategy · Business Development"
     },
     "targetRoles": {
       "ko": [
@@ -69,7 +69,7 @@
     },
     "extended": {
       "ko": "건축·건설·연구개발 분야에서 축적한 전문 기반 위에 글로벌 엔지니어링 기업의 전략기획, 자산운용 및 대형 복합개발 사업관리, 블록체인·STO 신사업, 서비스 조직 COO 및 경영진 스태프 역할을 이어 왔습니다. 제품 기획과 기술 구현 역량은 경영·전략·사업개발의 실행력을 높이는 차별화 수단으로 활용합니다.",
-      "en": "Built on an early foundation in architecture, construction management, and R&D, my career has expanded through corporate strategy at a global engineering firm, asset management and large-scale mixed-use development, blockchain and STO new ventures, COO operations, and CEO staff leadership. Product planning and hands-on technical delivery serve as a differentiator that strengthens business and strategic execution."
+      "en": "Built on an early foundation in architecture, construction management, and R&D, my career has expanded through strategic planning at a global engineering firm, asset management and large-scale mixed-use development, blockchain and STO new ventures, COO operations, and CEO staff leadership. Product planning and hands-on technical delivery serve as a differentiator that strengthens business and strategic execution."
     }
   },
   "career": [
@@ -117,12 +117,12 @@
             "ko": [
               "대표이사의 전략 수립, 사업 우선순위 설정 및 경영 의사결정 자료 구조화 지원",
               "사업 방향 전환(Pivot)과 연계한 KAPSULE 플랫폼 기획, MVP 범위 설정 및 이해관계자 조율",
-              "국내외 파트너십 기회 검토 및 정부지원사업(2026 초기창업패키지, 수출바우처, 여성창업 글로벌 액셀러레이팅) 기획·신청 지원 및 선정"
+              "국내외 파트너십 기회 검토 및 KAPSULE UI/UX 기획·MVP 구현 추진"
             ],
             "en": [
               "Supported CEO strategy formulation, business prioritization, and executive decision materials",
               "Aligned KAPSULE platform planning, MVP scoping, and stakeholder coordination with business pivot priorities",
-              "Evaluated domestic and global partnerships and contributed to planning and selection for three 2026 government grant programs (Early Startup Package, Export Voucher, Women's Global Accelerating)"
+              "Evaluated domestic and international partnerships and advanced KAPSULE UI/UX planning and MVP implementation"
             ]
           }
         }
@@ -195,18 +195,18 @@
             "en": "Apr 2025–Jun 2025"
           },
           "decisionScope": {
-            "ko": "대표이사 직속, 전략기획 기능 신설·운영 및 B2G 제안·신사업 포트폴리오 검토 총괄",
-            "en": "Reporting directly to CEO; established strategic planning function and led B2G pursuit and new business review"
+            "ko": "대표이사 직속, 전략기획 기능 신설·운영 및 신규 사업 포트폴리오 검토 총괄",
+            "en": "Reporting directly to CEO; established strategic planning function and led new business portfolio review"
           },
           "highlights": {
             "ko": [
               "중장기 비전·연간 경영계획 수립 및 부서별 OKR·KPI 체계 설계",
-              "공공·기업 RFP 분석, 제안서·PT 기준 수립 및 B2G 프로젝트 일정·리스크 관리",
+              "사업 제안서·PT 기준 수립 및 프로젝트 일정·리스크 관리",
               "신규 시장·사업 타당성 검토 기준(Go/Hold/Drop) 명문화 및 부서 간 협업·보고 구조 정비"
             ],
             "en": [
               "Formulated mid-to-long-term vision, annual business plans, and departmental OKR/KPI frameworks",
-              "Led public and enterprise RFP analysis, proposal standards, and B2G schedule/risk management",
+              "Established business proposal and presentation standards and managed project schedules and risks",
               "Formalized Go/Hold/Drop feasibility criteria for new business reviews and streamlined cross-functional reporting"
             ]
           }
@@ -950,20 +950,20 @@
           "en": "Bridged CEO strategy and prioritization with KAPSULE platform planning, MVP scoping, UI/UX planning participation, and cross-functional stakeholder alignment."
         },
         "judgment": {
-          "ko": "초기 단계에서 기능을 과도하게 확장하기보다, 핵심 사업 가설 검증과 대외 파트너십·지원사업 연계에 직결되는 MVP 범위를 우선 확정했습니다.",
-          "en": "Constrained initial build scope to MVP capabilities directly tied to business validation, partnership readiness, and government program milestones."
+          "ko": "초기 기능 확장보다 핵심 사업 가설 검증에 필요한 MVP 범위와 제품 우선순위를 설정했습니다.",
+          "en": "Prioritized MVP scope and product capabilities needed to validate the core business hypothesis over early feature expansion."
         },
         "execution": {
-          "ko": "경영진 의사결정 자료와 제품 요구사항을 연결하고, UI/UX 흐름 검토, 이해관계자 간 프로젝트 우선순위 조율 및 정부지원사업 3건(초기창업패키지·수출바우처·글로벌 액셀러레이팅) 기획·선정을 지원했습니다.",
-          "en": "Connected executive decision briefs with product requirements, participated in UI/UX flow reviews, aligned delivery priorities, and supported planning/selection for three 2026 government programs."
+          "ko": "경영진 의사결정 자료를 제품 요구사항으로 연결하고 UI/UX 흐름 검토, MVP 구현 추진 및 이해관계자 간 개발 우선순위 조율을 수행했습니다.",
+          "en": "Translated executive decisions into product requirements, reviewed UI/UX flows, advanced MVP implementation, and aligned delivery priorities across stakeholders."
         },
         "outcome": {
-          "ko": "사업 전략과 제품 실행 우선순위를 단일 로드맵으로 정렬하고, 사업화 기반이 되는 2026 정부지원사업 3건 선정에 기여했습니다.",
-          "en": "Aligned business strategy and product execution onto a shared roadmap and contributed to selection across three 2026 government support programs."
+          "ko": "사업 방향 전환을 제품 기획과 MVP 구현으로 구체화했습니다.",
+          "en": "Translated the business pivot into product planning and MVP implementation."
         },
         "evidence": {
-          "ko": "엠피코퍼레이션 CEO Staff 수행 기록 및 2026 초기창업패키지·수출바우처·여성창업 글로벌 액셀러레이팅 선정 이력.",
-          "en": "MP Corporation CEO Staff records and selection records for three 2026 government support programs."
+          "ko": "CEO Staff 수행 경험, KAPSULE 플랫폼 기획 및 MVP 구현 이력.",
+          "en": "CEO Staff experience, KAPSULE platform planning and MVP implementation."
         },
         "limitations": {
           "ko": "회사 내부 진행 중인 비공개 제품이므로 소스코드, 내부 화면, 고객·매출 지표 및 미공개 사업 계획은 공개하지 않습니다.",
