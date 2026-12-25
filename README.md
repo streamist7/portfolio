@@ -186,10 +186,10 @@ Connecting business strategy and product planning with technical design, impleme
 
 채용 및 사업 협업에 필요한 추가 자료는 LinkedIn을 통해 요청해 주시기 바랍니다.
 
-- **Professional Resume (~2 Pages)**: [KR PDF](./docs/public/SueYeonYun_Resume_KR_Public.pdf) · [EN PDF](./docs/public/SueYeonYun_Resume_EN_Public.pdf)
-- **Professional CV (~6–8 Pages)**: [KR PDF](./docs/public/SueYeonYun_CV_KR_Public.pdf) · [EN PDF](./docs/public/SueYeonYun_CV_EN_Public.pdf)
-- **Professional Portfolio (~12 Pages)**: [KR PDF](./docs/public/SueYeonYun_Portfolio_KR_Public.pdf) · [EN PDF](./docs/public/SueYeonYun_Portfolio_EN_Public.pdf)
-- **Product & Technology Portfolio (~6–8 Pages)**: [KR PDF](./docs/public/SueYeonYun_ProductTech_Portfolio_KR_Public.pdf) · [EN PDF](./docs/public/SueYeonYun_ProductTech_Portfolio_EN_Public.pdf)
+- **Professional Resume**: [KR PDF](./docs/public/SueYeonYun_Resume_KR_Public.pdf) · [EN PDF](./docs/public/SueYeonYun_Resume_EN_Public.pdf)
+- **Professional CV**: [KR PDF](./docs/public/SueYeonYun_CV_KR_Public.pdf) · [EN PDF](./docs/public/SueYeonYun_CV_EN_Public.pdf)
+- **Professional Portfolio**: [KR PDF](./docs/public/SueYeonYun_Portfolio_KR_Public.pdf) · [EN PDF](./docs/public/SueYeonYun_Portfolio_EN_Public.pdf)
+- **Product & Technology Portfolio**: [KR PDF](./docs/public/SueYeonYun_ProductTech_Portfolio_KR_Public.pdf) · [EN PDF](./docs/public/SueYeonYun_ProductTech_Portfolio_EN_Public.pdf)
 
 ## Disclosure | 공개 원칙
 

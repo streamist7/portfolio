@@ -204,7 +204,7 @@ function renderHero(data) {
   hero.append(rolesWrap);
 
   const links = el('div', undefined, 'hero-links');
-  const primaryCta = el('a', t('커리어 흐름 보기', 'Explore Career'), 'cta-primary');
+  const primaryCta = el('a', t('주요 경력 보기', 'Explore Career'), 'cta-primary');
   primaryCta.href = '#career';
 
   const docCta = el('a', t('이력서 및 포트폴리오', 'Resume & Portfolio'), 'cta-secondary');
@@ -491,7 +491,7 @@ function renderSelectedWork(data) {
     const secondaryFields = [
       ['execution', t('의사결정 및 실행 (Execution)', 'Decision & Execution')],
       ['outcome', t('결과 (Outcome)', 'Outcome')],
-      ['evidence', t('근거 (Evidence)', 'Evidence')]
+      ['evidence', t('관련 자료', 'Supporting Materials')]
     ];
     for (const [key, label] of secondaryFields) {
       const p = el('p', undefined, 'case-contribution');
@@ -591,7 +591,7 @@ function renderProductTech(data) {
   // Architecture diagram
   const fig = el('figure', undefined, 'arch-figure');
   const img = el('img');
-  img.src = data.productTechnology.diagram.src;
+  img.src = lang === 'ko' ? './assets/architecture-ko.svg' : data.productTechnology.diagram.src;
   img.alt = pick(data.productTechnology.diagram.alt);
   img.width = 1120;
   img.height = 460;

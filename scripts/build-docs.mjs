@@ -46,8 +46,8 @@ function contactLine(lang, edition, sub) {
       : `${sub.locationEn} · ${sub.email} · ${sub.phone} · linkedin.com/in/streamist · streamist7.github.io/portfolio`;
   }
   return lang === 'ko'
-    ? 'Republic of Korea · linkedin.com/in/streamist · github.com/streamist7/portfolio · streamist7.github.io/portfolio (Public Edition)'
-    : 'Republic of Korea · linkedin.com/in/streamist · github.com/streamist7/portfolio · streamist7.github.io/portfolio (Public Edition)';
+    ? 'Republic of Korea · linkedin.com/in/streamist · github.com/streamist7/portfolio · streamist7.github.io/portfolio'
+    : 'Republic of Korea · linkedin.com/in/streamist · github.com/streamist7/portfolio · streamist7.github.io/portfolio';
 }
 
 function editionBadge(lang, edition) {
@@ -315,7 +315,7 @@ function buildPortfolioHtml(lang, edition, sub) {
   const businessCases = data.cases.slice(0, 6); // BIBC, STO, WSP, Paju, Executive Ops, KAPSULE
 
   const slideFooter = (num) =>
-    `<div class="slide-footer"><span>${esc(pick(data.meta.name, lang))} · Professional Business Portfolio V2</span><span class="mono">${String(num).padStart(2, '0')} / 12</span></div>`;
+    `<div class="slide-footer"><span>${esc(pick(data.meta.name, lang))} · Professional Business Portfolio</span><span class="mono">${String(num).padStart(2, '0')} / 12</span></div>`;
 
   const caseSlides = businessCases
     .map(
@@ -534,7 +534,7 @@ function buildTechPortfolioHtml(lang, edition, sub) {
   const kapsule = data.productTechnology.projects[1];
 
   const slideFooter = (num) =>
-    `<div class="slide-footer"><span>${esc(pick(data.meta.name, lang))} · Product &amp; Technology Portfolio V2</span><span class="mono">${String(num).padStart(2, '0')} / 07</span></div>`;
+    `<div class="slide-footer"><span>${esc(pick(data.meta.name, lang))} · Product &amp; Technology Portfolio</span><span class="mono">${String(num).padStart(2, '0')} / 07</span></div>`;
 
   return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8">
   <title>${esc(pick(data.meta.name, lang))} — Product & Technology Portfolio (${lang.toUpperCase()})</title>
@@ -595,7 +595,7 @@ function buildTechPortfolioHtml(lang, edition, sub) {
     <!-- Slide 2: System Architecture Diagram -->
     <section class="slide">
       <div class="slide-kicker mono">02 · CASE 01 ARCHITECTURE · STREAMIST7/PORTFOLIO</div>
-      <h2>${isKo ? 'Portfolio V2 시스템 아키텍처 및 자동 검증 파이프라인' : 'Portfolio V2 — System Architecture & Automated QA Pipeline'}</h2>
+      <h2>${isKo ? 'Portfolio 시스템 아키텍처 및 자동 검증 파이프라인' : 'Portfolio — System Architecture & Automated QA Pipeline'}</h2>
       <div class="svg-frame" style="flex:1;display:flex;align-items:center;">${archSvg}</div>
       ${slideFooter(2)}
     </section>
