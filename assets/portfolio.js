@@ -91,11 +91,11 @@ function applySocialIcon(anchor, label) {
 
 const NAV_ITEMS = [
   { href: '#career', ko: '주요 경력', en: 'Career' },
-  { href: '#selected-work', ko: '대표 사례', en: 'Cases' },
+  { href: '#selected-work', ko: '주요 프로젝트', en: 'Projects' },
   { href: '#expertise', ko: '전문 역량', en: 'Expertise' },
   { href: '#product-technology', ko: '제품·기술', en: 'Product & Tech' },
   { href: '#education-research', ko: '학력·연구', en: 'Research' },
-  { href: '#documents', ko: '커리어 문서', en: 'Documents' },
+  { href: '#documents', ko: '이력서 및 포트폴리오', en: 'Documents' },
   { href: '#contact', ko: '연락처', en: 'Contact' }
 ];
 
@@ -207,7 +207,7 @@ function renderHero(data) {
   const primaryCta = el('a', t('커리어 흐름 보기', 'Explore Career'), 'cta-primary');
   primaryCta.href = '#career';
 
-  const docCta = el('a', t('커리어 문서 (PDF)', 'Career Documents'), 'cta-secondary');
+  const docCta = el('a', t('이력서 및 포트폴리오', 'Resume & Portfolio'), 'cta-secondary');
   docCta.href = '#documents';
 
   const liLink = el('a', 'LinkedIn');
@@ -346,8 +346,8 @@ function renderCareer(data) {
     el(
       'p',
       t(
-        '최신순으로 배치한 6단계·10개 기관 경력 기록입니다. 짧은 재직기간을 숨기지 않고 실제 역할과 의사결정 범위를 투명하게 정리합니다.',
-        'Reverse-chronological record across 6 career stages and 10 organizations, presenting actual tenure, roles, and decision scope transparently.'
+        '',
+        ''
       ),
       'career-legend'
     )
@@ -386,10 +386,10 @@ function renderSelectedWork(data) {
   sec.append(
     makeChapterHead(
       '02',
-      t('대표 사업 사례', 'Selected Business Cases'),
+      t('주요 프로젝트', 'Selected Projects'),
       t(
-        '사례를 선택하면 배경·사업 과제·역할·전략적 판단을 즉시 확인할 수 있으며, 실행·결과·근거·범위 및 한계는 상세 보기로 구분해 제공합니다.',
-        'Select any case to inspect context, business problem, role, and strategic judgment immediately, with execution, outcomes, evidence, and limitations clearly separated.'
+        '',
+        ''
       )
     )
   );
@@ -397,7 +397,7 @@ function renderSelectedWork(data) {
   const stage = el('div', undefined, 'work-stage');
   const tablist = el('div', undefined, 'work-index');
   tablist.setAttribute('role', 'tablist');
-  tablist.setAttribute('aria-label', t('대표 사업 사례 선택', 'Select a business case'));
+  tablist.setAttribute('aria-label', t('주요 프로젝트 선택', 'Select a business case'));
 
   const panelsHost = el('div', undefined, 'work-body');
   const tabs = [];
@@ -486,13 +486,12 @@ function renderSelectedWork(data) {
 
     const detail = el('details', undefined, 'case-detail');
     detail.append(
-      el('summary', t('실행 · 결과 · 근거 · 범위 및 한계 보기', 'Execution · Outcome · Evidence · Limitations'))
+      el('summary', t('프로젝트 상세 보기', 'Project Details'))
     );
     const secondaryFields = [
       ['execution', t('의사결정 및 실행 (Execution)', 'Decision & Execution')],
       ['outcome', t('결과 (Outcome)', 'Outcome')],
-      ['evidence', t('근거 (Evidence)', 'Evidence')],
-      ['limitations', t('범위 및 한계 (Limitations)', 'Limitations')]
+      ['evidence', t('근거 (Evidence)', 'Evidence')]
     ];
     for (const [key, label] of secondaryFields) {
       const p = el('p', undefined, 'case-contribution');
@@ -585,7 +584,7 @@ function renderProductTech(data) {
     makeChapterHead(
       '04',
       t('제품 및 기술 포트폴리오', 'Product & Technology'),
-      pick(data.productTechnology.intro)
+      t('사업 전략과 제품 기획을 기술 설계, 구현 및 품질 검증으로 연결합니다.', 'Connecting business strategy and product planning with technical design, implementation and quality assurance.')
     )
   );
 
@@ -699,10 +698,10 @@ function renderDocuments(data) {
   sec.append(
     makeChapterHead(
       '06',
-      t('커리어 문서 (공개용 PDF)', 'Career Documents (Public Editions)'),
+      t('이력서 및 포트폴리오', 'Resume & Portfolio'),
       t(
-        '웹사이트와 동일한 경력 사실 기준을 공유하는 국문·영문 8종 문서입니다. 공개용 PDF는 개인정보를 제거해 안전하게 제공합니다.',
-        'Eight bilingual career documents synchronized with this portfolio fact base. Public PDFs omit personal contact information.'
+        '',
+        ''
       )
     )
   );
@@ -735,7 +734,7 @@ function renderDocuments(data) {
     grid.append(card);
   }
 
-  sec.append(grid, el('p', pick(data.documents.notice), 'doc-notice'));
+  sec.append(grid);
   return sec;
 }
 
@@ -745,7 +744,7 @@ function renderContact(data) {
   sec.append(
     makeChapterHead(
       '07',
-      t('연락처 및 공개 원칙', 'Contact & Disclosure'),
+      t('연락처', 'Contact'),
       pick(data.contact.headline)
     )
   );
@@ -755,7 +754,7 @@ function renderContact(data) {
   const contactCard = el('div', undefined, 'contact-card');
   contactCard.append(
     el('h3', t('공식 채널', 'Professional Channels')),
-    el('p', pick(data.contact.note))
+    el('p', t('채용, 자문 및 사업 협업 문의는 LinkedIn을 통해 연락해 주시기 바랍니다.', 'For career opportunities, advisory and business partnerships, please connect via LinkedIn.'))
   );
   const actions = el('div', undefined, 'contact-links');
   const li = el('a', 'LinkedIn ↗', 'cta-primary');
@@ -773,7 +772,7 @@ function renderContact(data) {
   ci.target = '_blank';
   ci.rel = 'noopener noreferrer';
 
-  actions.append(li, gh, ci);
+  actions.append(li, gh);
   contactCard.append(actions);
 
   const discCard = el('div', undefined, 'contact-card');
@@ -783,7 +782,7 @@ function renderContact(data) {
     el('p', pick(data.disclosure))
   );
 
-  box.append(contactCard, discCard);
+  box.append(contactCard);
   sec.append(box);
   return sec;
 }
