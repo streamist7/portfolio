@@ -10,8 +10,7 @@ on:
       - 'scripts/check-career-layout.py'
       - '.github/workflows/build-career-docs.yml'
 permissions:
-  contents: write
-  actions: read
+  contents: read
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -36,18 +35,3 @@ jobs:
         with:
           name: career-documents-review
           path: review/
-      - name: Stage approved release artifact
-        if: github.ref == 'refs/heads/review/career-docs-refinement'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          gh run download 51790753594 --name career-documents-review --dir approved-release
-          test "$(find approved-release/pdf -name '*.pdf' | wc -l)" -eq 8
-          cp approved-release/pdf/*.pdf docs/public/
-          node scripts/sync-content.mjs
-          node scripts/sync-content.mjs --check
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/public/*.pdf index.html README.md
-          git diff --cached --quiet || git commit -m "Stage approved career documents for publication"
-          git push origin HEAD:review/career-docs-refinement
