@@ -224,6 +224,9 @@ export const PORTFOLIO_SHARED_CSS = `
   .flex-1 { flex: 1; min-height: 0; }
 
   .svg-wrap { display: flex; align-items: flex-start; justify-content: center; width: 100%; }
+  .svg-wrap:has(> div:first-child) { flex-direction: column; align-items: stretch; justify-content: flex-start; }
+  .svg-wrap:has(> div:first-child) > div:first-child { flex: 0 0 auto; }
+  .svg-wrap:has(> div:first-child) > svg { min-height: 0; flex-shrink: 1; }
   .svg-wrap svg { width: 100%; height: auto; max-height: 100%; display: block; }
 
   /* Tables */
