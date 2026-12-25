@@ -371,13 +371,14 @@ function buildPortfolioHtml(lang, edition, sub) {
       <div class="case-lead">${v('judgment')}</div>
       <div class="editorial-grid">
         <div class="case-main">${visual(c,i)}
-          <h4>${L('실행 및 결과','Execution & outcome')}</h4><p>${v('execution')}</p><p class="result-text">${v('outcome')}</p>
+          <h4>${L('실행','Execution')}</h4><p>${v('execution')}</p>
         </div>
         <aside class="case-aside"><h4>${L('사업 배경 및 과제','Context & challenge')}</h4><p>${v('context')} ${v('problem')}</p>
           <h4>${L('역할 및 책임','Role & responsibility')}</h4><p>${v('role')}</p>
           <h4>${L('성과 범위','Scope of outcome')}</h4><p class="scope-note">${v('limitations')}</p>
         </aside>
       </div>
+      <div class="outcome-band"><h4>${L('성과 및 확인 범위','Outcome & evidence')}</h4><p>${v('outcome')}</p></div>
       ${slideFooter(i+4)}
     </section>`;
   }).join('');
@@ -385,12 +386,12 @@ function buildPortfolioHtml(lang, edition, sub) {
   return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8">
   <title>${esc(pick(data.meta.name, lang))} — Business & Strategy Portfolio (${lang.toUpperCase()})</title>
   <style>
-    @page { size: A4 landscape; margin: 0; }
+    @page { size: 338.67mm 190.5mm; margin: 0; }
     ${BASE_CSS}
     body { background: #f6f5f0; }
     .slide {
-      width: 297mm;
-      height: 210mm;
+      width: 338.67mm;
+      height: 190.5mm;
       padding: 15mm 18mm 14mm;
       position: relative;
       display: flex;
@@ -478,13 +479,45 @@ function buildPortfolioHtml(lang, edition, sub) {
     .case-main h4,.case-aside h4 { margin:var(--s3) 0 var(--s1); }
     .case-main p,.case-aside p { margin-bottom:var(--s2); }
     .slide { overflow:visible; }
+    .slide { padding:10mm 14mm 17mm; overflow:hidden; }
+    .slide h2,.editorial h2 { font-size:26pt; margin:0 0 10pt; padding-bottom:6pt; }
+    .slide-kicker { font-size:10pt; margin-bottom:6pt; }
+    .slide.cover { justify-content:space-between; padding:17mm 18mm 22mm; }
+    .slide.cover h1 { font-size:38pt; max-width:270mm; margin:20pt 0 18pt; }
+    .slide.cover p { font-size:15pt; line-height:1.55; max-width:250mm; }
+    .cover-chip { font-size:12pt; padding:8pt 12pt; }
+    .cover-chips { margin-top:24pt; }
+    .two-col { flex:1; align-items:center; grid-template-columns:1fr 1fr; gap:24pt; }
+    .two-col > div:first-child > p { font-size:14pt !important; }
+    .svg-frame svg { max-height:132mm; }
+    .slide > .grid-3 { flex:1; align-content:stretch; grid-auto-rows:1fr; gap:16pt; }
+    .pill-card h3,.box h4,.case-main h4,.case-aside h4 { font-size:14pt; }
+    .pill-card p,.pill-card li,.box p,.box li { font-size:12.5pt; line-height:1.45; }
+    .case-lead { font-size:16pt; line-height:1.35; margin:0 0 12pt; }
+    .editorial-grid { flex:1; min-height:0; grid-template-columns:1.15fr 1fr; gap:22pt; align-items:start; }
+    .case-main p,.case-aside p { font-size:12pt; line-height:1.4; margin-bottom:8pt; }
+    .case-main h4,.case-aside h4 { margin:10pt 0 4pt; }
+    .case-aside .scope-note { font-size:11pt; }
+    .case-visual { gap:8pt; }
+    .case-visual div { min-height:56pt; padding:10pt; }
+    .case-visual strong { font-size:14pt; }
+    .rank-visual { min-height:116pt; }
+    .rank-visual b { font-size:54pt; }
+    .outcome-band { border-top:2px solid var(--accent); padding:8pt 0 0; margin-top:8pt; }
+    .outcome-band h4 { font-size:12pt; color:var(--accent); margin:0 0 4pt; }
+    .outcome-band p { font-size:13pt; line-height:1.4; margin:0; font-weight:600; }
+    .perspective-grid { align-items:center; }
+    .perspective-grid .pill-card { padding:20pt 12pt; }
+    .perspective-grid .pill-card h3 { font-size:20pt; margin:16pt 0; }
+    .perspective-grid .pill-card p { font-size:15pt; line-height:1.6; }
+    .slide-footer { bottom:6mm; left:14mm; right:14mm; }
   </style></head><body>
 
     <!-- Slide 1: Cover -->
     <section class="slide cover">
       <div>
         
-        <div class="cover-bar" style="margin-top:18px;"></div>
+        <div class="slide-kicker" style="color:#b9ceff;">BUSINESS &amp; STRATEGY PORTFOLIO · 2026</div><div class="cover-bar" style="margin-top:18px;"></div>
         <h1>${esc(pick(data.about.statement, lang))}</h1>
         <p>${esc(pick(data.about.detail, lang))}</p>
         <div class="cover-chips">
@@ -547,7 +580,7 @@ function buildPortfolioHtml(lang, edition, sub) {
     <section class="slide">
       <div class="slide-kicker mono">10 · CROSS-FUNCTIONAL BUSINESS &amp; FINANCIAL PERSPECTIVES</div>
       <h2>${isKo ? '사업 구조와 숫자를 연결하는 3가지 실행 관점' : 'Three Perspectives Connecting Business Structure and Numbers'}</h2>
-      <div class="grid-3" style="align-items:start;">
+      <div class="grid-3 perspective-grid">
         <div class="pill-card">
           <div class="mono blue" style="font-size:8pt;font-weight:700;">01 · OPERATING GOVERNANCE</div>
           <h3 style="margin-top:6px;">${isKo ? '운영·성과관리 및 비영리 재원' : 'Operating & Nonprofit Finance'}</h3>
