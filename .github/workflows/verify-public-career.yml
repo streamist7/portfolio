@@ -1,0 +1,29 @@
+name: Verify public career deployment
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/verify-public-career.yml', 'docs/public/**', 'index.html']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify deployed HTML and PDF bytes
+        shell: bash
+        run: |
+          set -euo pipefail
+          base=https://streamist7.github.io/portfolio
+          for attempt in {1..12}; do
+            ok=1
+            curl -fsSL --max-time 30 "$base/?verify=$GITHUB_SHA" -o /tmp/live-index.html || ok=0
+            if [ "$ok" = 1 ]; then cmp -s index.html /tmp/live-index.html || ok=0; fi
+            for f in docs/public/SueYeonYun_*_Public.pdf; do
+              curl -fsSL --max-time 30 "$base/$f?verify=$GITHUB_SHA" -o /tmp/live.pdf && cmp -s "$f" /tmp/live.pdf || { ok=0; echo "Pending: $f"; }
+            done
+            if [ "$ok" = 1 ]; then echo "Public HTML and all PDF bytes match repository"; exit 0; fi
+            sleep 20
+          done
+          exit 1
