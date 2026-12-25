@@ -1,6 +1,6 @@
 # 윤수연 | Sue-Yeon Yun
 
-**Strategy · Business Development · Executive Operations · Real Estate · Product & Technology**
+**Executive Management · Strategy · Business Development**
 
 > Live Portfolio: https://streamist7.github.io/portfolio/
 > Source of Truth: `data/portfolio.json` (synchronized to `index.html` and `README.md` via `node scripts/sync-content.mjs`)
@@ -13,7 +13,7 @@ Connecting strategy with business structure and organizational execution. Spanni
 
 건축·건설·연구개발 분야에서 축적한 전문 기반 위에 글로벌 엔지니어링 기업의 전략기획, 자산운용 및 대형 복합개발 사업관리, 블록체인·STO 신사업, 서비스 조직 COO 및 경영진 스태프 역할을 이어 왔습니다. 제품 기획과 기술 구현 역량은 경영·전략·사업개발의 실행력을 높이는 차별화 수단으로 활용합니다.
 
-Built on an early foundation in architecture, construction management, and R&D, my career has expanded through corporate strategy at a global engineering firm, asset management and large-scale mixed-use development, blockchain and STO new ventures, COO operations, and CEO staff leadership. Product planning and hands-on technical delivery serve as a differentiator that strengthens business and strategic execution.
+Built on an early foundation in architecture, construction management, and R&D, my career has expanded through strategic planning at a global engineering firm, asset management and large-scale mixed-use development, blockchain and STO new ventures, COO operations, and CEO staff leadership. Product planning and hands-on technical delivery serve as a differentiator that strengthens business and strategic execution.
 
 **Career Trajectory:** Professional Foundation → Corporate Strategy → Investment & Development → New Ventures → Executive Management → Technology-enabled Business
 
@@ -29,8 +29,8 @@ Built on an early foundation in architecture, construction management, and R&D, 
   - [ko] 대표이사 직속, 모드파티·모드라운지 멀티 브랜드 운영 기준·우선순위·리소스 배분 총괄
   - [en] Reporting directly to CEO; operating standards, prioritization, and resource allocation across MODPARTY and MODLounge
 - **팬메이트 (Fanmate)** — 전략기획실 / COO / Strategy & Planning Office / COO (2025.04–2025.06)
-  - [ko] 대표이사 직속, 전략기획 기능 신설·운영 및 B2G 제안·신사업 포트폴리오 검토 총괄
-  - [en] Reporting directly to CEO; established strategic planning function and led B2G pursuit and new business review
+  - [ko] 대표이사 직속, 전략기획 기능 신설·운영 및 신규 사업 포트폴리오 검토 총괄
+  - [en] Reporting directly to CEO; established strategic planning function and led new business portfolio review
 
 ### BU Technology | 비유테크놀러지 (Jul 2022–Jul 2024)
 - **비유테크놀러지 (BU Technology)** — 신성장사업본부 1팀 / 차장 (팀장) / New Growth Business Division Team 1 / Deputy General Manager (Team Lead) (2022.07–2024.07)
@@ -116,10 +116,10 @@ Built on an early foundation in architecture, construction management, and R&D, 
 ### 06. KAPSULE — Pivot-Aligned Platform Planning & Delivery | KAPSULE — 사업 Pivot 연계 플랫폼 기획 및 추진
 - [ko] **역할:** 대표이사의 전략 수립·우선순위 설정과 연계하여 KAPSULE 플랫폼 기획, MVP 범위 정의, UI/UX 기획 참여 및 개발·이해관계자 조율을 담당했습니다.
 - [en] **Role:** Bridged CEO strategy and prioritization with KAPSULE platform planning, MVP scoping, UI/UX planning participation, and cross-functional stakeholder alignment.
-- [ko] **판단:** 초기 단계에서 기능을 과도하게 확장하기보다, 핵심 사업 가설 검증과 대외 파트너십·지원사업 연계에 직결되는 MVP 범위를 우선 확정했습니다.
-- [en] **Judgment:** Constrained initial build scope to MVP capabilities directly tied to business validation, partnership readiness, and government program milestones.
-- [ko] **결과:** 사업 전략과 제품 실행 우선순위를 단일 로드맵으로 정렬하고, 사업화 기반이 되는 2026 정부지원사업 3건 선정에 기여했습니다.
-- [en] **Outcome:** Aligned business strategy and product execution onto a shared roadmap and contributed to selection across three 2026 government support programs.
+- [ko] **판단:** 초기 기능 확장보다 핵심 사업 가설 검증에 필요한 MVP 범위와 제품 우선순위를 설정했습니다.
+- [en] **Judgment:** Prioritized MVP scope and product capabilities needed to validate the core business hypothesis over early feature expansion.
+- [ko] **결과:** 사업 방향 전환을 제품 기획과 MVP 구현으로 구체화했습니다.
+- [en] **Outcome:** Translated the business pivot into product planning and MVP implementation.
 - [ko] **범위 및 한계:** 회사 내부 진행 중인 비공개 제품이므로 소스코드, 내부 화면, 고객·매출 지표 및 미공개 사업 계획은 공개하지 않습니다.
 - [en] **Limitations:** As an active internal company initiative, private source code, unreleased screens, customer/revenue figures, and confidential plans are excluded from public disclosure.
 
@@ -160,8 +160,8 @@ Business development through new business models and platform planning.
 - A dedicated real estate tokenization (RWA/STO) venture within BU Technology, managed independently from the BIBC physical development.
 
 ### KAPSULE Platform (MP Corporation)
-- 사업 전략과 제품 실행 우선순위를 단일 로드맵으로 정렬하고, 사업화 기반이 되는 2026 정부지원사업 3건 선정에 기여했습니다.
-- Aligned business strategy and product execution onto a shared roadmap and contributed to selection across three 2026 government support programs.
+- 사업 방향 전환을 제품 기획과 MVP 구현으로 구체화했습니다.
+- Translated the business pivot into product planning and MVP implementation.
 
 ## Research & Professional Foundation | 학력 · 연구 · 대외활동
 
