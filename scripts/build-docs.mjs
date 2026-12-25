@@ -638,3 +638,5 @@ for (const job of jobs) {
   renderPdf(htmlPath, pdfPath);
   console.log(`Generated ${pdfPath}`);
 }
+
+// Regenerate review artifacts after career data synchronization.

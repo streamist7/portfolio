@@ -160,8 +160,8 @@ Business development through new business models and platform planning.
 - A dedicated real estate tokenization (RWA/STO) venture within BU Technology, managed independently from the BIBC physical development.
 
 ### KAPSULE Platform (MP Corporation)
-- 사업 방향 전환을 제품 기획과 MVP 구현으로 구체화했습니다.
-- Translated the business pivot into product planning and MVP implementation.
+- 사업 전략과 제품 실행 우선순위를 단일 로드맵으로 정렬하고, 사업화 기반이 되는 2026 정부지원사업 3건 선정에 기여했습니다.
+- Aligned business strategy and product execution onto a shared roadmap and contributed to selection across three 2026 government support programs.
 
 ## Research & Professional Foundation | 학력 · 연구 · 대외활동
 
