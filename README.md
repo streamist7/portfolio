@@ -165,7 +165,7 @@ Business development through new business models and platform planning.
 
 ## Research & Professional Foundation | 학력 · 연구 · 대외활동
 
-- **한양대학교 대학원 (Hanyang University Graduate School)** (2013.03–2016.02): 첨단건축도시환경공학과 석박사 통합과정 박사 수료 (학위 미취득) / Ph.D. Coursework Completed (ABD), Integrated M.S./Ph.D. in Frontier Architectural & Urban Environmental Engineering (degree not conferred)
+- **한양대학교 대학원 (Hanyang University Graduate School)** (2013.03–2016.02): 첨단건축도시환경공학과 석박사 통합과정 박사 수료 (학위 미취득) / Ph.D. Candidate (ABD), Integrated M.S./Ph.D. in Frontier Architectural & Urban Environmental Engineering
 - **휴넷 비즈니스 스쿨 (Hunet Business School)** (2017–2018): MBA 전략 심화과정 수료 / MBA Strategy Concentration (Certificate)
 - **세명대학교 (Semyung University)** (2004.03–2012.02): 건축공학 및 광고홍보학 복수전공 학사 / B.S. in Architectural Engineering & B.A. in Advertising & Public Relations (Double Major)
 - **사단법인 코리아레거시 (Korea Legacy Committee) (Korea Legacy Committee (NPO))** — 데이터 총괄 · 운영/재무 지원 (비영리 활동): 비영리 조직의 DONUS 기반 기부자 CRM 구축, 데이터 관리, 봉사·후원 연동 프로세스 정리 및 운영·재무·CSR 파트너십 지원.

@@ -2,8 +2,13 @@ name: Build career PDF review artifacts
 on:
   workflow_dispatch:
   push:
-    branches: [main]
-    paths: ['scripts/build-docs.mjs', 'scripts/check-career-layout.py', '.github/workflows/build-career-docs.yml']
+    branches: [main, review/career-docs-refinement]
+    paths:
+      - 'data/portfolio.json'
+      - 'scripts/build-docs.mjs'
+      - 'scripts/career-docs/**'
+      - 'scripts/check-career-layout.py'
+      - '.github/workflows/build-career-docs.yml'
 permissions:
   contents: read
 jobs:
@@ -16,11 +21,12 @@ jobs:
           node-version: '22'
       - run: sudo apt-get update && sudo apt-get install -y fonts-noto-cjk poppler-utils
       - run: node --check scripts/build-docs.mjs
+      - run: for f in scripts/career-docs/*.mjs; do node --check "$f"; done
       - run: node scripts/build-docs.mjs --out-pdf=review/pdf --out-html=review/html
       - run: |
           test "$(find review/pdf -name '*.pdf' | wc -l)" -eq 8
           for f in review/pdf/*.pdf; do
-            pdfinfo "$f" | grep Pages
+            pdfinfo "$f" | grep -E "Pages|Page size"
             pdftotext "$f" "${f%.pdf}.txt"
           done
       - run: set -o pipefail; python3 scripts/check-career-layout.py review/pdf | tee review/layout-report.txt
