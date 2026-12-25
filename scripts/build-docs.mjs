@@ -72,6 +72,7 @@ function buildResumeHtml(lang, edition, sub) {
           <div><strong>${esc(pick(r.company, lang))}</strong> <span class="role-title">| ${esc(pick(r.role, lang))}</span></div>
           <div class="mono period">${esc(pick(r.period, lang))}</div>
         </div>
+        ${r.company.ko === "WSP" ? `<p style="font-size:8pt">${esc(isKo ? "ENR 2026 국제 설계기업·건축·교통 3개 부문 각각 1위" : "ENR 2026: No. 1 in each of International Design Firms, Building and Transportation")}</p>` : ""}
         <ul>
           ${pick(r.highlights, lang)
             .slice(0, r.company.ko === '한양대학교' ? 3 : 2)
@@ -135,7 +136,7 @@ function buildResumeHtml(lang, edition, sub) {
     </section>
 
     <section>
-      <h2>${isKo ? 'Professional Experience | 주요 경력 (10개 기관)' : 'Professional Experience'}</h2>
+      <h2>${isKo ? 'Professional Experience | 주요 경력' : 'Professional Experience'}</h2>
       ${rolesHtml}
     </section>
 
@@ -179,7 +180,7 @@ function buildCvHtml(lang, edition, sub) {
           <h3>${esc(pick(g.title, lang))}</h3>
           <span class="mono stage-period">${esc(pick(g.period, lang))}</span>
         </div>
-        <p class="stage-link">${esc(pick(g.linkage, lang))}</p>
+        <p class="stage-link">${esc(pick(g.linkage, lang))}</p>${g.id === "career-wsp" ? `<p>${esc(pick(g.context,lang).split(" · ")[0])}</p>` : ""}
         ${g.roles
           .map(
             (r) => `
@@ -257,12 +258,12 @@ function buildCvHtml(lang, edition, sub) {
     </section>
 
     <section>
-      <h2>02. ${isKo ? '상세 경력 및 의사결정 범위 (6단계 · 10개 기관)' : 'Detailed Career History (6 Stages · 10 Organizations)'}</h2>
+      <h2>02. ${isKo ? '상세 경력 및 의사결정 범위' : 'Detailed Career History'}</h2>
       ${careerStagesHtml}
     </section>
 
     <section class="page-break">
-      <h2>03. ${isKo ? '대표 사업 및 제품 사례 요약 (7건)' : 'Selected Business & Product Cases (7 Cases)'}</h2>
+      <h2>03. ${isKo ? '대표 사업 및 제품 사례 요약' : 'Selected Business & Product Cases'}</h2>
       ${casesSummaryHtml}
     </section>
 
@@ -527,12 +528,22 @@ function buildPortfolioHtml(lang, edition, sub) {
    4. PRODUCT & TECHNOLOGY PORTFOLIO (~6–7 Slides, A4 Landscape)
    ========================================================================= */
 function buildTechPortfolioHtml(lang, edition, sub) {
- const isKo = lang === 'ko';
- const cases = ['case-sto','case-kapsule'].map(id => data.cases.find(c => c.id === id));
- const footer = n => `<div class="slide-footer"><span>${esc(pick(data.meta.name,lang))} · Product &amp; Platform Portfolio</span><span>${n} / 5</span></div>`;
- const panel = (label,key,c) => `<div class="box"><h4>${label}</h4><p>${esc(pick(c.sections[key],lang))}</p></div>`;
- return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><title>Product &amp; Platform Portfolio</title>
-  <style>
+ const ko=lang==='ko', L=(a,b)=>ko?a:b, c=id=>data.cases.find(x=>x.id===id), v=(id,k)=>pick(c(id).sections[k],lang);
+ const box=(h,p)=>`<div class="box"><h4>${esc(h)}</h4><p>${esc(p)}</p></div>`;
+ const flow=(items)=>`<div class="flow">${items.map(x=>`<div>${esc(x)}</div>`).join('<span>→</span>')}</div><p class="note">${L('업무 범위를 설명하기 위해 재구성한 개념도','Conceptual reconstruction of work scope')}</p>`;
+ const pages=[];
+ const page=(k,h,body)=>pages.push({k,h,body});
+ const pair=(a,b)=>`<div class="grid-2">${a}${b}</div>`;
+ page('01 / PROFILE',L('사업전략에서 제품 구현까지','From Business Strategy to Product Execution'),pair(box(L('기업 프로젝트','Corporate projects'),L('부동산 STO, 전자어음 STO, KAPSULE: 사업모델과 제품 기획을 연결한 경험','Real estate STO, electronic promissory note STO and KAPSULE: connecting business models with product planning.')),box(L('직접 개발 경험','Hands-on development'),L('별도 개인 프로젝트에서 AI Coding Agent를 활용한 프론트엔드·백엔드 개발, 데이터베이스, API, 인증, 테스트 및 배포 경험.','Independent projects using AI coding agents across frontend, backend, databases, APIs, authentication, testing and deployment.')))+flow(L(['사업 과제','사업모델','제품 요구사항','구현 및 검증'],['Business problem','Business model','Product requirements','Delivery & validation'])));
+ page('02 / REAL ESTATE STO',L('개발금융의 병목과 사업 기회','Development Finance: Problem & Opportunity'),pair(box(L('사업 배경','Context'),v('case-sto','context')),box(L('핵심 과제','Problem'),v('case-sto','problem')))+pair(box(L('전략적 판단','Judgment'),v('case-sto','judgment')),box(L('담당 역할','Role'),v('case-sto','role'))));
+ page('02 / TRANSACTION DESIGN',L('참여기관 및 거래 프로세스','Participant & Transaction Design'),flow(L(['신탁·발행 구조','증권사·청약','예탁·기록','유통'],['Trust & issuance','Brokerage & subscription','Registry','Secondary distribution']))+pair(box(L('구조 설계','Structuring'),v('case-sto','role')),box(L('규제 검토','Regulatory feasibility'),L('STO 가이드라인 발표 이전에 법률 검토를 통해 향후 출시 준비를 지원.','Supported future launch readiness through legal review before the STO guidelines were issued.'))));
+ page('02 / PROTOTYPE',L('플랫폼 요구사항과 프로토타입','Platform Requirements & Prototype'),flow(L(['발행','청약','유통'],['Issuance','Subscription','Secondary flow']))+pair(box(L('실행','Execution'),v('case-sto','execution')),box(L('결과','Deliverables'),v('case-sto','outcome')))+box(L('개발 단계','Delivery stage'),L('사업모델·프로토타입·법률 검토 단계. 상용 발행 실적과 구분.','Business model, prototype and legal review stage; not live issuance.')));
+ page('03 / DIGITAL FINANCE',L('전자어음 기반 STO','Electronic Promissory Note STO'),pair(box(L('사업 영역','Business domain'),L('비유테크놀러지에서 부동산 STO와 함께 추진한 전자어음 기반 토큰증권 사업 기획.','Electronic promissory note token-security business planning alongside real estate STO at BU Technology.')),box(L('담당 범위','Scope'),L('금융자산 기반 신규 사업모델 기획.','New business model planning for financial assets.')))+flow(L(['전자어음','토큰증권 사업모델','사업화 검토'],['Electronic promissory note','Token-security business model','Commercial feasibility'])));
+ page('04 / KAPSULE',L('사업 피벗과 제품 전략','Business Pivot & Product Strategy'),pair(box(L('사업 과제','Problem'),v('case-kapsule','problem')),box(L('담당 역할','Role'),v('case-kapsule','role')))+flow(L(['사업 방향 전환','핵심 가설','MVP 범위','제품 로드맵'],['Business pivot','Core hypothesis','MVP scope','Product roadmap'])));
+ page('04 / PRODUCT DELIVERY',L('UI/UX 및 MVP 구축','UI/UX & MVP Delivery'),pair(box(L('제품 기획','Product planning'),L('사업기획과 제품 요구사항을 연결하고 MVP 범위와 우선순위를 설정.','Connected business planning with product requirements and established MVP scope and priorities.')),box(L('UI/UX 및 개발','UI/UX & development'),L('UI/UX 설계, 개발 추진 및 MVP 구축에 참여.','Participated in UI/UX design, development coordination and MVP implementation.')))+flow(L(['요구사항','UI/UX','개발 조율','MVP'],['Requirements','UI/UX','Delivery coordination','MVP']))+box(L('성과','Outcome'),L('사업전략과 제품 실행 우선순위를 연결하고 MVP 구축을 추진.','Aligned business strategy with product delivery priorities and advanced MVP implementation.')));
+ page('05 / CAPABILITIES',L('제품 및 기술 실행 역량','Product & Technology Execution'),`<div class="grid-2">${data.expertise.skills.filter(x=>/product|tech/.test(x.id)).map(x=>box(pick(x.title,lang),pick(x.summary,lang))).join('')}${box(L('AI 기반 직접 개발','AI-assisted hands-on development'),L('개인 프로젝트에서 AI Coding Agent를 활용해 서비스 구현과 검증을 수행. 기업 프로젝트의 개발 관리 경험과 구분.','Use AI coding agents to implement and validate independent projects, distinct from corporate delivery management.'))}</div>`);
+ const footer=n=>`<div class="slide-footer"><span>${esc(pick(data.meta.name,lang))} · Product &amp; Platform Portfolio</span><span>${n} / ${pages.length+1}</span></div>`;
+ return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><title>Product &amp; Platform Portfolio</title><style>
     @page { size: A4 landscape; margin: 0; }
     ${BASE_CSS}
     body { background: #f6f5f0; }
@@ -569,11 +580,7 @@ function buildTechPortfolioHtml(lang, edition, sub) {
       display: flex; justify-content: space-between; font-size: 7.8pt; color: #64748b;
     }
     .slide.cover .slide-footer { border-color: #2c467a; color: #9bb8ff; }
-  </style>
-</head><body>
-<section class="slide cover"><div><div class="cover-bar"></div><h1>Product &amp; Platform Portfolio</h1><p>${esc(pick(data.productTechnology.intro,lang))}</p></div><div>${esc(pick(data.meta.name,lang))}<p>${esc(contactLine(lang,edition,sub))}</p></div>${footer(1)}</section>
-${cases.map((c,i)=>`<section class="slide"><div class="slide-kicker">0${i+1} · BUSINESS MODEL</div><h2>${esc(pick(c.title,lang))}</h2><div class="grid-2">${panel(isKo?'사업 배경':'Context','context',c)}${panel(isKo?'사업 과제':'Business Challenge','problem',c)}${panel(isKo?'담당 역할':'Role','role',c)}${panel(isKo?'전략적 판단':'Strategic Judgment','judgment',c)}</div>${footer(i*2+2)}</section><section class="slide"><div class="slide-kicker">0${i+1} · PLATFORM DELIVERY</div><h2>${esc(pick(c.title,lang))}</h2><div class="grid-2">${panel(isKo?'실행':'Execution','execution',c)}${panel(isKo?'성과':'Outcome','outcome',c)}</div><p style="margin-top:20px">${esc(contactLine(lang,edition,sub))}</p>${footer(i*2+3)}</section>`).join('')}
-</body></html>`;
+  </style><style>.flow{display:flex;align-items:center;gap:10px;margin:22px 0 8px}.flow div{flex:1;background:#142850;color:white;padding:18px 10px;text-align:center;font-size:12pt;border-radius:4px}.note{font-size:8pt;color:#64748b;margin-bottom:16px}.grid-2{margin-bottom:14px}.box p{font-size:11pt;line-height:1.65}.box h4{font-size:10pt}.box{padding:16px}</style></head><body><section class="slide cover"><div><div class="cover-bar"></div><h1>Product &amp; Platform Portfolio</h1><p>From Business Strategy to Product Execution</p><p>${L('부동산 STO · 전자어음 STO · KAPSULE','Real Estate STO · Electronic Promissory Note STO · KAPSULE')}</p></div><div>${esc(pick(data.meta.name,lang))}<p>${esc(contactLine(lang,edition,sub))}</p></div>${footer(1)}</section>${pages.map((p,i)=>`<section class="slide"><div class="slide-kicker">${p.k}</div><h2>${esc(p.h)}</h2>${p.body}${footer(i+2)}</section>`).join('')}</body></html>`;
 }
 
 function renderPdf(htmlPath, pdfPath) {
