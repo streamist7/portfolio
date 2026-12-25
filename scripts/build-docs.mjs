@@ -316,30 +316,38 @@ function buildPortfolioHtml(lang, edition, sub) {
   const slideFooter = (num) =>
     `<div class="slide-footer"><span>${esc(pick(data.meta.name, lang))} · Professional Business Portfolio</span><span class="mono">${String(num).padStart(2, '0')} / 12</span></div>`;
 
-  const caseSlides = businessCases
-    .map(
-      (c, idx) => `
-      <section class="slide">
-        <div class="slide-kicker mono">CASE ${c.code} · ${c.category}</div>
-        <h2>${esc(pick(c.title, lang))}</h2>
-        <div class="case-grid">
-          <div class="case-col">
-            <div class="box"><h4>${isKo ? '배경 (Context)' : 'Context'}</h4><p>${esc(pick(c.sections.context, lang))}</p></div>
-            <div class="box"><h4>${isKo ? '사업 과제 (Business Problem)' : 'Business Problem'}</h4><p>${esc(pick(c.sections.problem, lang))}</p></div>
-            <div class="box"><h4>${isKo ? '역할 및 책임 (Role & Responsibility)' : 'Role & Responsibility'}</h4><p>${esc(pick(c.sections.role, lang))}</p></div>
-            <div class="box accent-box"><h4>${isKo ? '전략적 판단 (Strategic Judgment)' : 'Strategic Judgment'}</h4><p>${esc(pick(c.sections.judgment, lang))}</p></div>
-          </div>
-          <div class="case-col">
-            <div class="box"><h4>${isKo ? '의사결정 및 실행 (Decision & Execution)' : 'Decision & Execution'}</h4><p>${esc(pick(c.sections.execution, lang))}</p></div>
-            <div class="box"><h4>${isKo ? '결과 (Outcome)' : 'Outcome'}</h4><p>${esc(pick(c.sections.outcome, lang))}</p></div>
-            <div class="box"><h4>${isKo ? '근거 (Evidence)' : 'Evidence'}</h4><p>${esc(pick(c.sections.evidence, lang))}</p></div>
-            
-          </div>
+  const L = (ko,en) => isKo ? ko : en;
+  const labels = [
+    L(['사업 타당성','투자·협력','인허가','앵커 유치'],['Commercial viability','Capital & partners','Permitting','Anchor outreach']),
+    L(['개발금융','발행','청약','유통'],['Development finance','Issuance','Subscription','Secondary flow']),
+    L(['17위','9위'],['17th','9th']),
+    L(['SPC / PFV','사업수지','인허가·계약','금융 협의'],['SPC / PFV','Feasibility','Permits & contracts','Lender coordination']),
+    L(['경영계획','OKR / KPI','현장 운영','월간 리뷰'],['Business plan','OKR / KPI','Field operations','Monthly review']),
+    L(['사업 Pivot','MVP 범위','UI/UX','구현 추진'],['Business pivot','MVP scope','UI/UX','Delivery'])
+  ];
+  const visual = (c,i) => {
+    const items=labels[i];
+    if(i===2) return `<div class="rank-visual"><div><small>2019</small><b>${items[0]}</b></div><span>→</span><div><small>2020</small><b>${items[1]}</b></div></div><p class="visual-note">${L('WSP 한국법인 CM 실적 순위 · 조직 전체 성과','WSP Korea CM ranking · firm-wide outcome')}</p>`;
+    return `<div class="case-visual visual-${i}">${items.map((x,j)=>`<div><small>0${j+1}</small><strong>${esc(x)}</strong></div>`).join('')}</div><p class="visual-note">${L('담당 업무 및 사업 구조의 개념적 재구성','Conceptual representation of work scope')}</p>`;
+  };
+  const caseSlides = businessCases.map((c,i)=>{
+    const v=k=>esc(pick(c.sections[k],lang));
+    return `<section class="slide editorial case-${i}">
+      <div class="slide-kicker mono">CASE ${c.code} · ${c.category}</div>
+      <h2>${esc(pick(c.title,lang))}</h2>
+      <div class="case-lead">${v('judgment')}</div>
+      <div class="editorial-grid">
+        <div class="case-main">${visual(c,i)}
+          <h4>${L('실행 및 결과','Execution & outcome')}</h4><p>${v('execution')}</p><p class="result-text">${v('outcome')}</p>
         </div>
-        ${slideFooter(idx + 4)}
-      </section>`
-    )
-    .join('');
+        <aside class="case-aside"><h4>${L('사업 배경 및 과제','Context & challenge')}</h4><p>${v('context')} ${v('problem')}</p>
+          <h4>${L('역할 및 책임','Role & responsibility')}</h4><p>${v('role')}</p>
+          <h4>${L('성과 범위','Scope of outcome')}</h4><p class="scope-note">${v('limitations')}</p>
+        </aside>
+      </div>
+      ${slideFooter(i+4)}
+    </section>`;
+  }).join('');
 
   return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8">
   <title>${esc(pick(data.meta.name, lang))} — Business & Strategy Portfolio (${lang.toUpperCase()})</title>
@@ -389,6 +397,33 @@ function buildPortfolioHtml(lang, edition, sub) {
       display: flex; justify-content: space-between; font-size: 7.8pt; color: #64748b;
     }
     .slide.cover .slide-footer { border-color: #2c467a; color: #9bb8ff; }
+    .editorial h2 { margin-bottom: 8px; font-size: 21pt; }
+    .case-lead { font-size: 14pt; line-height: 1.45; font-weight: 600; color: #142850; border-left: 4px solid #1d43a8; padding-left: 12px; margin: 4px 0 16px; }
+    .editorial-grid { display:grid; grid-template-columns: 1.35fr 1fr; gap: 24px; }
+    .case-main h4,.case-aside h4 { font-size: 9pt; text-transform: uppercase; color:#1d43a8; letter-spacing:.06em; margin: 10px 0 5px; }
+    .case-main p,.case-aside p { font-size:10pt; line-height:1.5; }
+    .case-aside { border-left:1px solid #aab6c7; padding-left:20px; }
+    .case-aside h4:first-child { margin-top:0; }
+    .result-text { font-weight:600; color:#142850; }
+    .case-aside .scope-note { font-size:8.6pt; color:#526071; }
+    .case-visual { display:grid; grid-template-columns:repeat(2,1fr); gap:6px; }
+    .case-visual div { padding:13px 12px; background:#142850; color:white; min-height:55px; display:flex; gap:8px; align-items:center; }
+    .case-visual small { color:#b9ceff; font-size:9pt; }
+    .case-visual strong { font-size:11pt; }
+    .visual-1,.visual-5 { grid-template-columns:repeat(4,1fr); }
+    .visual-1 div,.visual-5 div { flex-direction:column; align-items:flex-start; }
+    .visual-3 { grid-template-columns:1fr 1fr 1fr; }
+    .visual-3 div:first-child { grid-column:1/-1; background:#1d43a8; }
+    .visual-4 div:nth-child(2),.visual-4 div:nth-child(3) { background:#1d43a8; }
+    .rank-visual { display:flex; align-items:center; justify-content:space-around; background:#142850; color:white; padding:12px; }
+    .rank-visual div { display:flex; flex-direction:column; }
+    .rank-visual b { font-size:36pt; line-height:1.15; }
+    .rank-visual small { color:#b9ceff; }
+    .rank-visual span { font-size:28pt; }
+    .case-main .visual-note { font-size:8pt; color:#64748b; margin:4px 0 12px; }
+    .case-1 .editorial-grid,.case-4 .editorial-grid { grid-template-columns:1fr 1.15fr; }
+    .case-1 .case-main,.case-4 .case-main { order:2; }
+    .case-1 .case-aside,.case-4 .case-aside { border-left:0; padding-left:0; border-right:1px solid #aab6c7; padding-right:20px; }
   </style></head><body>
 
     <!-- Slide 1: Cover -->
