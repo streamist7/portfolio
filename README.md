@@ -45,7 +45,7 @@ Built on an early foundation in architecture, construction management, and R&D, 
   - [ko] 도심형 개발사업(이태원 123·127 등) 기획·인허가·계약·설계/시공 PM 직접 담당 및 투자팀 Valuation·금융 협의 지원
   - [en] Direct PM for urban development projects (Itaewon 123 & 127) covering planning, permits, contracts, and design/construction, plus investment/valuation support
 
-### WSP (Global Engineering Consultancy) | WSP (글로벌 엔지니어링 기업) (Sep 2019–Sep 2021)
+### WSP (World’s No. 1 International Design Firm, ENR 2021–2026) | WSP (세계 1위 글로벌 엔지니어링 기업, ENR 2021–2026) (Sep 2019–Sep 2021)
 - **WSP (WSP)** — 전략기획본부 / 과장 (팀장) / Strategic Planning Division / Manager (Team Lead) (2019.09–2021.09)
   - [ko] 한국 지사 경영·사업기획, 수주 전략, 프로젝트 실적 DB 구축·관리, 글로벌 클라이언트·본사 협업 및 대표이사 수명업무
   - [en] Korea branch business planning, pursuit strategy, project record archiving, cross-border client/HQ coordination, and CEO executive support
