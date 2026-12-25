@@ -60,6 +60,14 @@ function editionBadge(lang, edition) {
 /* =========================================================================
    1. PROFESSIONAL RESUME (~2 pages, A4 Portrait, ATS-Friendly)
    ========================================================================= */
+const EDITORIAL_TOKENS = `
+  :root { --ink:#142850; --accent:#1d43a8; --muted:#526071; --rule:#cbd5e1; --s1:4pt; --s2:8pt; --s3:12pt; --s4:16pt; --s6:24pt; }
+  .mono { font-family:inherit; font-variant-numeric:tabular-nums; }
+  h2,h3,h4 { break-after:avoid; page-break-after:avoid; }
+  p,li { orphans:3; widows:3; }
+  li { break-inside:avoid; }
+  p { margin-bottom:var(--s2); }
+`;
 function buildResumeHtml(lang, edition, sub) {
   const isKo = lang === 'ko';
   const allRoles = data.career.flatMap((g) => g.roles);
@@ -118,6 +126,20 @@ function buildResumeHtml(lang, edition, sub) {
     .edu-row { display: flex; justify-content: space-between; gap: 8px; margin-bottom: 4px; font-size: 8.6pt; }
     .skills-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px 14px; font-size: 8.5pt; }
     .footer-note { margin-top: 10px; padding-top: 6px; border-top: 1px solid #e2e8f0; font-size: 7.5pt; color: #64748b; display: flex; justify-content: space-between; }
+    ${EDITORIAL_TOKENS}
+    body { font-size:9.5pt; line-height:1.4; }
+    .header h1 { font-size:24pt; }
+    .header { margin-bottom:var(--s2); padding-bottom:var(--s1); }
+    h2 { font-size:11pt; margin:var(--s2) 0 var(--s1); letter-spacing:.025em; }
+    .summary,.role li,.edu-row,.skills-grid { font-size:9.5pt; }
+    .role { margin-bottom:5pt; }
+    .role-top { font-size:10pt; }
+    .role-title { font-size:10pt; }
+    .period,.contact { font-size:8.5pt; }
+    .role ul { margin:2pt 0 0; }
+    .role li { margin:0; }
+    .footer-note { font-size:8.5pt; margin-top:var(--s2); }
+    .skills-grid { gap:2pt 12pt; }
   </style></head><body>
     <header class="header">
       <div class="header-top">
@@ -129,19 +151,19 @@ function buildResumeHtml(lang, edition, sub) {
     </header>
 
     <section>
-      <h2>${isKo ? 'Executive Summary | 핵심 요약' : 'Executive Summary'}</h2>
+      <h2>${isKo ? '핵심 요약' : 'Executive Summary'}</h2>
       <p class="summary"><strong>${esc(pick(data.about.statement, lang))}</strong> ${esc(pick(data.about.detail, lang))}</p>
       
       
     </section>
 
     <section>
-      <h2>${isKo ? 'Professional Experience | 주요 경력' : 'Professional Experience'}</h2>
+      <h2>${isKo ? '주요 경력' : 'Professional Experience'}</h2>
       ${rolesHtml}
     </section>
 
     <section class="avoid-break">
-      <h2>${isKo ? 'Core Competencies | 핵심 역량' : 'Core Competencies'}</h2>
+      <h2>${isKo ? '핵심 역량' : 'Core Competencies'}</h2>
       <div class="skills-grid">
         ${data.expertise.skills
           .map((s) => `<div><strong>${esc(pick(s.title, lang))}</strong></div>`)
@@ -150,7 +172,7 @@ function buildResumeHtml(lang, edition, sub) {
     </section>
 
     <section class="avoid-break">
-      <h2>${isKo ? 'Education, Certifications & Civic Leadership | 학력 · 자격 · 대외활동' : 'Education, Certifications & Activities'}</h2>
+      <h2>${isKo ? '학력 · 자격 · 대외활동' : 'Education, Certifications & Activities'}</h2>
       ${eduHtml}
       <p style="font-size:8.5pt;margin-top:5px;"><strong>${isKo ? '자격 및 인증:' : 'Certifications:'}</strong> ${esc(pick(data.researchFoundation.certifications, lang).join(' · '))}</p>
       <p style="font-size:8.5pt;"><strong>${isKo ? '대외활동:' : 'Professional Activities:'}</strong> ${data.researchFoundation.activities
@@ -241,6 +263,22 @@ function buildCvHtml(lang, edition, sub) {
     .card h4 { font-size: 9.6pt; margin-bottom: 4px; color: #142850; }
     .page-break { page-break-before: always; break-before: page; }
     .disclosure { margin-top: 14px; padding: 10px 12px; background: #f1f5f9; border-left: 3px solid #142850; font-size: 8.5pt; }
+    ${EDITORIAL_TOKENS}
+    body { font-size:10pt; line-height:1.5; }
+    .cover-band h1 { font-size:26pt; }
+    h2 { font-size:13pt; margin:var(--s4) 0 var(--s2); }
+    .stage-header { break-after:avoid; page-break-after:avoid; }
+    .stage-header h3,.cv-role-head,.cv-case-head,.card h4 { font-size:11pt; }
+    .stage-link { break-after:avoid; page-break-after:avoid; font-size:10pt; font-style:normal; margin:0 0 var(--s2); }
+    .stage-link + p { break-after:avoid; }
+    .stage-block { margin-bottom:var(--s3); }
+    .cv-role,.cv-case { margin-bottom:var(--s3); padding:var(--s2) 0; }
+    .cv-role-head { gap:var(--s2); }
+    .scope-box,.cv-case,.card { font-size:10pt; }
+    .period,.stage-period,.stage-tag { font-size:9pt; }
+    .cv-role li { margin-bottom:var(--s1); }
+    .card { border:0; border-top:1px solid var(--rule); border-radius:0; padding:var(--s2) 0; }
+    .grid-2 { gap:var(--s3); }
   </style></head><body>
     <div class="cover-band">
       
@@ -424,6 +462,27 @@ function buildPortfolioHtml(lang, edition, sub) {
     .case-1 .editorial-grid,.case-4 .editorial-grid { grid-template-columns:1fr 1.15fr; }
     .case-1 .case-main,.case-4 .case-main { order:2; }
     .case-1 .case-aside,.case-4 .case-aside { border-left:0; padding-left:0; border-right:1px solid #aab6c7; padding-right:20px; }
+    ${EDITORIAL_TOKENS}
+    .slide { padding:12mm 15mm 15mm; }
+    .slide h2,.editorial h2 { font-size:24pt; margin-bottom:var(--s3); line-height:1.2; }
+    .slide.cover h1 { font-size:32pt; }
+    .slide-kicker { font-size:9.5pt; }
+    .two-col { align-items:start; gap:var(--s6); flex:0; }
+    .two-col > div:first-child > p { font-size:12pt !important; line-height:1.5; }
+    .svg-frame { border:0; padding:0; background:transparent; }
+    .pill-card,.box { border:0; border-top:2px solid var(--ink); border-radius:0; background:transparent; padding:var(--s2) 0; }
+    .pill-card h3,.box h4,.case-main h4,.case-aside h4 { font-size:12pt; }
+    .pill-card p,.pill-card li,.box p,.box li,.case-main p,.case-aside p { font-size:11pt; line-height:1.45; }
+    .case-lead { font-size:15pt; margin:0 0 var(--s4); }
+    .editorial-grid { gap:var(--s6); }
+    .case-aside .scope-note,.case-main .visual-note { font-size:9.5pt; }
+    .slide-footer { left:15mm; right:15mm; font-size:9pt; }
+    .grid-3,.grid-2 { gap:var(--s4); }
+    .case-visual div { min-height:68px; }
+    .case-visual strong { font-size:12pt; }
+    .case-main h4,.case-aside h4 { margin:var(--s3) 0 var(--s1); }
+    .case-main p,.case-aside p { margin-bottom:var(--s2); }
+    .slide { overflow:visible; }
   </style></head><body>
 
     <!-- Slide 1: Cover -->
@@ -493,7 +552,7 @@ function buildPortfolioHtml(lang, edition, sub) {
     <section class="slide">
       <div class="slide-kicker mono">10 · CROSS-FUNCTIONAL BUSINESS &amp; FINANCIAL PERSPECTIVES</div>
       <h2>${isKo ? '사업 구조와 숫자를 연결하는 3가지 실행 관점' : 'Three Perspectives Connecting Business Structure and Numbers'}</h2>
-      <div class="grid-3" style="flex:1;align-items:stretch;">
+      <div class="grid-3" style="align-items:start;">
         <div class="pill-card">
           <div class="mono blue" style="font-size:8pt;font-weight:700;">01 · OPERATING GOVERNANCE</div>
           <h3 style="margin-top:6px;">${isKo ? '운영·성과관리 및 비영리 재원' : 'Operating & Nonprofit Finance'}</h3>
